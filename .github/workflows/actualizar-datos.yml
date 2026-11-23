@@ -36,11 +36,22 @@ jobs:
         continue-on-error: true
       - run: python scrapers/camara_votaciones.py
         continue-on-error: true
-      - run: python scrapers/gasto_parlamentario.py
-        continue-on-error: true
+      # intervenciones_sala.py y gasto_parlamentario.py son los dos únicos
+      # scrapers que pegan directo a camara.cl por el mecanismo de sesión
+      # ASP.NET (los demás de más arriba ya migraron a quieneseljefe.cl,
+      # ver docs/06-bitacora.md 2026-09-03) — gasto_parlamentario.py es el
+      # más pesado (~1h, cientos de requests) y camara.cl bloquea la IP del
+      # runner después de ese volumen sostenido. Yendo gasto_parlamentario
+      # primero, intervenciones_sala.py heredaba el bloqueo entero y
+      # quedaba 7 semanas seguidas sin traer ni una sesión nueva, en
+      # silencio (sin log a actualizacion_log, con continue-on-error
+      # tapando el error) — confirmado revisando los logs de CI de varias
+      # corridas. Va primero mientras la IP sigue limpia.
       - run: python scrapers/intervenciones_sala.py
         continue-on-error: true
       - run: python scrapers/analisis_intervenciones.py
+        continue-on-error: true
+      - run: python scrapers/gasto_parlamentario.py
         continue-on-error: true
       - run: python scrapers/transparencia_municipal.py
         continue-on-error: true
