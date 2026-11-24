@@ -1,5 +1,237 @@
 [
   {
+    "id": "senado-18702-86-374-2026-11-20",
+    "camara": "senado",
+    "fecha": "2026-11-20",
+    "numero_sesion": "86/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "Indicación N° 73 (Mayoría Simple) Autores: Ejecutivo Señora Presidenta: En uso de las facultades que me otorga la Constitución Política de la República, he resuelto formular al proyecto de Ley de Presupuestos del Sector Público para el año 2027, la modificación que seguidamente indico al ARTICULADO de dicha iniciativa legal: Elimínase el artículo 50 nuevo, el cual señala lo siguiente: ¿Artículo 50.- Durante el ejercicio presupuestario 2027, los ministerios, sus subsecretarías, los servicios públ",
+    "resultado": "aprobado",
+    "votos_favor": 13,
+    "votos_contra": 11,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "contra"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-85-374-2026-11-19",
+    "camara": "senado",
+    "fecha": "2026-11-19",
+    "numero_sesion": "85/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 05 MINISTERIO DEL INTERIOR",
+    "resultado": "aprobado",
+    "votos_favor": 36,
+    "votos_contra": 0,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-86-374-2026-11-19",
+    "camara": "senado",
+    "fecha": "2026-11-19",
+    "numero_sesion": "86/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "Votaciones separadas N° 1075, 575 y 108 (Mayoría Simple) Autores: Sepúlveda Orbenes, Alejandra Votación separada CNR",
+    "resultado": "aprobado",
+    "votos_favor": 13,
+    "votos_contra": 11,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "contra"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-83-374-2026-11-18",
+    "camara": "senado",
+    "fecha": "2026-11-18",
+    "numero_sesion": "83/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 04 CONTRALORÍA GENERAL DE LA REPÚBLICA",
+    "resultado": "aprobado",
+    "votos_favor": 37,
+    "votos_contra": 0,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-84-374-2026-11-18",
+    "camara": "senado",
+    "fecha": "2026-11-18",
+    "numero_sesion": "84/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 08 MINISTERIO DE HACIENDA",
+    "resultado": "aprobado",
+    "votos_favor": 14,
+    "votos_contra": 6,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "pareo"
+      },
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "pareo"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-82-374-2026-11-17",
+    "camara": "senado",
+    "fecha": "2026-11-17",
+    "numero_sesion": "82/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 24 MINISTERIO DE ENERGÍA",
+    "resultado": "aprobado",
+    "votos_favor": 35,
+    "votos_contra": 0,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18860-80-374-2026-11-16",
+    "camara": "senado",
+    "fecha": "2026-11-16",
+    "numero_sesion": "80/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación, en general, el proyecto de ley que modifica el Código de Comercio para regular las condiciones de contratación y pago de los servicios de transporte de carga por carretera por empresas de menor tamaño",
+    "resultado": "aprobado",
+    "votos_favor": 26,
+    "votos_contra": 1,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18860",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18885-80-374-2026-11-16",
+    "camara": "senado",
+    "fecha": "2026-11-16",
+    "numero_sesion": "80/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la indicación del Honorable Senador señor Bianchi, para suprimir el artículo tercero transitorio, que consta en la página 14 del comparado.",
+    "resultado": "rechazado",
+    "votos_favor": 11,
+    "votos_contra": 18,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18885",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "contra"
+      }
+    ]
+  },
+  {
     "id": "senado-13872-79-374-2026-11-11",
     "camara": "senado",
     "fecha": "2026-11-11",
@@ -1080,218 +1312,6 @@
       {
         "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
         "voto": "favor"
-      }
-    ]
-  },
-  {
-    "id": "senado-18334-52-374-2026-08-19",
-    "camara": "senado",
-    "fecha": "2026-08-19",
-    "numero_sesion": "52/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación, en general y en particular, el proyecto de acuerdo que aprueba la \"Enmienda del Artículo VI del Estatuto del Organismo Internacional de Energía Atómica\", aprobada por la Conferencia General del Organismo, celebrada el 1 de octubre de 1999 en Viena, Austria",
-    "resultado": "aprobado",
-    "votos_favor": 17,
-    "votos_contra": 0,
-    "abstenciones": 0,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18334",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "favor"
-      }
-    ]
-  },
-  {
-    "id": "senado-18337-52-374-2026-08-19",
-    "camara": "senado",
-    "fecha": "2026-08-19",
-    "numero_sesion": "52/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación, en general, el proyecto de ley que modifica la ley N° 21.368, con el objeto de prorrogar la entrada en vigencia de su reglamento y flexibilizar la aplicación de las disposiciones que indica. Por la sola aprobación en general del proyecto, se entenderá aprobado el artículo único de la iniciativa, en caso de que no haya sido objeto de indicaciones ni solicitudes de votación separada.",
-    "resultado": "aprobado",
-    "votos_favor": 30,
-    "votos_contra": 0,
-    "abstenciones": 1,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18337",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "matias-walker-prieto-senador",
-        "voto": "favor"
-      }
-    ]
-  },
-  {
-    "id": "senado-18157-51-374-2026-08-18",
-    "camara": "senado",
-    "fecha": "2026-08-18",
-    "numero_sesion": "51/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación, en general, el proyecto de ley que prorroga el plazo para la regularización e inscripción de derechos de aprovechamiento de aguas hasta el año 2030. Por la sola aprobación en general del proyecto, se entienden aprobados todos los artículos de la iniciativa, dado que no han sido objeto de indicaciones ni solicitudes de votación separada.",
-    "resultado": "aprobado",
-    "votos_favor": 35,
-    "votos_contra": 0,
-    "abstenciones": 0,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18157",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "matias-walker-prieto-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "favor"
-      }
-    ]
-  },
-  {
-    "id": "senado-18401-51-374-2026-08-18",
-    "camara": "senado",
-    "fecha": "2026-08-18",
-    "numero_sesion": "51/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación, en general, el proyecto de ley que entrega un bono extraordinario de apoyo a la niñez.",
-    "resultado": "aprobado",
-    "votos_favor": 24,
-    "votos_contra": 0,
-    "abstenciones": 0,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18401",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "pareo"
-      }
-    ]
-  },
-  {
-    "id": "senado-18216-50-374-2026-08-12",
-    "camara": "senado",
-    "fecha": "2026-08-12",
-    "numero_sesion": "50/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación la observación N° 3 de S.E. el Presidente de la República, para suprimir el artículo 40 del proyecto de ley, que consta en la página 2 del comparado.",
-    "resultado": "aprobado",
-    "votos_favor": 20,
-    "votos_contra": 17,
-    "abstenciones": 4,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18216",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
-        "voto": "contra"
-      },
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "matias-walker-prieto-senador",
-        "voto": "abstencion"
-      }
-    ]
-  },
-  {
-    "id": "senado-18420-49-374-2026-08-11",
-    "camara": "senado",
-    "fecha": "2026-08-11",
-    "numero_sesion": "49/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación, en general, el proyecto de ley que modifica diversos cuerpos legales, con el objeto de fortalecer la seguridad portuaria ante acciones promovidas por el crimen organizado.",
-    "resultado": "aprobado",
-    "votos_favor": 32,
-    "votos_contra": 0,
-    "abstenciones": 0,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18420",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "pareo"
-      }
-    ]
-  },
-  {
-    "id": "senado-17451-48-374-2026-08-05",
-    "camara": "senado",
-    "fecha": "2026-08-05",
-    "numero_sesion": "48/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación las indicaciones formuladas por Su Excelencia el Presidente de la República al proyecto Boletín N° 17.451-15.",
-    "resultado": "aprobado",
-    "votos_favor": 27,
-    "votos_contra": 0,
-    "abstenciones": 0,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=17451",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "matias-walker-prieto-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "pareo"
-      }
-    ]
-  },
-  {
-    "id": "senado-13665-48-374-2026-08-05",
-    "camara": "senado",
-    "fecha": "2026-08-05",
-    "numero_sesion": "48/374",
-    "tipo": null,
-    "proyecto_ley_id": null,
-    "descripcion": "En votación, en general, el proyecto de ley que modifica el Código Penal, con el objeto de sancionar el delito de trata de personas con fines de adopción ilegal e incorporar su imprescriptibilidad.",
-    "resultado": "aprobado",
-    "votos_favor": 34,
-    "votos_contra": 0,
-    "abstenciones": 0,
-    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=13665",
-    "etapa": null,
-    "articulo": null,
-    "votos": [
-      {
-        "autoridad_id": "matias-walker-prieto-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
-        "voto": "favor"
-      },
-      {
-        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
-        "voto": "pareo"
       }
     ]
   }

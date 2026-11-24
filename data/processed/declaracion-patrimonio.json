@@ -1597,6 +1597,20 @@
   },
   {
     "autoridad_id": "max-aguirre-rojas-core",
+    "fecha_declaracion": "2026-11-06",
+    "tipo_declaracion": "Rectificación A Requerimiento De Órgano Fiscalizador",
+    "cargo_declarado": "CONSEJERO REGIONAL",
+    "organismo": "Gobierno Regional De Coquimbo",
+    "bienes_inmuebles_n": 4,
+    "vehiculos_n": 0,
+    "sociedades_n": 3,
+    "valores_monto": 83754684.0,
+    "pasivos_tiene": 1,
+    "pasivos_monto": 18797171.0,
+    "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1911238"
+  },
+  {
+    "autoridad_id": "max-aguirre-rojas-core",
     "fecha_declaracion": "2025-03-21",
     "tipo_declaracion": "Actualización Periódica (Marzo)",
     "cargo_declarado": "CONSEJERO REGIONAL",

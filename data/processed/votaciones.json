@@ -1,5 +1,237 @@
 [
   {
+    "id": "senado-18702-86-374-2026-11-20",
+    "camara": "senado",
+    "fecha": "2026-11-20",
+    "numero_sesion": "86/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "Indicación N° 73 (Mayoría Simple) Autores: Ejecutivo Señora Presidenta: En uso de las facultades que me otorga la Constitución Política de la República, he resuelto formular al proyecto de Ley de Presupuestos del Sector Público para el año 2027, la modificación que seguidamente indico al ARTICULADO de dicha iniciativa legal: Elimínase el artículo 50 nuevo, el cual señala lo siguiente: ¿Artículo 50.- Durante el ejercicio presupuestario 2027, los ministerios, sus subsecretarías, los servicios públ",
+    "resultado": "aprobado",
+    "votos_favor": 13,
+    "votos_contra": 11,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "contra"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-85-374-2026-11-19",
+    "camara": "senado",
+    "fecha": "2026-11-19",
+    "numero_sesion": "85/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 05 MINISTERIO DEL INTERIOR",
+    "resultado": "aprobado",
+    "votos_favor": 36,
+    "votos_contra": 0,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-86-374-2026-11-19",
+    "camara": "senado",
+    "fecha": "2026-11-19",
+    "numero_sesion": "86/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "Votaciones separadas N° 1075, 575 y 108 (Mayoría Simple) Autores: Sepúlveda Orbenes, Alejandra Votación separada CNR",
+    "resultado": "aprobado",
+    "votos_favor": 13,
+    "votos_contra": 11,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "contra"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-83-374-2026-11-18",
+    "camara": "senado",
+    "fecha": "2026-11-18",
+    "numero_sesion": "83/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 04 CONTRALORÍA GENERAL DE LA REPÚBLICA",
+    "resultado": "aprobado",
+    "votos_favor": 37,
+    "votos_contra": 0,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-84-374-2026-11-18",
+    "camara": "senado",
+    "fecha": "2026-11-18",
+    "numero_sesion": "84/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 08 MINISTERIO DE HACIENDA",
+    "resultado": "aprobado",
+    "votos_favor": 14,
+    "votos_contra": 6,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "pareo"
+      },
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "pareo"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18702-82-374-2026-11-17",
+    "camara": "senado",
+    "fecha": "2026-11-17",
+    "numero_sesion": "82/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la Partida 24 MINISTERIO DE ENERGÍA",
+    "resultado": "aprobado",
+    "votos_favor": 35,
+    "votos_contra": 0,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18702",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18860-80-374-2026-11-16",
+    "camara": "senado",
+    "fecha": "2026-11-16",
+    "numero_sesion": "80/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación, en general, el proyecto de ley que modifica el Código de Comercio para regular las condiciones de contratación y pago de los servicios de transporte de carga por carretera por empresas de menor tamaño",
+    "resultado": "aprobado",
+    "votos_favor": 26,
+    "votos_contra": 1,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18860",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "matias-walker-prieto-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "favor"
+      }
+    ]
+  },
+  {
+    "id": "senado-18885-80-374-2026-11-16",
+    "camara": "senado",
+    "fecha": "2026-11-16",
+    "numero_sesion": "80/374",
+    "tipo": null,
+    "proyecto_ley_id": null,
+    "descripcion": "En votación la indicación del Honorable Senador señor Bianchi, para suprimir el artículo tercero transitorio, que consta en la página 14 del comparado.",
+    "resultado": "rechazado",
+    "votos_favor": 11,
+    "votos_contra": 18,
+    "abstenciones": 0,
+    "fuente_url": "https://tramitacion.senado.cl/wspublico/votaciones.php?boletin=18885",
+    "etapa": null,
+    "articulo": null,
+    "votos": [
+      {
+        "autoridad_id": "daniel-ignacio-nunez-arancibia-senador",
+        "voto": "favor"
+      },
+      {
+        "autoridad_id": "sergio-alfredo-gahona-salazar-senador",
+        "voto": "contra"
+      }
+    ]
+  },
+  {
     "id": "senado-13872-79-374-2026-11-11",
     "camara": "senado",
     "fecha": "2026-11-11",
