@@ -185,7 +185,11 @@
       },
       {
         "palabra": "proyecto",
-        "n": 52
+        "n": 53
+      },
+      {
+        "palabra": "indicación",
+        "n": 53
       },
       {
         "palabra": "usted",
@@ -200,19 +204,19 @@
         "n": 50
       },
       {
-        "palabra": "indicación",
-        "n": 50
-      },
-      {
         "palabra": "sesión",
         "n": 49
+      },
+      {
+        "palabra": "cuenta",
+        "n": 48
       },
       {
         "palabra": "chile",
         "n": 48
       },
       {
-        "palabra": "cuenta",
+        "palabra": "creo",
         "n": 47
       },
       {
@@ -224,10 +228,6 @@
         "n": 47
       },
       {
-        "palabra": "creo",
-        "n": 46
-      },
-      {
         "palabra": "quiero",
         "n": 46
       },
@@ -236,20 +236,24 @@
         "n": 45
       },
       {
+        "palabra": "tener",
+        "n": 44
+      },
+      {
         "palabra": "presupuesto",
         "n": 43
       },
       {
-        "palabra": "tener",
-        "n": 42
+        "palabra": "hacienda",
+        "n": 41
       },
       {
         "palabra": "mismo",
         "n": 40
       },
       {
-        "palabra": "hacienda",
-        "n": 39
+        "palabra": "puede",
+        "n": 38
       },
       {
         "palabra": "hacer",
@@ -258,10 +262,6 @@
       {
         "palabra": "niños",
         "n": 38
-      },
-      {
-        "palabra": "puede",
-        "n": 37
       },
       {
         "palabra": "presente",
@@ -297,7 +297,11 @@
       },
       {
         "palabra": "manera",
-        "n": 28
+        "n": 29
+      },
+      {
+        "palabra": "pueda",
+        "n": 29
       },
       {
         "palabra": "comisión",
@@ -312,26 +316,22 @@
         "n": 28
       },
       {
-        "palabra": "chilenos",
-        "n": 27
+        "palabra": "información",
+        "n": 28
       },
       {
-        "palabra": "entonces",
-        "n": 27
-      },
-      {
-        "palabra": "poder",
-        "n": 27
+        "palabra": "ministerio",
+        "n": 28
       }
     ],
     "eileen-patricia-urqueta-rojas-diputado": [
       {
         "palabra": "coquimbo",
-        "n": 146
+        "n": 147
       },
       {
         "palabra": "proyecto",
-        "n": 135
+        "n": 136
       },
       {
         "palabra": "región",
@@ -342,16 +342,16 @@
         "n": 97
       },
       {
+        "palabra": "debe",
+        "n": 95
+      },
+      {
         "palabra": "rurales",
         "n": 94
       },
       {
-        "palabra": "debe",
-        "n": 94
-      },
-      {
         "palabra": "familias",
-        "n": 82
+        "n": 83
       },
       {
         "palabra": "comunas",
@@ -363,7 +363,7 @@
       },
       {
         "palabra": "rural",
-        "n": 62
+        "n": 64
       },
       {
         "palabra": "emergencia",
@@ -478,11 +478,11 @@
         "n": 28
       },
       {
-        "palabra": "tiempo",
-        "n": 27
+        "palabra": "frente",
+        "n": 28
       },
       {
-        "palabra": "pueden",
+        "palabra": "tiempo",
         "n": 27
       }
     ],
@@ -1138,11 +1138,11 @@
   "top_palabras_total": [
     {
       "palabra": "proyecto",
-      "n": 503
+      "n": 505
     },
     {
       "palabra": "coquimbo",
-      "n": 358
+      "n": 359
     },
     {
       "palabra": "región",
@@ -1150,11 +1150,11 @@
     },
     {
       "palabra": "gobierno",
-      "n": 287
+      "n": 288
     },
     {
       "palabra": "puede",
-      "n": 285
+      "n": 286
     },
     {
       "palabra": "país",
@@ -1162,7 +1162,7 @@
     },
     {
       "palabra": "familias",
-      "n": 256
+      "n": 257
     },
     {
       "palabra": "recursos",
@@ -1178,7 +1178,7 @@
     },
     {
       "palabra": "debe",
-      "n": 198
+      "n": 200
     },
     {
       "palabra": "quiero",
@@ -1213,12 +1213,12 @@
       "n": 150
     },
     {
-      "palabra": "nacional",
+      "palabra": "ministerio",
       "n": 145
     },
     {
-      "palabra": "ministerio",
-      "n": 143
+      "palabra": "nacional",
+      "n": 145
     },
     {
       "palabra": "ciento",
@@ -1229,28 +1229,32 @@
       "n": 139
     },
     {
+      "palabra": "importante",
+      "n": 134
+    },
+    {
       "palabra": "además",
       "n": 134
     },
     {
-      "palabra": "importante",
-      "n": 133
+      "palabra": "parte",
+      "n": 132
     },
     {
-      "palabra": "parte",
-      "n": 131
+      "palabra": "manera",
+      "n": 129
     },
     {
       "palabra": "problema",
       "n": 129
     },
     {
-      "palabra": "manera",
-      "n": 128
-    },
-    {
       "palabra": "niños",
       "n": 120
+    },
+    {
+      "palabra": "tener",
+      "n": 115
     },
     {
       "palabra": "años",
@@ -1261,8 +1265,8 @@
       "n": 114
     },
     {
-      "palabra": "tener",
-      "n": 113
+      "palabra": "indicación",
+      "n": 114
     },
     {
       "palabra": "discusión",
@@ -1274,10 +1278,6 @@
     },
     {
       "palabra": "menos",
-      "n": 111
-    },
-    {
-      "palabra": "indicación",
       "n": 111
     },
     {
@@ -1293,12 +1293,12 @@
       "n": 108
     },
     {
-      "palabra": "presupuesto",
+      "palabra": "intermedio",
       "n": 106
     },
     {
-      "palabra": "intermedio",
-      "n": 105
+      "palabra": "presupuesto",
+      "n": 106
     },
     {
       "palabra": "pública",
@@ -1317,11 +1317,11 @@
       "n": 101
     },
     {
-      "palabra": "sistema",
-      "n": 98
+      "palabra": "creo",
+      "n": 99
     },
     {
-      "palabra": "creo",
+      "palabra": "sistema",
       "n": 98
     },
     {
@@ -1358,6 +1358,10 @@
     },
     {
       "palabra": "frente",
+      "n": 91
+    },
+    {
+      "palabra": "rural",
       "n": 90
     },
     {
@@ -1370,10 +1374,6 @@
     },
     {
       "palabra": "mujeres",
-      "n": 88
-    },
-    {
-      "palabra": "derecho",
       "n": 88
     }
   ],
@@ -1416,7 +1416,7 @@
         88,
         31,
         47,
-        26
+        28
       ],
       "coquimbo": [
         13,
@@ -1427,7 +1427,7 @@
         88,
         17,
         41,
-        73
+        74
       ],
       "región": [
         13,
@@ -1449,7 +1449,7 @@
         38,
         2,
         25,
-        116
+        117
       ],
       "puede": [
         9,
@@ -1460,7 +1460,7 @@
         41,
         5,
         34,
-        61
+        62
       ],
       "país": [
         21,
@@ -1482,7 +1482,7 @@
         53,
         4,
         16,
-        42
+        43
       ],
       "recursos": [
         5,
@@ -1526,7 +1526,7 @@
         19,
         10,
         34,
-        47
+        49
       ],
       "quiero": [
         6,
@@ -1577,104 +1577,104 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "sino",
-        "n": 182
-      },
-      {
-        "palabra": "seguridad",
-        "n": 209
-      },
-      {
-        "palabra": "familias",
-        "n": 256
-      },
-      {
-        "palabra": "chile",
-        "n": 213
-      },
-      {
-        "palabra": "recursos",
-        "n": 239
-      },
-      {
-        "palabra": "país",
-        "n": 282
-      },
-      {
-        "palabra": "coquimbo",
-        "n": 358
-      },
-      {
-        "palabra": "quiero",
-        "n": 183
-      },
-      {
-        "palabra": "proyecto",
-        "n": 503
-      },
-      {
         "palabra": "derechos",
         "n": 158
-      },
-      {
-        "palabra": "región",
-        "n": 351
-      },
-      {
-        "palabra": "personas",
-        "n": 177
-      },
-      {
-        "palabra": "gobierno",
-        "n": 287
-      },
-      {
-        "palabra": "agua",
-        "n": 150
-      },
-      {
-        "palabra": "nacional",
-        "n": 145
-      },
-      {
-        "palabra": "rurales",
-        "n": 154
-      },
-      {
-        "palabra": "comisión",
-        "n": 139
-      },
-      {
-        "palabra": "además",
-        "n": 134
-      },
-      {
-        "palabra": "puede",
-        "n": 285
-      },
-      {
-        "palabra": "ciento",
-        "n": 141
-      },
-      {
-        "palabra": "artículo",
-        "n": 173
-      },
-      {
-        "palabra": "debe",
-        "n": 198
-      },
-      {
-        "palabra": "importante",
-        "n": 133
       },
       {
         "palabra": "sesión",
         "n": 168
       },
       {
+        "palabra": "gobierno",
+        "n": 288
+      },
+      {
         "palabra": "ministerio",
-        "n": 143
+        "n": 145
+      },
+      {
+        "palabra": "debe",
+        "n": 200
+      },
+      {
+        "palabra": "seguridad",
+        "n": 209
+      },
+      {
+        "palabra": "agua",
+        "n": 150
+      },
+      {
+        "palabra": "importante",
+        "n": 134
+      },
+      {
+        "palabra": "puede",
+        "n": 286
+      },
+      {
+        "palabra": "sino",
+        "n": 182
+      },
+      {
+        "palabra": "nacional",
+        "n": 145
+      },
+      {
+        "palabra": "chile",
+        "n": 213
+      },
+      {
+        "palabra": "personas",
+        "n": 177
+      },
+      {
+        "palabra": "artículo",
+        "n": 173
+      },
+      {
+        "palabra": "proyecto",
+        "n": 505
+      },
+      {
+        "palabra": "recursos",
+        "n": 239
+      },
+      {
+        "palabra": "quiero",
+        "n": 183
+      },
+      {
+        "palabra": "familias",
+        "n": 257
+      },
+      {
+        "palabra": "país",
+        "n": 282
+      },
+      {
+        "palabra": "región",
+        "n": 351
+      },
+      {
+        "palabra": "ciento",
+        "n": 141
+      },
+      {
+        "palabra": "además",
+        "n": 134
+      },
+      {
+        "palabra": "rurales",
+        "n": 154
+      },
+      {
+        "palabra": "coquimbo",
+        "n": 359
+      },
+      {
+        "palabra": "comisión",
+        "n": 139
       }
     ],
     "enlaces": [
@@ -1731,12 +1731,12 @@
       {
         "a": "coquimbo",
         "b": "debe",
-        "peso": 70
+        "peso": 71
       },
       {
         "a": "coquimbo",
         "b": "gobierno",
-        "peso": 51
+        "peso": 52
       },
       {
         "a": "coquimbo",
@@ -1756,7 +1756,7 @@
       {
         "a": "coquimbo",
         "b": "proyecto",
-        "peso": 100
+        "peso": 101
       },
       {
         "a": "coquimbo",
@@ -1776,12 +1776,12 @@
       {
         "a": "debe",
         "b": "gobierno",
-        "peso": 47
+        "peso": 48
       },
       {
         "a": "debe",
         "b": "importante",
-        "peso": 47
+        "peso": 48
       },
       {
         "a": "debe",
@@ -1796,7 +1796,7 @@
       {
         "a": "debe",
         "b": "proyecto",
-        "peso": 96
+        "peso": 98
       },
       {
         "a": "debe",
@@ -1831,7 +1831,7 @@
       {
         "a": "gobierno",
         "b": "proyecto",
-        "peso": 75
+        "peso": 76
       },
       {
         "a": "gobierno",
@@ -1861,7 +1861,7 @@
       {
         "a": "importante",
         "b": "proyecto",
-        "peso": 67
+        "peso": 68
       },
       {
         "a": "importante",
@@ -2121,7 +2121,7 @@
       {
         "a": "familias",
         "b": "gobierno",
-        "peso": 73
+        "peso": 74
       },
       {
         "a": "familias",
@@ -2141,7 +2141,7 @@
       {
         "a": "familias",
         "b": "proyecto",
-        "peso": 103
+        "peso": 104
       },
       {
         "a": "familias",
@@ -2166,7 +2166,7 @@
       {
         "a": "importante",
         "b": "puede",
-        "peso": 54
+        "peso": 55
       },
       {
         "a": "importante",
@@ -2196,7 +2196,7 @@
       {
         "a": "proyecto",
         "b": "puede",
-        "peso": 108
+        "peso": 109
       },
       {
         "a": "proyecto",
@@ -2331,17 +2331,17 @@
       {
         "a": "debe",
         "b": "familias",
-        "peso": 61
+        "peso": 62
       },
       {
         "a": "debe",
         "b": "ministerio",
-        "peso": 51
+        "peso": 52
       },
       {
         "a": "debe",
         "b": "puede",
-        "peso": 87
+        "peso": 88
       },
       {
         "a": "debe",
@@ -2406,12 +2406,12 @@
       {
         "a": "ministerio",
         "b": "proyecto",
-        "peso": 53
+        "peso": 54
       },
       {
         "a": "ministerio",
         "b": "puede",
-        "peso": 60
+        "peso": 61
       },
       {
         "a": "ministerio",
@@ -2641,7 +2641,7 @@
       {
         "a": "coquimbo",
         "b": "familias",
-        "peso": 90
+        "peso": 91
       },
       {
         "a": "coquimbo",
@@ -2971,7 +2971,7 @@
       {
         "a": "importante",
         "b": "ministerio",
-        "peso": 34
+        "peso": 35
       },
       {
         "a": "ministerio",
@@ -3189,12 +3189,12 @@
     "daniel-manouchehri-lobos-diputado": {
       "intervenciones": 59,
       "segundos": 4226,
-      "con_texto": 53
+      "con_texto": 54
     },
     "eileen-patricia-urqueta-rojas-diputado": {
       "intervenciones": 73,
       "segundos": 6680,
-      "con_texto": 68
+      "con_texto": 69
     },
     "nathalie-castillo-rojas-diputado": {
       "intervenciones": 51,
@@ -3221,6 +3221,6 @@
   "tasa_palabras_por_segundo_calibracion": null,
   "ultima_fecha_registrada": "2026-11-18",
   "total_intervenciones": 295,
-  "total_con_texto": 264,
-  "total_palabras_corpus": 60619
+  "total_con_texto": 266,
+  "total_palabras_corpus": 60766
 }

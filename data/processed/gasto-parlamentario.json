@@ -200,6 +200,17 @@
   {
     "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1250"
+  },
+  {
+    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -396,6 +407,17 @@
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1250"
   },
   {
+    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1250"
+  },
+  {
     "autoridad_id": "carolina-tello-rojas-diputado",
     "anno": 2026,
     "mes": 3,
@@ -487,6 +509,17 @@
     "autoridad_id": "carolina-tello-rojas-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1177"
+  },
+  {
+    "autoridad_id": "carolina-tello-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "asesorias_externas",
     "publicado": 0,
     "monto": null,
@@ -596,6 +629,17 @@
   {
     "autoridad_id": "carolina-tello-rojas-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1177"
+  },
+  {
+    "autoridad_id": "carolina-tello-rojas-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -685,6 +729,17 @@
     "autoridad_id": "carolina-tello-rojas-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "pasajes_aereos",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/pasajesaereos.aspx?prmId=1177"
+  },
+  {
+    "autoridad_id": "carolina-tello-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "pasajes_aereos",
     "publicado": 1,
     "monto": null,
@@ -792,6 +847,17 @@
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1177"
   },
   {
+    "autoridad_id": "carolina-tello-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1177"
+  },
+  {
     "autoridad_id": "daniel-manouchehri-lobos-diputado",
     "anno": 2026,
     "mes": 3,
@@ -883,6 +949,17 @@
     "autoridad_id": "daniel-manouchehri-lobos-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1142"
+  },
+  {
+    "autoridad_id": "daniel-manouchehri-lobos-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "asesorias_externas",
     "publicado": 0,
     "monto": null,
@@ -992,6 +1069,17 @@
   {
     "autoridad_id": "daniel-manouchehri-lobos-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1142"
+  },
+  {
+    "autoridad_id": "daniel-manouchehri-lobos-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -1081,6 +1169,17 @@
     "autoridad_id": "daniel-manouchehri-lobos-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "pasajes_aereos",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/pasajesaereos.aspx?prmId=1142"
+  },
+  {
+    "autoridad_id": "daniel-manouchehri-lobos-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "pasajes_aereos",
     "publicado": 1,
     "monto": null,
@@ -1188,6 +1287,17 @@
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1142"
   },
   {
+    "autoridad_id": "daniel-manouchehri-lobos-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1142"
+  },
+  {
     "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "anno": 2026,
     "mes": 3,
@@ -1279,6 +1389,17 @@
     "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1255"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "asesorias_externas",
     "publicado": 0,
     "monto": null,
@@ -1388,6 +1509,17 @@
   {
     "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1255"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -1477,6 +1609,17 @@
     "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "pasajes_aereos",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/pasajesaereos.aspx?prmId=1255"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "pasajes_aereos",
     "publicado": 1,
     "monto": null,
@@ -1566,10 +1709,10 @@
     "anno": 2026,
     "mes": 10,
     "categoria": "personal_apoyo",
-    "publicado": 0,
-    "monto": null,
-    "cantidad": null,
-    "detalle": null,
+    "publicado": 1,
+    "monto": 8798987.0,
+    "cantidad": 5,
+    "detalle": "[{\"nombre\": \"CASTILLO FERNANDEZ MAYKOL ANTONIO\", \"cargo\": \"Asesor\", \"renta\": 1518987.0}, {\"nombre\": \"MANQUEZ OLIVARES HERMOSINA DE MERCEDES\", \"cargo\": \"Administrativo\", \"renta\": 730000.0}, {\"nombre\": \"MERA TORREALBA MARCELO ALEJANDRO\", \"cargo\": \"Asesor\", \"renta\": 1870000.0}, {\"nombre\": \"TAPIA SALGUEIRO MARICEL ANDREA\", \"cargo\": \"Profesional\", \"renta\": 1980000.0}, {\"nombre\": \"URTUBIA TAPIA RICARDO ANDRÉS\", \"cargo\": \"Profesional\", \"renta\": 2700000.0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1255"
   },
   {
@@ -1580,6 +1723,17 @@
     "publicado": 0,
     "monto": null,
     "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1255"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
     "detalle": null,
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1255"
   },
@@ -1675,6 +1829,17 @@
     "autoridad_id": "erich-christ-grohs-marin-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1212"
+  },
+  {
+    "autoridad_id": "erich-christ-grohs-marin-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "asesorias_externas",
     "publicado": 0,
     "monto": null,
@@ -1784,6 +1949,17 @@
   {
     "autoridad_id": "erich-christ-grohs-marin-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1212"
+  },
+  {
+    "autoridad_id": "erich-christ-grohs-marin-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -1883,6 +2059,17 @@
   {
     "autoridad_id": "erich-christ-grohs-marin-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "pasajes_aereos",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/pasajesaereos.aspx?prmId=1212"
+  },
+  {
+    "autoridad_id": "erich-christ-grohs-marin-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "personal_apoyo",
     "publicado": 1,
@@ -1962,10 +2149,10 @@
     "anno": 2026,
     "mes": 10,
     "categoria": "personal_apoyo",
-    "publicado": 0,
-    "monto": null,
-    "cantidad": null,
-    "detalle": null,
+    "publicado": 1,
+    "monto": 10866667.0,
+    "cantidad": 6,
+    "detalle": "[{\"nombre\": \"ANDRADA MARTINEZ PATRICIA ALEJANDRA\", \"cargo\": \"Profesional\", \"renta\": 3800000.0}, {\"nombre\": \"BAEZA ANDRADA SOFÍA CONSTANZA\", \"cargo\": \"Asesor\", \"renta\": 1200000.0}, {\"nombre\": \"OLIVARES ROSALES CELESTE PAZ\", \"cargo\": \"Asesor\", \"renta\": 2200000.0}, {\"nombre\": \"OÑATE CORDOVA CAREN ELIZABETH\", \"cargo\": \"Asesor\", \"renta\": 2200000.0}, {\"nombre\": \"OÑATE CORDOVA MARCELA JEANINE\", \"cargo\": \"Asesor\", \"renta\": 366667.0}, {\"nombre\": \"LÓPEZ BRAVO EDUARDO PATRICIO\", \"cargo\": \"ASESORIA COMUNICACIONAL EN TRABAJO PARLAMENTARIO\", \"renta\": 1100000.0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1212"
   },
   {
@@ -1976,6 +2163,17 @@
     "publicado": 0,
     "monto": null,
     "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1212"
+  },
+  {
+    "autoridad_id": "erich-christ-grohs-marin-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
     "detalle": null,
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1212"
   },
@@ -2060,6 +2258,28 @@
     "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
     "anno": 2026,
     "mes": 10,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1174"
+  },
+  {
+    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
+    "anno": 2026,
+    "mes": 11,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1174"
+  },
+  {
+    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "asesorias_externas",
     "publicado": 0,
     "monto": null,
@@ -2169,6 +2389,17 @@
   {
     "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1174"
+  },
+  {
+    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -2258,6 +2489,17 @@
     "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "pasajes_aereos",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/pasajesaereos.aspx?prmId=1174"
+  },
+  {
+    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "pasajes_aereos",
     "publicado": 1,
     "monto": null,
@@ -2365,6 +2607,17 @@
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1174"
   },
   {
+    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1174"
+  },
+  {
     "autoridad_id": "nathalie-castillo-rojas-diputado",
     "anno": 2026,
     "mes": 3,
@@ -2456,6 +2709,17 @@
     "autoridad_id": "nathalie-castillo-rojas-diputado",
     "anno": 2026,
     "mes": 11,
+    "categoria": "asesorias_externas",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/asesoriaexterna.aspx?prmId=1117"
+  },
+  {
+    "autoridad_id": "nathalie-castillo-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
     "categoria": "asesorias_externas",
     "publicado": 0,
     "monto": null,
@@ -2565,6 +2829,17 @@
   {
     "autoridad_id": "nathalie-castillo-rojas-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "gastos_operacionales",
+    "publicado": 0,
+    "monto": null,
+    "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1117"
+  },
+  {
+    "autoridad_id": "nathalie-castillo-rojas-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "pasajes_aereos",
     "publicado": 1,
@@ -2664,6 +2939,17 @@
   {
     "autoridad_id": "nathalie-castillo-rojas-diputado",
     "anno": 2026,
+    "mes": 12,
+    "categoria": "pasajes_aereos",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/pasajesaereos.aspx?prmId=1117"
+  },
+  {
+    "autoridad_id": "nathalie-castillo-rojas-diputado",
+    "anno": 2026,
     "mes": 3,
     "categoria": "personal_apoyo",
     "publicado": 1,
@@ -2743,10 +3029,10 @@
     "anno": 2026,
     "mes": 10,
     "categoria": "personal_apoyo",
-    "publicado": 0,
-    "monto": null,
-    "cantidad": null,
-    "detalle": null,
+    "publicado": 1,
+    "monto": 10337590.0,
+    "cantidad": 11,
+    "detalle": "[{\"nombre\": \"ALFARO  ORTIZ CRISTIAN ALEJANDRO\", \"cargo\": \"Profesional\", \"renta\": 1220000.0}, {\"nombre\": \"GÁMEZ ÁLVAREZ ROBERTO FERNANDO\", \"cargo\": \"Administrativo\", \"renta\": 560000.0}, {\"nombre\": \"MUÑOZ MUÑOZ DAVID RODRIGO\", \"cargo\": \"Administrativo\", \"renta\": 550000.0}, {\"nombre\": \"OLIVARES BARRIOS KARINA ISABEL\", \"cargo\": \"Asesor\", \"renta\": 1080000.0}, {\"nombre\": \"OYANADEL CONTRERAS ALFREDO ZACARIAS\", \"cargo\": \"Profesional\", \"renta\": 1098000.0}, {\"nombre\": \"RIVERA ARAYA ALEJANDRO JAVIER\", \"cargo\": \"Profesional\", \"renta\": 1100000.0}, {\"nombre\": \"RODRÍGUEZ GUTIÉRREZ FELIPE DAVID\", \"cargo\": \"Administrativo\", \"renta\": 670000.0}, {\"nombre\": \"RUIZ VALLADARES CAMILO ANDRES\", \"cargo\": \"Profesional\", \"renta\": 1220000.0}, {\"nombre\": \"VALENZUELA TELLO MARTA CAROLINA\", \"cargo\": \"Profesional\", \"renta\": 1270000.0}, {\"nombre\": \"VASQUEZ GALLARDO PABLO RAMÓN\", \"cargo\": \"Profesional\", \"renta\": 1097614.0}, {\"nombre\": \"VEGA ORTIZ JAVIER  ANDRES\", \"cargo\": \"Asesoría para la coordinación entre representantes de la sociedad civil y la gestión parlamentaria t\", \"renta\": 471976.0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1117"
   },
   {
@@ -2757,6 +3043,17 @@
     "publicado": 0,
     "monto": null,
     "cantidad": null,
+    "detalle": null,
+    "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1117"
+  },
+  {
+    "autoridad_id": "nathalie-castillo-rojas-diputado",
+    "anno": 2026,
+    "mes": 12,
+    "categoria": "personal_apoyo",
+    "publicado": 1,
+    "monto": null,
+    "cantidad": 0,
     "detalle": null,
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1117"
   }

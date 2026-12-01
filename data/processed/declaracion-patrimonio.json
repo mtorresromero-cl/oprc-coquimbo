@@ -351,6 +351,20 @@
   },
   {
     "autoridad_id": "cesar-rojas-flores-concejal",
+    "fecha_declaracion": "2026-11-18",
+    "tipo_declaracion": "Rectificación A Requerimiento De Órgano Fiscalizador",
+    "cargo_declarado": "CONCEJAL",
+    "organismo": "Municipalidad De Andacollo",
+    "bienes_inmuebles_n": 2,
+    "vehiculos_n": 0,
+    "sociedades_n": 0,
+    "valores_monto": 0.0,
+    "pasivos_tiene": 1,
+    "pasivos_monto": 36196388.0,
+    "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1950886"
+  },
+  {
+    "autoridad_id": "cesar-rojas-flores-concejal",
     "fecha_declaracion": "2026-09-30",
     "tipo_declaracion": "Actualizacion Periodica (Septiembre)",
     "cargo_declarado": "CONCEJAL",
@@ -530,6 +544,20 @@
     "pasivos_tiene": 0,
     "pasivos_monto": 0.0,
     "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1685780"
+  },
+  {
+    "autoridad_id": "cristian-marin-pasten-concejal",
+    "fecha_declaracion": "2026-11-13",
+    "tipo_declaracion": "Rectificación A Requerimiento De Órgano Fiscalizador",
+    "cargo_declarado": "CONCEJAL",
+    "organismo": "Municipalidad De La Serena",
+    "bienes_inmuebles_n": 1,
+    "vehiculos_n": 0,
+    "sociedades_n": 1,
+    "valores_monto": 0.0,
+    "pasivos_tiene": 0,
+    "pasivos_monto": 0.0,
+    "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1948518"
   },
   {
     "autoridad_id": "cristian-marin-pasten-concejal",
@@ -1818,6 +1846,20 @@
     "pasivos_tiene": 0,
     "pasivos_monto": 0.0,
     "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1775614"
+  },
+  {
+    "autoridad_id": "ricardo-arnoldo-rojas-vergara-concejal",
+    "fecha_declaracion": "2026-11-04",
+    "tipo_declaracion": "Rectificación A Requerimiento De Órgano Fiscalizador",
+    "cargo_declarado": "CONCEJAL",
+    "organismo": "Municipalidad De Ovalle",
+    "bienes_inmuebles_n": 2,
+    "vehiculos_n": 0,
+    "sociedades_n": 0,
+    "valores_monto": 0.0,
+    "pasivos_tiene": 0,
+    "pasivos_monto": 0.0,
+    "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1920623"
   },
   {
     "autoridad_id": "ricardo-arnoldo-rojas-vergara-concejal",
