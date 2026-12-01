@@ -73,7 +73,7 @@ const PREGUNTAS = [
 	'¿Qué nota le pones a su gestión? (1 a 7)',
 	'Comparada con hace dos años, ¿cómo está hoy la comuna? (Mejor / Igual / Peor / No sé)',
 	'Pensando en las elecciones municipales de 2028, ¿qué prefieres para la comuna? (Que siga la misma línea / Que cambie de rumbo / No sé)',
-	'¿Qué nota le pones a la municipalidad en cada área? Aseo y recolección de basura; seguridad; salud primaria; educación municipal; calles, veredas e iluminación; cultura y deporte; atención municipal y trámites (1 a 7 o «No sé»)',
+	'¿Qué nota le pones a la municipalidad en cada área? Aseo y recolección de basura; seguridad; salud primaria; educación municipal (solo en comunas sin SLEP); calles, veredas e iluminación; cultura y deporte; atención municipal y trámites (1 a 7 o «No sé»)',
 	'¿Y qué nota le pones al Concejo Municipal? (1 a 7 o «No sé»)',
 	'¿Cuál es hoy el principal problema de la comuna? (lista cerrada en orden aleatorio, más «Otro»)',
 	'¿En qué comuna vives?',
@@ -195,6 +195,13 @@ const PREGUNTAS = [
 							La geolocalización por IP no distingue comunas en Chile: en redes móviles el tráfico sale por pocos
 							puntos, a menudo en Santiago. Bloquear por comuna habría dejado fuera a la mayoría de los votantes
 							reales. Por eso la comuna es declarada y la IP se usa solo como control posterior.
+						</dd>
+						<dt class="font-semibold text-slate-900">Educación y SLEP</dt>
+						<dd>
+							En Coquimbo y Andacollo (SLEP Puerto Cordillera) y en La Serena, La Higuera, Paihuano y Vicuña (SLEP
+							Elqui), los colegios públicos ya no dependen del municipio, por lo que en esas seis comunas no se evalúa
+							la educación municipal. La pregunta se retiró de su formulario el 1 de diciembre; las pocas respuestas
+							sobre ese tema recibidas antes en esas comunas no se consideran.
 						</dd>
 						<dt class="font-semibold text-slate-900">Cálculos</dt>
 						<dd>
@@ -368,13 +375,14 @@ const PREGUNTAS = [
 				h += '</div>';
 
 				// Mapa de calor por área
-				h += '<h3 class="rc-h3 mt-10">Nota por área de gestión</h3><p class="rc-sub">Promedio de 1 a 7 entre residentes, sin contar «No sé». Rojo: bajo 4,0; azul: sobre 4,0.</p>' +
+				h += '<h3 class="rc-h3 mt-10">Nota por área de gestión</h3><p class="rc-sub">Promedio de 1 a 7 entre residentes, sin contar «No sé». Rojo: bajo 4,0; azul: sobre 4,0. La educación municipal no se evalúa en las comunas cuyos colegios públicos dependen de un SLEP.</p>' +
 					'<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"><table class="w-full min-w-[760px] text-sm"><thead class="bg-slate-50 text-xs font-semibold text-slate-500"><tr><th class="px-3 py-3 text-left">Comuna</th>' +
 					AREAS.map(function (a) { return '<th class="px-2 py-3 text-center">' + esc(ETIQUETAS.areas[a]) + '</th>'; }).join('') + '</tr></thead><tbody>';
 				rank.forEach(function (r) {
 					h += '<tr class="border-t border-slate-100"><td class="px-3 py-2 font-semibold text-slate-900">' + esc(r.nombreComuna) + '</td>' +
 						AREAS.map(function (a) {
 							var x = r.R.areas[a], c = colorNota(x && x.prom);
+							if (a === 'educacion' && (r.d.slep || !x)) return '<td class="px-1 py-1"><span class="block rounded bg-slate-50 py-2 text-center text-xs text-slate-400" title="Los colegios públicos de ' + esc(r.nombreComuna) + ' dependen de un SLEP, no del municipio">No aplica (SLEP)</span></td>';
 							return '<td class="px-1 py-1"><span class="block rounded py-2 text-center font-semibold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '" title="' + esc(ETIQUETAS.areas[a]) + ': ' + fmt(x && x.prom, 1) + ' (n = ' + (x ? x.n : 0) + ')">' + fmt(x && x.prom, 1) + '</span></td>';
 						}).join('') + '</tr>';
 				});
