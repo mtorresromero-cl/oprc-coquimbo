@@ -1,0 +1,280 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { autoridades, comunas, fotoAutoridad } from '../lib/datos';
+
+// Consulta ciudadana "Dos años de gestión municipal" (1–15 dic 2026), publicada
+// en los 15 diarios de Red Comunales. Cada diario expone sus resultados agregados
+// en /wp-json/rc-consulta/v1/resultados solo después del cierre; esta página los
+// lee en el navegador y arma el ranking regional.
+
+const CIERRE = '2026-12-15T23:59:59-03:00';
+
+// Orden geográfico (Elqui, Limarí, Choapa), igual que en /autoridades/.
+const DIARIOS: { comuna: string; clave: string; diario: string; url: string }[] = [
+	{ comuna: 'la-higuera', clave: 'la_higuera', diario: 'El Comunal', url: 'https://www.elcomunal.cl' },
+	{ comuna: 'la-serena', clave: 'la_serena', diario: 'El Serenense', url: 'https://www.elserenense.cl' },
+	{ comuna: 'coquimbo', clave: 'coquimbo', diario: 'El Coquimbano', url: 'https://www.elcoquimbano.cl' },
+	{ comuna: 'vicuna', clave: 'vicuna', diario: 'El Vicuñense', url: 'https://www.xn--elvicuense-y9a.cl' },
+	{ comuna: 'paihuano', clave: 'paihuano', diario: 'El Paihuanino', url: 'https://www.elpaihuanino.cl' },
+	{ comuna: 'andacollo', clave: 'andacollo', diario: 'El Andacollino', url: 'https://www.elandacollino.cl' },
+	{ comuna: 'rio-hurtado', clave: 'rio_hurtado', diario: 'El Hurtadino', url: 'https://www.elhurtadino.cl' },
+	{ comuna: 'monte-patria', clave: 'monte_patria', diario: 'El Montepatrino', url: 'https://www.elmontepatrino.cl' },
+	{ comuna: 'ovalle', clave: 'ovalle', diario: 'La Perla del Limarí', url: 'https://www.laperladellimari.cl' },
+	{ comuna: 'punitaqui', clave: 'punitaqui', diario: 'El Punitaquino', url: 'https://www.elpunitaquino.cl' },
+	{ comuna: 'combarbala', clave: 'combarbala', diario: 'El Combarbalino', url: 'https://www.elcombarbalino.cl' },
+	{ comuna: 'canela', clave: 'canela', diario: 'El Canelino', url: 'https://www.elcanelino.cl' },
+	{ comuna: 'illapel', clave: 'illapel', diario: 'El Illapelino', url: 'https://www.elillapelino.cl' },
+	{ comuna: 'salamanca', clave: 'salamanca', diario: 'El Salamanquino', url: 'https://www.elsalamanquino.cl' },
+	{ comuna: 'los-vilos', clave: 'los_vilos', diario: 'El Vileño', url: 'https://www.xn--elvileo-9za.cl' },
+];
+
+const filas = DIARIOS.map((d) => {
+	const alcalde = autoridades.find((a) => a.cargo === 'alcalde' && a.comuna === d.comuna && a.activo);
+	const comuna = comunas.find((c) => c.id === d.comuna);
+	return {
+		...d,
+		consulta: `${d.url}/consulta-ciudadana/`,
+		api: `${d.url}/wp-json/rc-consulta/v1/resultados`,
+		nombreComuna: comuna?.nombre ?? d.comuna,
+		alcalde: alcalde ? `${alcalde.nombre} ${alcalde.apellido}` : '',
+		perfil: alcalde ? `/autoridades/${alcalde.id}/` : null,
+		foto: alcalde ? fotoAutoridad(alcalde.id) : null,
+	};
+});
+
+const AREAS = [
+	['aseo', 'Aseo y basura'],
+	['seguridad', 'Seguridad'],
+	['salud', 'Salud primaria'],
+	['educacion', 'Educación municipal'],
+	['calles', 'Calles, veredas e iluminación'],
+	['cultura', 'Cultura y deporte'],
+	['atencion', 'Atención municipal'],
+];
+
+const PREGUNTAS = [
+	'¿Apruebas o desapruebas la gestión del alcalde o alcaldesa? (Apruebo / Desapruebo / No sé)',
+	'¿Qué nota le pones a su gestión? (1 a 7)',
+	'Comparada con hace dos años, ¿cómo está hoy la comuna? (Mejor / Igual / Peor / No sé)',
+	'Pensando en las elecciones municipales de 2028, ¿qué prefieres para la comuna? (Que siga la misma línea / Que cambie de rumbo / No sé)',
+	'¿Qué nota le pones a la municipalidad en cada área? Aseo y recolección de basura; seguridad; salud primaria; educación municipal; calles, veredas e iluminación; cultura y deporte; atención municipal y trámites (1 a 7 o «No sé»)',
+	'¿Y qué nota le pones al Concejo Municipal? (1 a 7 o «No sé»)',
+	'¿Cuál es hoy el principal problema de la comuna? (lista cerrada en orden aleatorio, más «Otro»)',
+	'¿En qué comuna vives?',
+	'¿Qué edad tienes? (tramos)',
+	'¿Con qué género te identificas?',
+];
+---
+
+<Layout
+	title="Consulta ciudadana 2026: dos años de gestión municipal — OPRC"
+	description="Consulta ciudadana en las 15 comunas de la Región de Coquimbo sobre los dos años de gestión de alcaldes y alcaldesas. Metodología y ranking regional."
+>
+	<section class="relative overflow-hidden bg-slate-900">
+		<div class="pointer-events-none absolute -right-32 -top-32 h-[32rem] w-[32rem] rounded-full bg-brand-600/30 blur-3xl"></div>
+		<div class="pointer-events-none absolute -bottom-40 left-1/3 h-[28rem] w-[28rem] rounded-full bg-brand-800/30 blur-3xl"></div>
+		<div class="relative mx-auto max-w-6xl px-6 py-20">
+			<p class="text-sm font-semibold tracking-widest text-brand-300 uppercase">Consulta ciudadana · Diciembre 2026</p>
+			<h1 class="mt-4 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl">
+				Dos años de gestión municipal en la Región de Coquimbo
+			</h1>
+			<p class="mt-5 max-w-2xl text-lg text-slate-300">
+				El 6 de diciembre se cumplen dos años de las administraciones municipales electas en octubre de 2024.
+				Los 15 diarios comunales de Red Comunales preguntan a sus lectores cómo evalúan a su alcalde o alcaldesa.
+				OPRC procesa los datos y publica aquí la metodología y la comparación entre comunas.
+			</p>
+			<p id="estado-consulta" class="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200">
+				<span class="h-2 w-2 rounded-full bg-good"></span>
+				Abierta hasta el martes 15 de diciembre · Resultados el miércoles 16
+			</p>
+		</div>
+	</section>
+
+	<main class="mx-auto max-w-6xl px-6 py-10">
+		<!-- Ranking regional (se llena tras el cierre) -->
+		<section id="ranking" aria-labelledby="t-ranking">
+			<h2 id="t-ranking" class="text-2xl font-bold tracking-tight text-slate-900">Ranking regional</h2>
+			<div id="ranking-cuerpo" class="mt-4">
+				<div class="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-slate-600">
+					<p class="font-semibold text-slate-800">El ranking se publica el miércoles 16 de diciembre.</p>
+					<p class="mt-1 text-sm">
+						Mientras la consulta está abierta no se muestran resultados, para no influir en quienes todavía no
+						responden. Al cierre, esta sección se arma sola con los datos de las 15 comunas.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Comunas -->
+		<section class="mt-12" aria-labelledby="t-comunas">
+			<h2 id="t-comunas" class="text-2xl font-bold tracking-tight text-slate-900">La consulta en cada comuna</h2>
+			<p class="mt-1 text-sm text-slate-500">Cada diario publica la consulta y, al cierre, el detalle de resultados de su comuna.</p>
+			<div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+				{filas.map((f) => (
+					<a href={f.consulta} target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-slate-300 hover:shadow-md">
+						{f.foto ? (
+							<img src={f.foto} alt={f.alcalde} loading="lazy" class="h-14 w-14 shrink-0 rounded-full border-2 border-slate-100 object-cover object-top" />
+						) : (
+							<span class="h-14 w-14 shrink-0 rounded-full bg-slate-200"></span>
+						)}
+						<span class="min-w-0">
+							<span class="block text-xs font-semibold tracking-wider text-slate-400 uppercase">{f.nombreComuna}</span>
+							<span class="block truncate font-semibold text-slate-900">{f.alcalde}</span>
+							<span class="mt-0.5 block text-sm text-brand-600 group-hover:underline">
+								<span class="cta-comuna">Participar</span> en {f.diario} →
+							</span>
+						</span>
+					</a>
+				))}
+			</div>
+		</section>
+
+		<!-- Metodología -->
+		<section class="mt-12" aria-labelledby="t-met">
+			<h2 id="t-met" class="text-2xl font-bold tracking-tight text-slate-900">Metodología</h2>
+			<div class="mt-4 grid gap-6 lg:grid-cols-3">
+				<div class="space-y-4 text-slate-700 lg:col-span-2">
+					<div class="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+						<strong>Qué es y qué no es.</strong> Es una consulta en línea abierta: responde quien quiere. No es una
+						encuesta con muestra probabilística, por lo que sus resultados muestran la opinión de quienes
+						participaron y no necesariamente la de toda la comuna. No se calcula margen de error.
+					</div>
+					<h3 class="pt-2 text-lg font-semibold text-slate-900">Ficha técnica</h3>
+					<dl class="grid gap-x-6 gap-y-3 text-sm sm:grid-cols-[11rem_1fr]">
+						<dt class="font-semibold text-slate-900">Organiza</dt>
+						<dd>Red Comunales, en sus 15 diarios de la Región de Coquimbo.</dd>
+						<dt class="font-semibold text-slate-900">Procesamiento y análisis</dt>
+						<dd>Observatorio Político Región de Coquimbo (OPRC).</dd>
+						<dt class="font-semibold text-slate-900">Período</dt>
+						<dd>Del martes 1 al martes 15 de diciembre de 2026, 23:59 (hora de Chile).</dd>
+						<dt class="font-semibold text-slate-900">Modalidad</dt>
+						<dd>Formulario web anónimo en una página de cada diario. No se piden nombre, RUT ni correo.</dd>
+						<dt class="font-semibold text-slate-900">Universo de análisis</dt>
+						<dd>Personas de 18 años o más que declaran vivir en la comuna del diario donde respondieron. También se informa el total de participantes, incluidas las personas de otras comunas.</dd>
+						<dt class="font-semibold text-slate-900">Control de duplicados</dt>
+						<dd>
+							Una respuesta por navegador (marca guardada en el dispositivo). Además, el servidor rechaza una segunda
+							respuesta desde la misma combinación de dispositivo y conexión durante 24 horas, y limita a 15 las
+							respuestas desde una misma conexión por día, porque en redes móviles muchas personas comparten la misma
+							dirección IP. Incluye un campo trampa para bots y un tiempo mínimo de respuesta.
+						</dd>
+						<dt class="font-semibold text-slate-900">Privacidad</dt>
+						<dd>
+							No se guarda la dirección IP completa: solo una versión cifrada (hash) para detectar duplicados y el
+							prefijo de red (/24), que permite revisar después desde qué zona llegan las respuestas.
+						</dd>
+						<dt class="font-semibold text-slate-900">Por qué no se filtra por IP</dt>
+						<dd>
+							La geolocalización por IP no distingue comunas en Chile: en redes móviles el tráfico sale por pocos
+							puntos, a menudo en Santiago. Bloquear por comuna habría dejado fuera a la mayoría de los votantes
+							reales. Por eso la comuna es declarada y la IP se usa solo como control posterior.
+						</dd>
+						<dt class="font-semibold text-slate-900">Cálculos</dt>
+						<dd>
+							Porcentajes sobre el total de respuestas válidas de cada grupo. Las notas son promedios de 1 a 7, sin
+							contar «No sé». No se aplica ponderación. En el ranking solo se ordenan las comunas con al menos 30
+							respuestas de residentes; las demás se muestran aparte.
+						</dd>
+					</dl>
+				</div>
+				<aside class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+					<h3 class="text-base font-semibold text-slate-900">Cuestionario</h3>
+					<p class="mt-1 text-xs text-slate-500">El mismo en las 15 comunas, para poder compararlas.</p>
+					<ol class="mt-3 list-decimal space-y-2 pl-5 text-sm text-slate-700">
+						{PREGUNTAS.map((p) => <li>{p}</li>)}
+					</ol>
+				</aside>
+			</div>
+		</section>
+
+		<p class="mt-10 text-xs text-slate-400">
+			Fotos y nombres de autoridades: <a href="/autoridades/" class="font-medium text-brand-600 hover:underline">registro de autoridades de OPRC</a>.
+			Resultados: datos agregados publicados por cada diario al cierre de la consulta.
+		</p>
+	</main>
+
+	<script is:inline define:vars={{ filas, AREAS, CIERRE }}>
+		(function () {
+			var cerrada = Date.now() > new Date(CIERRE).getTime();
+			if (!cerrada) return;
+
+			document.querySelectorAll('.cta-comuna').forEach(function (e) { e.textContent = 'Ver resultados'; });
+			var est = document.getElementById('estado-consulta');
+			if (est) est.innerHTML = '<span class="h-2 w-2 rounded-full bg-slate-400"></span> Consulta cerrada el 15 de diciembre · Resultados disponibles';
+
+			var cuerpo = document.getElementById('ranking-cuerpo');
+			cuerpo.innerHTML = '<p class="text-sm text-slate-500">Cargando resultados de las 15 comunas…</p>';
+			var MIN_N = 30;
+			function fmt(x, d) { return x == null ? '–' : x.toLocaleString('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+			function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+			function mezcla(a, b, t) {
+				var pa = [1, 3, 5].map(function (i) { return parseInt(a.substr(i, 2), 16); });
+				var pb = [1, 3, 5].map(function (i) { return parseInt(b.substr(i, 2), 16); });
+				return 'rgb(' + pa.map(function (v, i) { return Math.round(v + (pb[i] - v) * t); }).join(',') + ')';
+			}
+			// Divergente en torno al 4,0: rojo bajo 4, azul sobre 4, gris neutro al centro.
+			function colorNota(v) {
+				if (v == null) return { bg: '#f8fafc', fg: '#94a3b8' };
+				var t = Math.max(-1, Math.min(1, (v - 4) / 2.5));
+				var bg = t < 0 ? mezcla('#eef0f3', '#c4542b', -t) : mezcla('#eef0f3', '#2a6fb0', t);
+				return { bg: bg, fg: Math.abs(t) > 0.55 ? '#fff' : '#0f172a' };
+			}
+
+			Promise.all(filas.map(function (f) {
+				return fetch(f.api, { cache: 'no-store' }).then(function (r) { return r.json(); })
+					.then(function (d) { return Object.assign({}, f, { d: d }); })
+					.catch(function () { return Object.assign({}, f, { d: null }); });
+			})).then(function (res) {
+				var ok = res.filter(function (r) { return r.d && r.d.estado === 'cerrada' && r.d.residentes; });
+				if (!ok.length) { cuerpo.innerHTML = '<p class="text-sm text-slate-500">Los resultados todavía se están publicando. Vuelve a cargar en unos minutos.</p>'; return; }
+				ok.forEach(function (r) {
+					var R = r.d.residentes, a = R.aprueba, na = a.aprueba + a.desaprueba + a.nosabe;
+					r.n = R.n; r.nota = R.nota.prom; r.concejo = R.concejo.prom;
+					r.ap = na ? Math.round(a.aprueba / na * 100) : null;
+					r.de = na ? Math.round(a.desaprueba / na * 100) : null;
+					r.areas = R.areas;
+				});
+				var rank = ok.filter(function (r) { return r.n >= MIN_N && r.nota != null; }).sort(function (x, y) { return y.nota - x.nota; });
+				var pocas = ok.filter(function (r) { return !(r.n >= MIN_N && r.nota != null); });
+				var total = ok.reduce(function (s, r) { return s + (r.d.n_todos || 0); }, 0);
+
+				var h = '<p class="text-sm text-slate-500">Residentes de cada comuna, 18 años o más. Ordenado por nota promedio a la gestión. ' +
+					total.toLocaleString('es-CL') + ' participaciones en total en las 15 comunas.</p>';
+				h += '<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"><table class="w-full min-w-[640px] text-sm">' +
+					'<thead class="bg-slate-50 text-left text-xs font-semibold tracking-wider text-slate-500 uppercase"><tr>' +
+					'<th class="px-4 py-3">#</th><th class="px-4 py-3">Comuna</th><th class="px-4 py-3 text-right">Nota</th>' +
+					'<th class="px-4 py-3">Aprueba / desaprueba</th><th class="px-4 py-3 text-right">Concejo</th><th class="px-4 py-3 text-right">Respuestas</th></tr></thead><tbody>';
+				rank.concat(pocas).forEach(function (r, i) {
+					var enRank = i < rank.length, c = colorNota(r.nota);
+					h += '<tr class="border-t border-slate-100' + (enRank ? '' : ' text-slate-400') + '">' +
+						'<td class="px-4 py-3 font-semibold">' + (enRank ? i + 1 : '–') + '</td>' +
+						'<td class="px-4 py-3"><a href="' + esc(r.consulta) + '" target="_blank" rel="noopener" class="flex items-center gap-3 hover:underline">' +
+						(r.foto ? '<img src="' + esc(r.foto) + '" alt="" class="h-9 w-9 rounded-full object-cover object-top">' : '') +
+						'<span><span class="block font-semibold text-slate-900">' + esc(r.nombreComuna) + '</span><span class="block text-xs text-slate-500">' + esc(r.alcalde) + '</span></span></a></td>' +
+						'<td class="px-4 py-3 text-right"><span class="inline-block min-w-[3rem] rounded-md px-2 py-1 text-center font-bold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '">' + fmt(r.nota, 1) + '</span></td>' +
+						'<td class="px-4 py-3"><div class="flex h-3 w-40 gap-[2px] overflow-hidden rounded" title="Aprueba ' + r.ap + '% · Desaprueba ' + r.de + '%">' +
+						'<span style="width:' + (r.ap || 0) + '%;background:#2a6fb0"></span><span style="width:' + (r.de || 0) + '%;background:#c4542b"></span><span class="flex-1" style="background:#d4d7dd"></span></div>' +
+						'<span class="mt-1 block text-xs tabular-nums text-slate-600">' + (r.ap == null ? '–' : r.ap + '% / ' + r.de + '%') + '</span></td>' +
+						'<td class="px-4 py-3 text-right tabular-nums">' + fmt(r.concejo, 1) + '</td>' +
+						'<td class="px-4 py-3 text-right tabular-nums">' + r.n.toLocaleString('es-CL') + (enRank ? '' : '<span class="block text-xs">pocas respuestas</span>') + '</td></tr>';
+				});
+				h += '</tbody></table></div>';
+
+				// Mapa de calor: nota por área y comuna
+				h += '<h3 class="mt-10 text-lg font-semibold text-slate-900">Nota por área de gestión</h3>' +
+					'<p class="mt-1 text-sm text-slate-500">Promedio de 1 a 7 entre residentes, sin contar «No sé». Rojo: bajo 4,0; azul: sobre 4,0.</p>' +
+					'<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"><table class="w-full min-w-[760px] text-sm"><thead class="bg-slate-50 text-xs font-semibold text-slate-500"><tr><th class="px-3 py-3 text-left">Comuna</th>' +
+					AREAS.map(function (a) { return '<th class="px-2 py-3 text-center">' + esc(a[1]) + '</th>'; }).join('') + '</tr></thead><tbody>';
+				rank.forEach(function (r) {
+					h += '<tr class="border-t border-slate-100"><td class="px-3 py-2 font-semibold text-slate-900">' + esc(r.nombreComuna) + '</td>' +
+						AREAS.map(function (a) {
+							var x = r.areas[a[0]], c = colorNota(x && x.prom);
+							return '<td class="px-1 py-1"><span class="block rounded py-2 text-center font-semibold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '" title="' + esc(a[1]) + ': ' + fmt(x && x.prom, 1) + ' (n = ' + (x ? x.n : 0) + ')">' + fmt(x && x.prom, 1) + '</span></td>';
+						}).join('') + '</tr>';
+				});
+				h += '</tbody></table></div>';
+				cuerpo.innerHTML = h;
+			});
+		})();
+	</script>
+</Layout>
