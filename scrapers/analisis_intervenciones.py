@@ -251,7 +251,7 @@ def main():
     fechas = [f for r in registros if (f := _fecha_completa_del_registro(r))]
     ultima_fecha = max(fechas) if fechas else None
     ultima_fecha_registrada = (
-        f"{ultima_fecha[0]:04d}-{ultima_fecha[1]:02d}-{ultima_fecha[2]:02d}" if ultima_fecha else None
+        "{:04d}-{:02d}-{:02d}".format(*ultima_fecha[:3]) if ultima_fecha else None
     )
 
     salida = {
