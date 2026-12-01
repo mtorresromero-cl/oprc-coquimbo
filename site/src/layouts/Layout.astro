@@ -4,12 +4,20 @@ import '../styles/global.css';
 interface Props {
 	title: string;
 	description?: string;
+	/** Ruta (desde /) o URL de la imagen para compartir. Ideal 1200×630. */
+	image?: string;
 }
 
 const {
 	title,
 	description = 'Datos abiertos sobre autoridades, parlamentarios y transparencia municipal de la Región de Coquimbo.',
+	image = '/og-image.png',
 } = Astro.props;
+
+// Facebook y WhatsApp ignoran og:image relativas: siempre URL absoluta.
+const SITIO = 'https://www.oprcoquimbo.cl';
+const urlPagina = new URL(Astro.url.pathname, SITIO).href;
+const urlImagen = new URL(image, SITIO).href;
 
 const DATOS_ITEMS = [
 	{ href: '/autoridades/', label: 'Autoridades' },
@@ -78,10 +86,18 @@ const datosActivo = DATOS_ITEMS.some((item) => activo(item.href));
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="description" content={description} />
+		<link rel="canonical" href={urlPagina} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
-		<meta property="og:image" content="/og-image.png" />
+		<meta property="og:url" content={urlPagina} />
+		<meta property="og:image" content={urlImagen} />
 		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="es_CL" />
+		<meta property="og:site_name" content="OPRC · Observatorio Político Región de Coquimbo" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={urlImagen} />
 		<title>{title}</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
