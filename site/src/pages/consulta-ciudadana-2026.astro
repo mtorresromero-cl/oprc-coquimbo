@@ -5,27 +5,27 @@ import { autoridades, comunas, fotoAutoridad } from '../lib/datos';
 // Consulta ciudadana "Dos años de gestión municipal" (1–15 dic 2026), publicada
 // en los 15 diarios de Red Comunales. Cada diario expone sus resultados agregados
 // en /wp-json/rc-consulta/v1/resultados solo después del cierre; esta página los
-// lee en el navegador y arma el ranking regional.
+// lee en el navegador y arma el dashboard regional.
 
 const CIERRE = '2026-12-15T23:59:59-03:00';
 
 // Orden geográfico (Elqui, Limarí, Choapa), igual que en /autoridades/.
-const DIARIOS: { comuna: string; clave: string; diario: string; url: string }[] = [
-	{ comuna: 'la-higuera', clave: 'la_higuera', diario: 'El Comunal', url: 'https://www.elcomunal.cl' },
-	{ comuna: 'la-serena', clave: 'la_serena', diario: 'El Serenense', url: 'https://www.elserenense.cl' },
-	{ comuna: 'coquimbo', clave: 'coquimbo', diario: 'El Coquimbano', url: 'https://www.elcoquimbano.cl' },
-	{ comuna: 'vicuna', clave: 'vicuna', diario: 'El Vicuñense', url: 'https://www.xn--elvicuense-y9a.cl' },
-	{ comuna: 'paihuano', clave: 'paihuano', diario: 'El Paihuanino', url: 'https://www.elpaihuanino.cl' },
-	{ comuna: 'andacollo', clave: 'andacollo', diario: 'El Andacollino', url: 'https://www.elandacollino.cl' },
-	{ comuna: 'rio-hurtado', clave: 'rio_hurtado', diario: 'El Hurtadino', url: 'https://www.elhurtadino.cl' },
-	{ comuna: 'monte-patria', clave: 'monte_patria', diario: 'El Montepatrino', url: 'https://www.elmontepatrino.cl' },
-	{ comuna: 'ovalle', clave: 'ovalle', diario: 'La Perla del Limarí', url: 'https://www.laperladellimari.cl' },
-	{ comuna: 'punitaqui', clave: 'punitaqui', diario: 'El Punitaquino', url: 'https://www.elpunitaquino.cl' },
-	{ comuna: 'combarbala', clave: 'combarbala', diario: 'El Combarbalino', url: 'https://www.elcombarbalino.cl' },
-	{ comuna: 'canela', clave: 'canela', diario: 'El Canelino', url: 'https://www.elcanelino.cl' },
-	{ comuna: 'illapel', clave: 'illapel', diario: 'El Illapelino', url: 'https://www.elillapelino.cl' },
-	{ comuna: 'salamanca', clave: 'salamanca', diario: 'El Salamanquino', url: 'https://www.elsalamanquino.cl' },
-	{ comuna: 'los-vilos', clave: 'los_vilos', diario: 'El Vileño', url: 'https://www.xn--elvileo-9za.cl' },
+const DIARIOS: { comuna: string; cuenta: string; diario: string; url: string; color: string }[] = [
+	{ comuna: 'la-higuera', cuenta: 'elcomunal', diario: 'El Comunal', url: 'https://www.elcomunal.cl', color: '#e93323' },
+	{ comuna: 'la-serena', cuenta: 'elserenense', diario: 'El Serenense', url: 'https://www.elserenense.cl', color: '#8f181a' },
+	{ comuna: 'coquimbo', cuenta: 'elcoquimbano', diario: 'El Coquimbano', url: 'https://www.elcoquimbano.cl', color: '#fdc401' },
+	{ comuna: 'vicuna', cuenta: 'elvicunense', diario: 'El Vicuñense', url: 'https://www.xn--elvicuense-y9a.cl', color: '#3c3c75' },
+	{ comuna: 'paihuano', cuenta: 'elpaihuanino', diario: 'El Paihuanino', url: 'https://www.elpaihuanino.cl', color: '#009416' },
+	{ comuna: 'andacollo', cuenta: 'elandacollino', diario: 'El Andacollino', url: 'https://www.elandacollino.cl', color: '#fdb900' },
+	{ comuna: 'rio-hurtado', cuenta: 'elhurtadino', diario: 'El Hurtadino', url: 'https://www.elhurtadino.cl', color: '#ff6600' },
+	{ comuna: 'monte-patria', cuenta: 'elmontepatrino', diario: 'El Montepatrino', url: 'https://www.elmontepatrino.cl', color: '#00a6e9' },
+	{ comuna: 'ovalle', cuenta: 'laperladellimari', diario: 'La Perla del Limarí', url: 'https://www.laperladellimari.cl', color: '#2f6fb6' },
+	{ comuna: 'punitaqui', cuenta: 'elpunitaquino', diario: 'El Punitaquino', url: 'https://www.elpunitaquino.cl', color: '#479e85' },
+	{ comuna: 'combarbala', cuenta: 'elcombarbalino', diario: 'El Combarbalino', url: 'https://www.elcombarbalino.cl', color: '#b09888' },
+	{ comuna: 'canela', cuenta: 'elcanelino', diario: 'El Canelino', url: 'https://www.elcanelino.cl', color: '#7a1d82' },
+	{ comuna: 'illapel', cuenta: 'elillapelino', diario: 'El Illapelino', url: 'https://www.elillapelino.cl', color: '#b95700' },
+	{ comuna: 'salamanca', cuenta: 'elsalamanquino', diario: 'El Salamanquino', url: 'https://www.elsalamanquino.cl', color: '#aebc72' },
+	{ comuna: 'los-vilos', cuenta: 'elvileno', diario: 'El Vileño', url: 'https://www.xn--elvileo-9za.cl', color: '#0e90ad' },
 ];
 
 const filas = DIARIOS.map((d) => {
@@ -35,22 +35,38 @@ const filas = DIARIOS.map((d) => {
 		...d,
 		consulta: `${d.url}/consulta-ciudadana/`,
 		api: `${d.url}/wp-json/rc-consulta/v1/resultados`,
+		logo: `/consulta-2026/logo-${d.cuenta}.png`,
 		nombreComuna: comuna?.nombre ?? d.comuna,
 		alcalde: alcalde ? `${alcalde.nombre} ${alcalde.apellido}` : '',
-		perfil: alcalde ? `/autoridades/${alcalde.id}/` : null,
 		foto: alcalde ? fotoAutoridad(alcalde.id) : null,
 	};
 });
 
-const AREAS = [
-	['aseo', 'Aseo y basura'],
-	['seguridad', 'Seguridad'],
-	['salud', 'Salud primaria'],
-	['educacion', 'Educación municipal'],
-	['calles', 'Calles, veredas e iluminación'],
-	['cultura', 'Cultura y deporte'],
-	['atencion', 'Atención municipal'],
-];
+const ETIQUETAS = {
+	areas: {
+		aseo: 'Aseo y basura',
+		seguridad: 'Seguridad',
+		salud: 'Salud primaria',
+		educacion: 'Educación municipal',
+		calles: 'Calles, veredas e iluminación',
+		cultura: 'Cultura y deporte',
+		atencion: 'Atención municipal',
+	},
+	problema: {
+		seguridad: 'Delincuencia e inseguridad',
+		basura: 'Basura y microbasurales',
+		agua: 'Agua y sequía',
+		salud: 'Salud',
+		vialidad: 'Calles, veredas y transporte',
+		vivienda: 'Vivienda',
+		empleo: 'Empleo',
+		educacion: 'Educación',
+		medioambiente: 'Medio ambiente',
+		otro: 'Otro',
+	},
+	comparacion: { mejor: 'Mejor', igual: 'Igual', peor: 'Peor', nosabe: 'No sé' },
+	futuro: { continuidad: 'Que siga la misma línea', cambio: 'Que cambie de rumbo', nosabe: 'No sé' },
+};
 
 const PREGUNTAS = [
 	'¿Apruebas o desapruebas la gestión del alcalde o alcaldesa? (Apruebo / Desapruebo / No sé)',
@@ -84,23 +100,30 @@ const PREGUNTAS = [
 				Los 15 diarios comunales de Red Comunales preguntan a sus lectores cómo evalúan a su alcalde o alcaldesa.
 				OPRC procesa los datos y publica aquí la metodología y la comparación entre comunas.
 			</p>
-			<p id="estado-consulta" class="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200">
-				<span class="h-2 w-2 rounded-full bg-good"></span>
-				Abierta hasta el martes 15 de diciembre · Resultados el miércoles 16
-			</p>
+			<div class="mt-7 flex flex-wrap items-center gap-x-8 gap-y-4">
+				<p id="estado-consulta" class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200">
+					<span class="h-2 w-2 rounded-full bg-good"></span>
+					Abierta hasta el martes 15 de diciembre · Resultados el miércoles 16
+				</p>
+				<a href="https://www.redcomunales.cl/" target="_blank" rel="noopener" class="flex items-center gap-3 text-xs font-semibold tracking-widest text-slate-400 uppercase hover:text-slate-200">
+					Una iniciativa de
+					<img src="/consulta-2026/logo-redcomunales-blanco.png" alt="Red Comunales" class="h-8 w-auto" />
+				</a>
+			</div>
 		</div>
 	</section>
 
 	<main class="mx-auto max-w-6xl px-6 py-10">
-		<!-- Ranking regional (se llena tras el cierre) -->
-		<section id="ranking" aria-labelledby="t-ranking">
-			<h2 id="t-ranking" class="text-2xl font-bold tracking-tight text-slate-900">Ranking regional</h2>
-			<div id="ranking-cuerpo" class="mt-4">
+		<!-- Resultados (se llenan tras el cierre) -->
+		<section id="resultados" aria-labelledby="t-resultados">
+			<h2 id="t-resultados" class="text-2xl font-bold tracking-tight text-slate-900">Resultados</h2>
+			<div id="resultados-cuerpo" class="mt-4">
 				<div class="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-slate-600">
-					<p class="font-semibold text-slate-800">El ranking se publica el miércoles 16 de diciembre.</p>
+					<p class="font-semibold text-slate-800">Los resultados se publican el miércoles 16 de diciembre.</p>
 					<p class="mt-1 text-sm">
 						Mientras la consulta está abierta no se muestran resultados, para no influir en quienes todavía no
-						responden. Al cierre, esta sección se arma sola con los datos de las 15 comunas.
+						responden. Al cierre, esta sección se arma sola con los datos de las 15 comunas: ranking regional,
+						aprobación, notas por área, principales problemas y el detalle de cada comuna.
 					</p>
 				</div>
 			</div>
@@ -112,18 +135,21 @@ const PREGUNTAS = [
 			<p class="mt-1 text-sm text-slate-500">Cada diario publica la consulta y, al cierre, el detalle de resultados de su comuna.</p>
 			<div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
 				{filas.map((f) => (
-					<a href={f.consulta} target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-slate-300 hover:shadow-md">
-						{f.foto ? (
-							<img src={f.foto} alt={f.alcalde} loading="lazy" class="h-14 w-14 shrink-0 rounded-full border-2 border-slate-100 object-cover object-top" />
-						) : (
-							<span class="h-14 w-14 shrink-0 rounded-full bg-slate-200"></span>
-						)}
-						<span class="min-w-0">
-							<span class="block text-xs font-semibold tracking-wider text-slate-400 uppercase">{f.nombreComuna}</span>
-							<span class="block truncate font-semibold text-slate-900">{f.alcalde}</span>
-							<span class="mt-0.5 block text-sm text-brand-600 group-hover:underline">
-								<span class="cta-comuna">Participar</span> en {f.diario} →
+					<a href={f.consulta} target="_blank" rel="noopener" class="group flex flex-col rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-slate-300 hover:shadow-md" style={`border-top:4px solid ${f.color}`}>
+						<span class="flex items-center gap-4">
+							{f.foto ? (
+								<img src={f.foto} alt={f.alcalde} loading="lazy" class="h-14 w-14 shrink-0 rounded-full border-2 border-slate-100 object-cover object-top" />
+							) : (
+								<span class="h-14 w-14 shrink-0 rounded-full bg-slate-200"></span>
+							)}
+							<span class="min-w-0">
+								<span class="block text-xs font-semibold tracking-wider text-slate-400 uppercase">{f.nombreComuna}</span>
+								<span class="block truncate font-semibold text-slate-900">{f.alcalde}</span>
 							</span>
+						</span>
+						<span class="mt-3 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
+							<img src={f.logo} alt={f.diario} loading="lazy" class="h-5 w-auto" />
+							<span class="text-sm font-semibold text-brand-600 group-hover:underline"><span class="cta-comuna">Participar</span> →</span>
 						</span>
 					</a>
 				))}
@@ -174,7 +200,8 @@ const PREGUNTAS = [
 						<dd>
 							Porcentajes sobre el total de respuestas válidas de cada grupo. Las notas son promedios de 1 a 7, sin
 							contar «No sé». No se aplica ponderación. En el ranking solo se ordenan las comunas con al menos 30
-							respuestas de residentes; las demás se muestran aparte.
+							respuestas de residentes; las demás se muestran aparte. Los totales regionales suman a los residentes
+							de todas las comunas, por lo que pesan más las comunas con más respuestas.
 						</dd>
 					</dl>
 				</div>
@@ -188,26 +215,47 @@ const PREGUNTAS = [
 			</div>
 		</section>
 
-		<p class="mt-10 text-xs text-slate-400">
-			Fotos y nombres de autoridades: <a href="/autoridades/" class="font-medium text-brand-600 hover:underline">registro de autoridades de OPRC</a>.
-			Resultados: datos agregados publicados por cada diario al cierre de la consulta.
-		</p>
+		<div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-slate-200 pt-6 text-xs text-slate-400">
+			<span>Fotos y nombres de autoridades: <a href="/autoridades/" class="font-medium text-brand-600 hover:underline">registro de autoridades de OPRC</a>. Resultados: datos agregados publicados por cada diario al cierre de la consulta.</span>
+		</div>
 	</main>
 
-	<script is:inline define:vars={{ filas, AREAS, CIERRE }}>
+	<style is:global>
+		.rc-card { border-radius: 0.75rem; border: 1px solid rgb(226 232 240); background: #fff; padding: 1.25rem; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+		.rc-h3 { font-size: 1.125rem; font-weight: 600; color: rgb(15 23 42); }
+		.rc-sub { margin-top: .25rem; font-size: .875rem; color: rgb(100 116 139); }
+		.rc-bar-row { display: grid; grid-template-columns: minmax(0, 12.5rem) minmax(0, 1fr) 3.2rem; gap: .75rem; align-items: center; font-size: .875rem; }
+		.rc-track { position: relative; height: 1.1rem; border-radius: 0 4px 4px 0; background: rgb(241 245 249); }
+		.rc-fill { display: block; height: 100%; border-radius: 0 4px 4px 0; min-width: 2px; }
+		.rc-num { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; color: rgb(15 23 42); }
+		.rc-kpi { border-radius: .75rem; border: 1px solid rgb(226 232 240); background: #fff; padding: 1rem 1.1rem; }
+		.rc-kpi-l { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgb(100 116 139); }
+		.rc-kpi-v { margin-top: .2rem; font-size: 2rem; font-weight: 700; line-height: 1.1; color: rgb(15 23 42); font-variant-numeric: tabular-nums; }
+		.rc-kpi-s { margin-top: .2rem; font-size: .78rem; color: rgb(100 116 139); }
+		.rc-tab { border-radius: 999px; padding: .4rem .9rem; font-size: .85rem; font-weight: 600; color: rgb(71 85 105); border: 1px solid rgb(226 232 240); background: #fff; }
+		.rc-tab[aria-pressed='true'] { background: rgb(15 23 42); color: #fff; border-color: rgb(15 23 42); }
+		@media (max-width: 640px) { .rc-bar-row { grid-template-columns: minmax(0, 6.5rem) minmax(0, 1fr) 2.8rem; gap: .5rem; } }
+	</style>
+
+	<script is:inline define:vars={{ filas, ETIQUETAS, CIERRE }}>
 		(function () {
-			var cerrada = Date.now() > new Date(CIERRE).getTime();
+			var params = new URLSearchParams(location.search);
+			var cerrada = Date.now() > new Date(CIERRE).getTime() || params.has('vista-previa');
 			if (!cerrada) return;
 
 			document.querySelectorAll('.cta-comuna').forEach(function (e) { e.textContent = 'Ver resultados'; });
 			var est = document.getElementById('estado-consulta');
 			if (est) est.innerHTML = '<span class="h-2 w-2 rounded-full bg-slate-400"></span> Consulta cerrada el 15 de diciembre · Resultados disponibles';
 
-			var cuerpo = document.getElementById('ranking-cuerpo');
+			var cuerpo = document.getElementById('resultados-cuerpo');
 			cuerpo.innerHTML = '<p class="text-sm text-slate-500">Cargando resultados de las 15 comunas…</p>';
-			var MIN_N = 30;
-			function fmt(x, d) { return x == null ? '–' : x.toLocaleString('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+			var MIN_N = 30, AZUL = '#2a6fb0', ROJO = '#c4542b', GRIS = '#c9cdd4', TINTA = '#12213d';
+			var AREAS = Object.keys(ETIQUETAS.areas);
+
+			function fmt(x, d) { return x == null || isNaN(x) ? '–' : x.toLocaleString('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+			function num(x) { return (x || 0).toLocaleString('es-CL'); }
 			function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+			function pct(a, n) { return n ? Math.round(a / n * 100) : 0; }
 			function mezcla(a, b, t) {
 				var pa = [1, 3, 5].map(function (i) { return parseInt(a.substr(i, 2), 16); });
 				var pb = [1, 3, 5].map(function (i) { return parseInt(b.substr(i, 2), 16); });
@@ -217,8 +265,29 @@ const PREGUNTAS = [
 			function colorNota(v) {
 				if (v == null) return { bg: '#f8fafc', fg: '#94a3b8' };
 				var t = Math.max(-1, Math.min(1, (v - 4) / 2.5));
-				var bg = t < 0 ? mezcla('#eef0f3', '#c4542b', -t) : mezcla('#eef0f3', '#2a6fb0', t);
+				var bg = t < 0 ? mezcla('#eef0f3', ROJO, -t) : mezcla('#eef0f3', AZUL, t);
 				return { bg: bg, fg: Math.abs(t) > 0.55 ? '#fff' : '#0f172a' };
+			}
+			function chip(v) { var c = colorNota(v); return '<span class="inline-block min-w-[3rem] rounded-md px-2 py-1 text-center font-bold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '">' + fmt(v, 1) + '</span>'; }
+			function suma(o) { return Object.keys(o || {}).reduce(function (s, k) { return s + (o[k] || 0); }, 0); }
+			function barras(items, max, fmtv, color) {
+				return '<div class="space-y-2">' + items.map(function (it) {
+					var w = max ? Math.max(0, it.v) / max * 100 : 0;
+					return '<div class="rc-bar-row" title="' + esc(it.l) + ': ' + fmtv(it.v) + (it.n != null ? ' (n = ' + it.n + ')' : '') + '"><span class="truncate text-slate-600">' + esc(it.l) + '</span><span class="rc-track"><span class="rc-fill" style="width:' + w + '%;background:' + (it.c || color || TINTA) + '"></span></span><span class="rc-num">' + fmtv(it.v) + '</span></div>';
+				}).join('') + '</div>';
+			}
+			function apilada(obj, opts, colores, alto) {
+				var n = suma(obj), keys = Object.keys(opts);
+				return '<div class="flex gap-[2px] overflow-hidden rounded" style="height:' + (alto || 14) + 'px">' + keys.map(function (k, i) {
+					var p = n ? (obj[k] || 0) / n * 100 : 0;
+					return p > 0 ? '<span title="' + esc(opts[k]) + ': ' + pct(obj[k], n) + '%" style="flex:' + p + ' 1 0;background:' + colores[i] + '"></span>' : '';
+				}).join('') + '</div>';
+			}
+			function leyenda(obj, opts, colores) {
+				var n = suma(obj);
+				return '<div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">' + Object.keys(opts).map(function (k, i) {
+					return '<span class="inline-flex items-center gap-1.5"><i class="inline-block h-3 w-3 rounded-sm" style="background:' + colores[i] + '"></i>' + esc(opts[k]) + ' <b class="text-slate-900 tabular-nums">' + pct(obj[k], n) + '%</b></span>';
+				}).join('') + '</div>';
 			}
 
 			Promise.all(filas.map(function (f) {
@@ -229,52 +298,140 @@ const PREGUNTAS = [
 				var ok = res.filter(function (r) { return r.d && r.d.estado === 'cerrada' && r.d.residentes; });
 				if (!ok.length) { cuerpo.innerHTML = '<p class="text-sm text-slate-500">Los resultados todavía se están publicando. Vuelve a cargar en unos minutos.</p>'; return; }
 				ok.forEach(function (r) {
-					var R = r.d.residentes, a = R.aprueba, na = a.aprueba + a.desaprueba + a.nosabe;
-					r.n = R.n; r.nota = R.nota.prom; r.concejo = R.concejo.prom;
-					r.ap = na ? Math.round(a.aprueba / na * 100) : null;
-					r.de = na ? Math.round(a.desaprueba / na * 100) : null;
-					r.areas = R.areas;
+					var R = r.d.residentes, a = R.aprueba, na = suma(a);
+					r.R = R; r.n = R.n; r.nota = R.nota.prom; r.concejo = R.concejo.prom;
+					r.ap = na ? pct(a.aprueba, na) : null; r.de = na ? pct(a.desaprueba, na) : null; r.ns = na ? pct(a.nosabe, na) : null;
 				});
 				var rank = ok.filter(function (r) { return r.n >= MIN_N && r.nota != null; }).sort(function (x, y) { return y.nota - x.nota; });
 				var pocas = ok.filter(function (r) { return !(r.n >= MIN_N && r.nota != null); });
-				var total = ok.reduce(function (s, r) { return s + (r.d.n_todos || 0); }, 0);
+				var totalTodos = ok.reduce(function (s, r) { return s + (r.d.n_todos || 0); }, 0);
+				var totalRes = ok.reduce(function (s, r) { return s + r.n; }, 0);
 
-				var h = '<p class="text-sm text-slate-500">Residentes de cada comuna, 18 años o más. Ordenado por nota promedio a la gestión. ' +
-					total.toLocaleString('es-CL') + ' participaciones en total en las 15 comunas.</p>';
-				h += '<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"><table class="w-full min-w-[640px] text-sm">' +
+				// Agregado regional (residentes de todas las comunas)
+				var reg = { aprueba: {}, problema: {}, futuro: {}, comparacion: {}, notaS: 0, notaN: 0 };
+				ok.forEach(function (r) {
+					['aprueba', 'problema', 'futuro', 'comparacion'].forEach(function (k) {
+						Object.keys(r.R[k] || {}).forEach(function (o) { reg[k][o] = (reg[k][o] || 0) + r.R[k][o]; });
+					});
+					if (r.R.nota.prom != null) { reg.notaS += r.R.nota.prom * r.R.nota.n; reg.notaN += r.R.nota.n; }
+				});
+				var apReg = pct(reg.aprueba.aprueba || 0, suma(reg.aprueba));
+				var notaReg = reg.notaN ? reg.notaS / reg.notaN : null;
+				var mejor = rank[0], peor = rank[rank.length - 1];
+
+				var h = '';
+				// KPIs
+				h += '<div class="grid grid-cols-2 gap-3 lg:grid-cols-4">' +
+					'<div class="rc-kpi"><p class="rc-kpi-l">Participaciones</p><p class="rc-kpi-v">' + num(totalTodos) + '</p><p class="rc-kpi-s">' + num(totalRes) + ' residentes de 18+ en su comuna</p></div>' +
+					'<div class="rc-kpi"><p class="rc-kpi-l">Aprobación regional</p><p class="rc-kpi-v">' + apReg + '%</p><p class="rc-kpi-s">Desaprueba ' + pct(reg.aprueba.desaprueba || 0, suma(reg.aprueba)) + '%</p></div>' +
+					'<div class="rc-kpi"><p class="rc-kpi-l">Nota regional</p><p class="rc-kpi-v" style="color:' + (notaReg < 4 ? ROJO : '#0f172a') + '">' + fmt(notaReg, 1) + '</p><p class="rc-kpi-s">Promedio de 1 a 7</p></div>' +
+					'<div class="rc-kpi"><p class="rc-kpi-l">Mejor evaluada</p><p class="rc-kpi-v" style="font-size:1.35rem;margin-top:.45rem">' + (mejor ? esc(mejor.nombreComuna) : '–') + '</p><p class="rc-kpi-s">' + (mejor ? 'Nota ' + fmt(mejor.nota, 1) + ' · ' + esc(mejor.alcalde) : '') + '</p></div>' +
+					'</div>';
+
+				// Ranking
+				h += '<h3 class="rc-h3 mt-10">Ranking regional</h3><p class="rc-sub">Residentes de cada comuna, 18 años o más. Ordenado por nota promedio a la gestión. Solo entran al ranking las comunas con al menos ' + MIN_N + ' respuestas.</p>';
+				h += '<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"><table class="w-full min-w-[720px] text-sm">' +
 					'<thead class="bg-slate-50 text-left text-xs font-semibold tracking-wider text-slate-500 uppercase"><tr>' +
 					'<th class="px-4 py-3">#</th><th class="px-4 py-3">Comuna</th><th class="px-4 py-3 text-right">Nota</th>' +
-					'<th class="px-4 py-3">Aprueba / desaprueba</th><th class="px-4 py-3 text-right">Concejo</th><th class="px-4 py-3 text-right">Respuestas</th></tr></thead><tbody>';
+					'<th class="px-4 py-3">Aprueba / desaprueba</th><th class="px-4 py-3 text-right">Concejo</th><th class="px-4 py-3 text-right">Respuestas</th><th class="px-4 py-3">Diario</th></tr></thead><tbody>';
 				rank.concat(pocas).forEach(function (r, i) {
-					var enRank = i < rank.length, c = colorNota(r.nota);
-					h += '<tr class="border-t border-slate-100' + (enRank ? '' : ' text-slate-400') + '">' +
+					var enRank = i < rank.length;
+					h += '<tr class="border-t border-slate-100' + (enRank ? '' : ' opacity-60') + '">' +
 						'<td class="px-4 py-3 font-semibold">' + (enRank ? i + 1 : '–') + '</td>' +
-						'<td class="px-4 py-3"><a href="' + esc(r.consulta) + '" target="_blank" rel="noopener" class="flex items-center gap-3 hover:underline">' +
-						(r.foto ? '<img src="' + esc(r.foto) + '" alt="" class="h-9 w-9 rounded-full object-cover object-top">' : '') +
-						'<span><span class="block font-semibold text-slate-900">' + esc(r.nombreComuna) + '</span><span class="block text-xs text-slate-500">' + esc(r.alcalde) + '</span></span></a></td>' +
-						'<td class="px-4 py-3 text-right"><span class="inline-block min-w-[3rem] rounded-md px-2 py-1 text-center font-bold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '">' + fmt(r.nota, 1) + '</span></td>' +
-						'<td class="px-4 py-3"><div class="flex h-3 w-40 gap-[2px] overflow-hidden rounded" title="Aprueba ' + r.ap + '% · Desaprueba ' + r.de + '%">' +
-						'<span style="width:' + (r.ap || 0) + '%;background:#2a6fb0"></span><span style="width:' + (r.de || 0) + '%;background:#c4542b"></span><span class="flex-1" style="background:#d4d7dd"></span></div>' +
+						'<td class="px-4 py-3"><button type="button" data-ver="' + esc(r.comuna) + '" class="flex items-center gap-3 text-left hover:underline">' +
+						(r.foto ? '<img src="' + esc(r.foto) + '" alt="" class="h-9 w-9 rounded-full object-cover object-top" style="box-shadow:0 0 0 2px ' + r.color + '">' : '') +
+						'<span><span class="block font-semibold text-slate-900">' + esc(r.nombreComuna) + '</span><span class="block text-xs text-slate-500">' + esc(r.alcalde) + '</span></span></button></td>' +
+						'<td class="px-4 py-3 text-right">' + chip(r.nota) + '</td>' +
+						'<td class="px-4 py-3"><div class="w-40">' + apilada(r.R.aprueba, { aprueba: 'Aprueba', desaprueba: 'Desaprueba', nosabe: 'No sabe' }, [AZUL, ROJO, GRIS], 12) + '</div>' +
 						'<span class="mt-1 block text-xs tabular-nums text-slate-600">' + (r.ap == null ? '–' : r.ap + '% / ' + r.de + '%') + '</span></td>' +
 						'<td class="px-4 py-3 text-right tabular-nums">' + fmt(r.concejo, 1) + '</td>' +
-						'<td class="px-4 py-3 text-right tabular-nums">' + r.n.toLocaleString('es-CL') + (enRank ? '' : '<span class="block text-xs">pocas respuestas</span>') + '</td></tr>';
+						'<td class="px-4 py-3 text-right tabular-nums">' + num(r.n) + (enRank ? '' : '<span class="block text-xs">pocas respuestas</span>') + '</td>' +
+						'<td class="px-4 py-3"><a href="' + esc(r.consulta) + '" target="_blank" rel="noopener" title="Resultados en ' + esc(r.diario) + '"><img src="' + esc(r.logo) + '" alt="' + esc(r.diario) + '" class="h-4 w-auto"></a></td></tr>';
 				});
 				h += '</tbody></table></div>';
 
-				// Mapa de calor: nota por área y comuna
-				h += '<h3 class="mt-10 text-lg font-semibold text-slate-900">Nota por área de gestión</h3>' +
-					'<p class="mt-1 text-sm text-slate-500">Promedio de 1 a 7 entre residentes, sin contar «No sé». Rojo: bajo 4,0; azul: sobre 4,0.</p>' +
+				// Aprobación comparada (divergente)
+				var porNeto = ok.slice().filter(function (r) { return r.ap != null; }).sort(function (x, y) { return (y.ap - y.de) - (x.ap - x.de); });
+				h += '<div class="mt-10 grid gap-6 lg:grid-cols-2">';
+				h += '<div class="rc-card"><h3 class="rc-h3">Aprobación comparada</h3><p class="rc-sub">Aprueba (azul) y desaprueba (rojo), en % de residentes. Ordenado por diferencia.</p><div class="mt-4 space-y-2">' +
+					porNeto.map(function (r) {
+						return '<div class="grid grid-cols-[6.5rem_1fr_1fr] items-center gap-2 text-sm" title="' + esc(r.nombreComuna) + ': aprueba ' + r.ap + '%, desaprueba ' + r.de + '%"><span class="truncate text-slate-600">' + esc(r.nombreComuna) + '</span>' +
+							'<span class="flex items-center justify-end gap-1"><span class="text-xs font-semibold tabular-nums text-slate-700">' + r.ap + '%</span><span class="h-4 rounded-l" style="width:' + r.ap + '%;background:' + AZUL + '"></span></span>' +
+							'<span class="flex items-center gap-1 border-l-2 border-slate-300"><span class="h-4 rounded-r" style="width:' + r.de + '%;background:' + ROJO + '"></span><span class="text-xs font-semibold tabular-nums text-slate-700">' + r.de + '%</span></span></div>';
+					}).join('') + '</div></div>';
+
+				// Participación
+				var porN = ok.slice().sort(function (x, y) { return y.n - x.n; });
+				var maxN = porN[0] ? porN[0].n : 1;
+				h += '<div class="rc-card"><h3 class="rc-h3">Participación por comuna</h3><p class="rc-sub">Residentes de 18 años o más que respondieron. En gris, las comunas que no llegaron al mínimo de ' + MIN_N + ' para entrar al ranking.</p><div class="mt-4">' +
+					barras(porN.map(function (r) { return { l: r.nombreComuna, v: r.n, c: r.n >= MIN_N ? r.color : '#cbd5e1' }; }), maxN, num) + '</div></div>';
+				h += '</div>';
+
+				// Mapa de calor por área
+				h += '<h3 class="rc-h3 mt-10">Nota por área de gestión</h3><p class="rc-sub">Promedio de 1 a 7 entre residentes, sin contar «No sé». Rojo: bajo 4,0; azul: sobre 4,0.</p>' +
 					'<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"><table class="w-full min-w-[760px] text-sm"><thead class="bg-slate-50 text-xs font-semibold text-slate-500"><tr><th class="px-3 py-3 text-left">Comuna</th>' +
-					AREAS.map(function (a) { return '<th class="px-2 py-3 text-center">' + esc(a[1]) + '</th>'; }).join('') + '</tr></thead><tbody>';
+					AREAS.map(function (a) { return '<th class="px-2 py-3 text-center">' + esc(ETIQUETAS.areas[a]) + '</th>'; }).join('') + '</tr></thead><tbody>';
 				rank.forEach(function (r) {
 					h += '<tr class="border-t border-slate-100"><td class="px-3 py-2 font-semibold text-slate-900">' + esc(r.nombreComuna) + '</td>' +
 						AREAS.map(function (a) {
-							var x = r.areas[a[0]], c = colorNota(x && x.prom);
-							return '<td class="px-1 py-1"><span class="block rounded py-2 text-center font-semibold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '" title="' + esc(a[1]) + ': ' + fmt(x && x.prom, 1) + ' (n = ' + (x ? x.n : 0) + ')">' + fmt(x && x.prom, 1) + '</span></td>';
+							var x = r.R.areas[a], c = colorNota(x && x.prom);
+							return '<td class="px-1 py-1"><span class="block rounded py-2 text-center font-semibold tabular-nums" style="background:' + c.bg + ';color:' + c.fg + '" title="' + esc(ETIQUETAS.areas[a]) + ': ' + fmt(x && x.prom, 1) + ' (n = ' + (x ? x.n : 0) + ')">' + fmt(x && x.prom, 1) + '</span></td>';
 						}).join('') + '</tr>';
 				});
 				h += '</tbody></table></div>';
+
+				// Problemas
+				var probReg = Object.keys(ETIQUETAS.problema).map(function (k) { return { l: ETIQUETAS.problema[k], v: pct(reg.problema[k] || 0, suma(reg.problema)), n: reg.problema[k] || 0, k: k }; })
+					.sort(function (a, b) { return (a.k === 'otro') - (b.k === 'otro') || b.v - a.v; });
+				h += '<div class="mt-10 grid gap-6 lg:grid-cols-2">';
+				h += '<div class="rc-card"><h3 class="rc-h3">Principal problema en la región</h3><p class="rc-sub">% de residentes de las 15 comunas que lo eligen como el principal.</p><div class="mt-4">' +
+					barras(probReg, Math.max.apply(null, probReg.map(function (x) { return x.v; })) || 1, function (v) { return v + '%'; }) + '</div></div>';
+				h += '<div class="rc-card"><h3 class="rc-h3">El problema más mencionado en cada comuna</h3><p class="rc-sub">Y el porcentaje de residentes que lo eligió.</p><table class="mt-3 w-full text-sm"><tbody>' +
+					ok.slice().sort(function (x, y) { return x.nombreComuna.localeCompare(y.nombreComuna, 'es'); }).map(function (r) {
+						var p = r.R.problema, k = Object.keys(p).filter(function (x) { return x !== 'otro'; }).sort(function (a, b) { return p[b] - p[a]; })[0];
+						return '<tr class="border-t border-slate-100"><td class="py-1.5 pr-3 text-slate-600">' + esc(r.nombreComuna) + '</td><td class="py-1.5 font-semibold text-slate-900">' + esc(ETIQUETAS.problema[k] || '–') + '</td><td class="py-1.5 text-right tabular-nums text-slate-600">' + pct(p[k] || 0, suma(p)) + '%</td></tr>';
+					}).join('') + '</tbody></table></div>';
+				h += '</div>';
+
+				// Detalle por comuna
+				h += '<h3 class="rc-h3 mt-10">Detalle por comuna</h3><p class="rc-sub">Elige una comuna para ver todos sus resultados.</p>' +
+					'<div class="mt-3 flex flex-wrap gap-2" role="group" aria-label="Elegir comuna">' +
+					ok.map(function (r) { return '<button type="button" class="rc-tab" data-ver="' + esc(r.comuna) + '" aria-pressed="false">' + esc(r.nombreComuna) + '</button>'; }).join('') +
+					'</div><div id="detalle" class="mt-4"></div>';
+
+				h += '<p class="mt-8 text-xs text-slate-400">Datos de residentes de 18 años o más. Consulta abierta, sin ponderación ni margen de error. Peor evaluada en el ranking: ' + (peor ? esc(peor.nombreComuna) + ' (' + fmt(peor.nota, 1) + ')' : '–') + '.</p>';
 				cuerpo.innerHTML = h;
+
+				var porId = {}; ok.forEach(function (r) { porId[r.comuna] = r; });
+				function verDetalle(id, mover) {
+					var r = porId[id]; if (!r) return;
+					document.querySelectorAll('.rc-tab').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-ver') === id)); });
+					var R = r.R, dist = R.nota.dist || [], totd = dist.reduce(function (s, x) { return s + x; }, 0), mx = Math.max.apply(null, dist.concat([1]));
+					var ar = AREAS.map(function (a) { var x = R.areas[a]; return { l: ETIQUETAS.areas[a], v: x && x.prom, n: x ? x.n : 0, c: x && x.prom < 4 ? ROJO : TINTA }; }).filter(function (x) { return x.v != null; }).sort(function (a, b) { return b.v - a.v; });
+					var pr = Object.keys(ETIQUETAS.problema).map(function (k) { return { l: ETIQUETAS.problema[k], v: pct(R.problema[k] || 0, suma(R.problema)), k: k }; }).sort(function (a, b) { return (a.k === 'otro') - (b.k === 'otro') || b.v - a.v; }).slice(0, 5);
+					var d = '<div class="rc-card" style="border-top:4px solid ' + r.color + '">' +
+						'<div class="flex flex-wrap items-center justify-between gap-4"><div class="flex items-center gap-4">' +
+						(r.foto ? '<img src="' + esc(r.foto) + '" alt="" class="h-16 w-16 rounded-full object-cover object-top" style="box-shadow:0 0 0 3px ' + r.color + '">' : '') +
+						'<div><p class="text-xs font-semibold tracking-wider text-slate-400 uppercase">' + esc(r.nombreComuna) + '</p><p class="text-lg font-semibold text-slate-900">' + esc(r.alcalde) + '</p><p class="text-sm text-slate-500">' + num(r.n) + ' residentes · ' + num(r.d.n_todos) + ' participaciones en total</p></div></div>' +
+						'<a href="' + esc(r.consulta) + '" target="_blank" rel="noopener" class="flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50">Ver en <img src="' + esc(r.logo) + '" alt="' + esc(r.diario) + '" class="h-4 w-auto"></a></div>' +
+						'<div class="mt-6 grid gap-6 md:grid-cols-2">' +
+						'<div><p class="text-sm font-semibold text-slate-900">¿Aprueba o desaprueba la gestión?</p><div class="mt-2">' + apilada(R.aprueba, { aprueba: 'Aprueba', desaprueba: 'Desaprueba', nosabe: 'No sabe' }, [AZUL, ROJO, GRIS], 22) + leyenda(R.aprueba, { aprueba: 'Aprueba', desaprueba: 'Desaprueba', nosabe: 'No sabe' }, [AZUL, ROJO, GRIS]) + '</div>' +
+						'<p class="mt-5 text-sm font-semibold text-slate-900">Nota a la gestión: ' + chip(R.nota.prom) + '</p>' +
+						'<div class="mt-3 grid h-28 grid-cols-7 items-end gap-1.5">' + dist.map(function (x, i) { return '<div class="flex h-full flex-col items-center justify-end gap-1" title="Nota ' + (i + 1) + ': ' + pct(x, totd) + '%"><span class="text-[11px] font-semibold tabular-nums text-slate-600">' + pct(x, totd) + '%</span><span class="w-full rounded-t" style="height:' + (x / mx * 100) + '%;min-height:2px;background:' + (i < 3 ? ROJO : TINTA) + '"></span></div>'; }).join('') + '</div>' +
+						'<div class="grid grid-cols-7 gap-1.5 border-t border-slate-300 pt-1 text-center text-xs text-slate-500">' + [1, 2, 3, 4, 5, 6, 7].map(function (i) { return '<span>' + i + '</span>'; }).join('') + '</div>' +
+						'<p class="mt-5 text-sm font-semibold text-slate-900">Pensando en 2028</p><div class="mt-2">' + apilada(R.futuro, ETIQUETAS.futuro, [AZUL, ROJO, GRIS], 14) + leyenda(R.futuro, ETIQUETAS.futuro, [AZUL, ROJO, GRIS]) + '</div>' +
+						'<p class="mt-5 text-sm font-semibold text-slate-900">Comparada con hace dos años, la comuna está…</p><div class="mt-2">' + leyenda(R.comparacion, ETIQUETAS.comparacion, ['#2a6fb0', '#94a3b8', '#c4542b', '#d4d7dd']) + '</div>' +
+						'</div><div><p class="text-sm font-semibold text-slate-900">Nota por área</p><div class="mt-3">' + barras(ar, 7, function (v) { return fmt(v, 1); }) + '</div>' +
+						'<p class="mt-5 text-sm font-semibold text-slate-900">Principales problemas</p><div class="mt-3">' + barras(pr, Math.max.apply(null, pr.map(function (x) { return x.v; })) || 1, function (v) { return v + '%'; }) + '</div>' +
+						'<p class="mt-5 text-sm text-slate-600">Nota al Concejo Municipal: ' + chip(R.concejo.prom) + '</p></div></div></div>';
+					document.getElementById('detalle').innerHTML = d;
+					if (mover) document.getElementById('detalle').scrollIntoView({ behavior: 'smooth', block: 'start' });
+				}
+				cuerpo.addEventListener('click', function (e) {
+					var b = e.target.closest('[data-ver]'); if (!b) return;
+					verDetalle(b.getAttribute('data-ver'), b.tagName === 'BUTTON' && !b.classList.contains('rc-tab'));
+				});
+				verDetalle((mejor || ok[0]).comuna, false);
 			});
 		})();
 	</script>
