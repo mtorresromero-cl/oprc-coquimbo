@@ -1,0 +1,136 @@
+---
+import { autoridades, comunas, fotoAutoridad } from '../lib/datos';
+
+// Bloque de portada para la consulta ciudadana 2026. Hasta el cierre invita a
+// participar; desde el 16-dic lee los resultados agregados de los 15 diarios
+// (mismos endpoints que /consulta-ciudadana-2026/) y muestra el resumen.
+// Se deja de mostrar después de RETIRO (el sitio se recompila cada semana).
+const CIERRE = '2026-12-15T23:59:59-03:00';
+const RETIRO = new Date('2027-01-31T23:59:59-03:00');
+const visible = new Date() < RETIRO;
+
+const SITIOS: [string, string][] = [
+	['la-higuera', 'https://www.elcomunal.cl'],
+	['la-serena', 'https://www.elserenense.cl'],
+	['coquimbo', 'https://www.elcoquimbano.cl'],
+	['vicuna', 'https://www.xn--elvicuense-y9a.cl'],
+	['paihuano', 'https://www.elpaihuanino.cl'],
+	['andacollo', 'https://www.elandacollino.cl'],
+	['rio-hurtado', 'https://www.elhurtadino.cl'],
+	['monte-patria', 'https://www.elmontepatrino.cl'],
+	['ovalle', 'https://www.laperladellimari.cl'],
+	['punitaqui', 'https://www.elpunitaquino.cl'],
+	['combarbala', 'https://www.elcombarbalino.cl'],
+	['canela', 'https://www.elcanelino.cl'],
+	['illapel', 'https://www.elillapelino.cl'],
+	['salamanca', 'https://www.elsalamanquino.cl'],
+	['los-vilos', 'https://www.xn--elvileo-9za.cl'],
+];
+
+const items = SITIOS.map(([id, url]) => {
+	const a = autoridades.find((x) => x.cargo === 'alcalde' && x.comuna === id && x.activo);
+	return {
+		comuna: comunas.find((c) => c.id === id)?.nombre ?? id,
+		alcalde: a ? `${a.nombre} ${a.apellido}` : '',
+		foto: a ? fotoAutoridad(a.id) : null,
+		api: `${url}/wp-json/rc-consulta/v1/resultados`,
+	};
+});
+---
+
+{visible && (
+	<section class="mx-auto max-w-6xl px-6 pt-16" id="consulta-2026-banner" aria-labelledby="t-consulta-2026">
+		<div class="relative overflow-hidden rounded-2xl bg-slate-900 p-8 sm:p-10">
+			<div class="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-brand-600/30 blur-3xl"></div>
+			<div class="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.25fr_1fr]">
+				<div>
+					<p class="text-sm font-semibold tracking-widest text-brand-300 uppercase">
+						<span class="cb-abierta">Consulta ciudadana · Abierta hasta el 15 de diciembre</span>
+						<span class="cb-cerrada hidden">Consulta ciudadana · Resultados</span>
+					</p>
+					<h2 id="t-consulta-2026" class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+						<span class="cb-abierta">¿Qué nota le pones a tu alcalde o alcaldesa?</span>
+						<span class="cb-cerrada hidden">Así evalúa la región a sus alcaldes y alcaldesas</span>
+					</h2>
+					<p class="mt-4 max-w-xl text-base leading-relaxed text-slate-300">
+						<span class="cb-abierta">
+							Dos años de gestión municipal en las 15 comunas de la Región de Coquimbo. Los diarios de Red Comunales
+							preguntan a sus lectores, con el mismo cuestionario en cada comuna, y OPRC procesa los datos.
+						</span>
+						<span class="cb-cerrada hidden">
+							Ranking regional, aprobación, notas por área y principales problemas de cada comuna, con los datos
+							de la consulta ciudadana de los 15 diarios de Red Comunales.
+						</span>
+					</p>
+					<div id="cb-kpis" class="mt-6 hidden grid-cols-2 gap-3 sm:max-w-md [&>*]:min-w-0"></div>
+					<div class="mt-7 flex flex-wrap items-center gap-4">
+						<a href="/consulta-ciudadana-2026/" class="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+							<span class="cb-abierta">Busca tu comuna y participa</span>
+							<span class="cb-cerrada hidden">Ver todos los resultados</span>
+							<span aria-hidden="true">→</span>
+						</a>
+						<a href="/consulta-ciudadana-2026/#t-met" class="text-sm font-medium text-slate-300 underline-offset-4 hover:text-white hover:underline">Metodología</a>
+					</div>
+				</div>
+
+				<div>
+					<div class="cb-abierta flex flex-wrap justify-center gap-2 lg:justify-end">
+						{items.map((it) => (
+							<span class="flex w-[4.5rem] flex-col items-center text-center" title={`${it.comuna}: ${it.alcalde}`}>
+								{it.foto ? (
+									<img src={it.foto} alt={it.alcalde} loading="lazy" class="h-14 w-14 rounded-full border-2 border-white/20 object-cover object-top" />
+								) : (
+									<span class="h-14 w-14 rounded-full bg-slate-700"></span>
+								)}
+								<span class="mt-1 text-[11px] leading-tight text-slate-400">{it.comuna}</span>
+							</span>
+						))}
+					</div>
+					<div id="cb-top" class="cb-cerrada hidden"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+)}
+
+{visible && (
+	<script is:inline define:vars={{ items, CIERRE }}>
+		(function () {
+			if (Date.now() <= new Date(CIERRE).getTime() && !new URLSearchParams(location.search).has('vista-previa')) return;
+			var raiz = document.getElementById('consulta-2026-banner'); if (!raiz) return;
+			raiz.querySelectorAll('.cb-abierta').forEach(function (e) { e.classList.add('hidden'); });
+			raiz.querySelectorAll('.cb-cerrada').forEach(function (e) { e.classList.remove('hidden'); });
+			function suma(o) { return Object.keys(o || {}).reduce(function (s, k) { return s + (o[k] || 0); }, 0); }
+			function fmt(x) { return x == null ? '–' : x.toLocaleString('es-CL', { minimumFractionDigits: 1, maximumFractionDigits: 1 }); }
+			function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+			Promise.all(items.map(function (it) {
+				return fetch(it.api, { cache: 'no-store' }).then(function (r) { return r.json(); })
+					.then(function (d) { return d && d.estado === 'cerrada' && d.residentes ? Object.assign({ R: d.residentes }, it) : null; })
+					.catch(function () { return null; });
+			})).then(function (lista) {
+				var ok = lista.filter(Boolean); if (!ok.length) return;
+				var ap = 0, apN = 0, nS = 0, nN = 0, part = 0;
+				ok.forEach(function (r) {
+					ap += r.R.aprueba.aprueba || 0; apN += suma(r.R.aprueba); part += r.R.n;
+					if (r.R.nota.prom != null) { nS += r.R.nota.prom * r.R.nota.n; nN += r.R.nota.n; }
+				});
+				var k = document.getElementById('cb-kpis');
+				k.innerHTML = [
+					[apN ? Math.round(ap / apN * 100) + '%' : '–', 'aprobación regional'],
+					[fmt(nN ? nS / nN : null), 'nota promedio (1 a 7)'],
+					[part.toLocaleString('es-CL'), 'vecinos participaron'],
+					[ok.filter(function (r) { return r.R.n >= 30; }).length + ' de 15', 'comunas en el ranking'],
+				].map(function (x) { return '<div class="rounded-xl border border-white/10 bg-white/5 px-4 py-3"><p class="text-2xl font-bold text-white tabular-nums">' + x[0] + '</p><p class="text-xs text-slate-400">' + x[1] + '</p></div>'; }).join('');
+				k.classList.remove('hidden'); k.classList.add('grid');
+				var top = ok.filter(function (r) { return r.R.n >= 30 && r.R.nota.prom != null; }).sort(function (a, b) { return b.R.nota.prom - a.R.nota.prom; }).slice(0, 3);
+				document.getElementById('cb-top').innerHTML = '<p class="mb-3 text-xs font-semibold tracking-widest text-slate-400 uppercase">Mejor evaluados</p>' +
+					top.map(function (r, i) {
+						return '<div class="flex items-center gap-4 border-t border-white/10 py-3"><span class="w-5 text-lg font-bold text-slate-500">' + (i + 1) + '</span>' +
+							(r.foto ? '<img src="' + esc(r.foto) + '" alt="" class="h-12 w-12 rounded-full object-cover object-top">' : '') +
+							'<span class="min-w-0 flex-1"><span class="block font-semibold text-white">' + esc(r.comuna) + '</span><span class="block truncate text-sm text-slate-400">' + esc(r.alcalde) + '</span></span>' +
+							'<span class="rounded-md bg-white/10 px-2.5 py-1 text-lg font-bold text-white tabular-nums">' + fmt(r.R.nota.prom) + '</span></div>';
+					}).join('');
+			});
+		})();
+	</script>
+)}
