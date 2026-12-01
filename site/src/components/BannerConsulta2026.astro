@@ -4,9 +4,11 @@ import { autoridades, comunas, fotoAutoridad } from '../lib/datos';
 // Bloque de portada para la consulta ciudadana 2026. Hasta el cierre invita a
 // participar; desde el 16-dic lee los resultados agregados de los 15 diarios
 // (mismos endpoints que /consulta-ciudadana-2026/) y muestra el resumen.
-// Se deja de mostrar después de RETIRO (el sitio se recompila cada semana).
+// Se deja de mostrar después de RETIRO: al compilar (los lunes) y, para no
+// esperar la recompilación, también en el navegador.
 const CIERRE = '2026-12-15T23:59:59-03:00';
-const RETIRO = new Date('2027-01-31T23:59:59-03:00');
+const RETIRO_ISO = '2026-12-31T23:59:59-03:00';
+const RETIRO = new Date(RETIRO_ISO);
 const visible = new Date() < RETIRO;
 
 const SITIOS: [string, string][] = [
@@ -94,8 +96,9 @@ const items = SITIOS.map(([id, url]) => {
 )}
 
 {visible && (
-	<script is:inline define:vars={{ items, CIERRE }}>
+	<script is:inline define:vars={{ items, CIERRE, RETIRO_ISO }}>
 		(function () {
+			if (Date.now() > new Date(RETIRO_ISO).getTime()) { var b = document.getElementById('consulta-2026-banner'); if (b) b.remove(); return; }
 			if (Date.now() <= new Date(CIERRE).getTime() && !new URLSearchParams(location.search).has('vista-previa')) return;
 			var raiz = document.getElementById('consulta-2026-banner'); if (!raiz) return;
 			raiz.querySelectorAll('.cb-abierta').forEach(function (e) { e.classList.add('hidden'); });
