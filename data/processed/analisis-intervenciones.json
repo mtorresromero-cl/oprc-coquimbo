@@ -1581,87 +1581,47 @@
         "n": 158
       },
       {
-        "palabra": "sesión",
-        "n": 168
-      },
-      {
         "palabra": "gobierno",
         "n": 288
-      },
-      {
-        "palabra": "ministerio",
-        "n": 145
       },
       {
         "palabra": "debe",
         "n": 200
       },
       {
+        "palabra": "personas",
+        "n": 177
+      },
+      {
         "palabra": "seguridad",
         "n": 209
-      },
-      {
-        "palabra": "agua",
-        "n": 150
-      },
-      {
-        "palabra": "importante",
-        "n": 134
-      },
-      {
-        "palabra": "puede",
-        "n": 286
-      },
-      {
-        "palabra": "sino",
-        "n": 182
       },
       {
         "palabra": "nacional",
         "n": 145
       },
       {
-        "palabra": "chile",
-        "n": 213
-      },
-      {
-        "palabra": "personas",
-        "n": 177
-      },
-      {
-        "palabra": "artículo",
-        "n": 173
+        "palabra": "sesión",
+        "n": 168
       },
       {
         "palabra": "proyecto",
         "n": 505
       },
       {
-        "palabra": "recursos",
-        "n": 239
-      },
-      {
-        "palabra": "quiero",
-        "n": 183
-      },
-      {
-        "palabra": "familias",
-        "n": 257
-      },
-      {
-        "palabra": "país",
-        "n": 282
+        "palabra": "artículo",
+        "n": 173
       },
       {
         "palabra": "región",
         "n": 351
       },
       {
-        "palabra": "ciento",
-        "n": 141
+        "palabra": "puede",
+        "n": 286
       },
       {
-        "palabra": "además",
+        "palabra": "importante",
         "n": 134
       },
       {
@@ -1669,12 +1629,52 @@
         "n": 154
       },
       {
+        "palabra": "sino",
+        "n": 182
+      },
+      {
+        "palabra": "además",
+        "n": 134
+      },
+      {
+        "palabra": "país",
+        "n": 282
+      },
+      {
         "palabra": "coquimbo",
         "n": 359
       },
       {
+        "palabra": "ministerio",
+        "n": 145
+      },
+      {
+        "palabra": "agua",
+        "n": 150
+      },
+      {
+        "palabra": "familias",
+        "n": 257
+      },
+      {
+        "palabra": "chile",
+        "n": 213
+      },
+      {
+        "palabra": "recursos",
+        "n": 239
+      },
+      {
+        "palabra": "ciento",
+        "n": 141
+      },
+      {
         "palabra": "comisión",
         "n": 139
+      },
+      {
+        "palabra": "quiero",
+        "n": 183
       }
     ],
     "enlaces": [

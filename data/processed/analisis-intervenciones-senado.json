@@ -881,104 +881,104 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "ciento",
-        "n": 70
+        "palabra": "seguridad",
+        "n": 60
       },
       {
         "palabra": "nacional",
         "n": 56
       },
       {
-        "palabra": "vamos",
-        "n": 61
-      },
-      {
-        "palabra": "puede",
-        "n": 87
-      },
-      {
-        "palabra": "decir",
-        "n": 72
-      },
-      {
-        "palabra": "ambiental",
-        "n": 57
-      },
-      {
-        "palabra": "ahora",
-        "n": 56
-      },
-      {
-        "palabra": "región",
-        "n": 91
-      },
-      {
-        "palabra": "quiero",
-        "n": 108
+        "palabra": "comisión",
+        "n": 133
       },
       {
         "palabra": "país",
         "n": 68
       },
       {
-        "palabra": "importante",
-        "n": 57
+        "palabra": "decir",
+        "n": 72
       },
       {
-        "palabra": "materia",
-        "n": 56
-      },
-      {
-        "palabra": "acuerdo",
-        "n": 64
-      },
-      {
-        "palabra": "seguridad",
-        "n": 60
-      },
-      {
-        "palabra": "gobierno",
-        "n": 114
-      },
-      {
-        "palabra": "sino",
-        "n": 82
-      },
-      {
-        "palabra": "chile",
-        "n": 105
-      },
-      {
-        "palabra": "creo",
-        "n": 55
-      },
-      {
-        "palabra": "forma",
-        "n": 58
-      },
-      {
-        "palabra": "sistema",
-        "n": 75
+        "palabra": "coquimbo",
+        "n": 79
       },
       {
         "palabra": "proyecto",
         "n": 234
       },
       {
+        "palabra": "acuerdo",
+        "n": 64
+      },
+      {
+        "palabra": "sino",
+        "n": 82
+      },
+      {
+        "palabra": "forma",
+        "n": 58
+      },
+      {
+        "palabra": "chile",
+        "n": 105
+      },
+      {
+        "palabra": "ambiental",
+        "n": 57
+      },
+      {
+        "palabra": "vamos",
+        "n": 61
+      },
+      {
+        "palabra": "ciento",
+        "n": 70
+      },
+      {
+        "palabra": "sistema",
+        "n": 75
+      },
+      {
+        "palabra": "puede",
+        "n": 87
+      },
+      {
+        "palabra": "región",
+        "n": 91
+      },
+      {
         "palabra": "entonces",
         "n": 105
       },
       {
-        "palabra": "comisión",
-        "n": 133
+        "palabra": "ahora",
+        "n": 56
+      },
+      {
+        "palabra": "creo",
+        "n": 55
+      },
+      {
+        "palabra": "gobierno",
+        "n": 114
+      },
+      {
+        "palabra": "importante",
+        "n": 57
+      },
+      {
+        "palabra": "quiero",
+        "n": 108
       },
       {
         "palabra": "ejecutivo",
         "n": 66
       },
       {
-        "palabra": "coquimbo",
-        "n": 79
+        "palabra": "materia",
+        "n": 56
       }
     ],
     "enlaces": [
@@ -2472,7 +2472,7 @@
   "participacion": {
     "daniel-ignacio-nunez-arancibia-senador": {
       "intervenciones": 53,
-      "segundos": 5593,
+      "segundos": 5594,
       "con_texto": 53
     },
     "matias-walker-prieto-senador": {
@@ -2482,12 +2482,12 @@
     },
     "sergio-alfredo-gahona-salazar-senador": {
       "intervenciones": 25,
-      "segundos": 2387,
+      "segundos": 2388,
       "con_texto": 25
     }
   },
   "segundos_estimados": true,
-  "tasa_palabras_por_segundo_calibracion": 4.162686850772738,
+  "tasa_palabras_por_segundo_calibracion": 4.161581706777841,
   "ultima_fecha_registrada": "2026-08-18",
   "total_intervenciones": 126,
   "total_con_texto": 126,

@@ -599,9 +599,9 @@
     "mes": 9,
     "categoria": "gastos_operacionales",
     "publicado": 1,
-    "monto": 0.0,
+    "monto": 7709651.0,
     "cantidad": null,
-    "detalle": "[{\"concepto\": \"TRASPASO DESDE GASTOS OPERACIONALES A ASIGNACIÓN PERSONAL DE APOYO\", \"monto\": 0}, {\"concepto\": \"TELEFONÍA\", \"monto\": 0}, {\"concepto\": \"TRASLACIÓN\", \"monto\": 0}, {\"concepto\": \"DIFUSIÓN\", \"monto\": 0}, {\"concepto\": \"ACTIVIDADES DESTINADAS A LA INTERACCIÓN CON LA COMUNIDAD\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE INMUEBLE\", \"monto\": 0}, {\"concepto\": \"CONSUMOS BÁSICOS\", \"monto\": 0}, {\"concepto\": \"EQUIPAMIENTO OFICINA PARLAMENTARIA\", \"monto\": 0}, {\"concepto\": \"MATERIALES DE OFICINA\", \"monto\": 0}, {\"concepto\": \"CORRESPONDENCIA\", \"monto\": 0}, {\"concepto\": \"GASTOS DE MANTENCIÓN OFICINA PARLAMENTARIA (INMUEBLE)\", \"monto\": 0}, {\"concepto\": \"REPARACIONES LOCATIVAS DEL INMUEBLE\", \"monto\": 0}, {\"concepto\": \"HABILITACIÓN DE SEDES PARLAMENTARIAS (CON AUTORIZACIÓN DE CRAP)\", \"monto\": 0}, {\"concepto\": \"SEGUROS DE BIENES\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINAS VIRTUALES\", \"monto\": 0}, {\"concepto\": \"SERVICIOS WEB\", \"monto\": 0}, {\"concepto\": \"CONTRATACIÓN SERVICIO DE ALMACENAMIENTO\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"MANTENCION Y REPARACIÓN DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"SERVICIOS MENORES\", \"monto\": 0}, {\"concepto\": \"COVID-19 PERSONAL DE APOYO\", \"monto\": 0}]",
+    "detalle": "[{\"concepto\": \"TRASPASO DESDE GASTOS OPERACIONALES A ASIGNACIÓN PERSONAL DE APOYO\", \"monto\": 1272525.0}, {\"concepto\": \"TELEFONÍA\", \"monto\": 25990.0}, {\"concepto\": \"TRASLACIÓN\", \"monto\": 3692613.0}, {\"concepto\": \"DIFUSIÓN\", \"monto\": 952000.0}, {\"concepto\": \"ACTIVIDADES DESTINADAS A LA INTERACCIÓN CON LA COMUNIDAD\", \"monto\": 350163.0}, {\"concepto\": \"ARRIENDO DE INMUEBLE\", \"monto\": 712000.0}, {\"concepto\": \"CONSUMOS BÁSICOS\", \"monto\": 0}, {\"concepto\": \"EQUIPAMIENTO OFICINA PARLAMENTARIA\", \"monto\": 0}, {\"concepto\": \"MATERIALES DE OFICINA\", \"monto\": 45541.0}, {\"concepto\": \"CORRESPONDENCIA\", \"monto\": 0}, {\"concepto\": \"GASTOS DE MANTENCIÓN OFICINA PARLAMENTARIA (INMUEBLE)\", \"monto\": 0}, {\"concepto\": \"REPARACIONES LOCATIVAS DEL INMUEBLE\", \"monto\": 0}, {\"concepto\": \"HABILITACIÓN DE SEDES PARLAMENTARIAS (CON AUTORIZACIÓN DE CRAP)\", \"monto\": 0}, {\"concepto\": \"SEGUROS DE BIENES\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINAS VIRTUALES\", \"monto\": 0}, {\"concepto\": \"SERVICIOS WEB\", \"monto\": 0}, {\"concepto\": \"CONTRATACIÓN SERVICIO DE ALMACENAMIENTO\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"MANTENCION Y REPARACIÓN DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"SERVICIOS MENORES\", \"monto\": 658819.0}, {\"concepto\": \"COVID-19 PERSONAL DE APOYO\", \"monto\": 0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1177"
   },
   {
@@ -620,10 +620,10 @@
     "anno": 2026,
     "mes": 11,
     "categoria": "gastos_operacionales",
-    "publicado": 0,
-    "monto": null,
+    "publicado": 1,
+    "monto": 0.0,
     "cantidad": null,
-    "detalle": null,
+    "detalle": "[{\"concepto\": \"TRASPASO DESDE GASTOS OPERACIONALES A ASIGNACIÓN PERSONAL DE APOYO\", \"monto\": 0}, {\"concepto\": \"TELEFONÍA\", \"monto\": 0}, {\"concepto\": \"TRASLACIÓN\", \"monto\": 0}, {\"concepto\": \"DIFUSIÓN\", \"monto\": 0}, {\"concepto\": \"ACTIVIDADES DESTINADAS A LA INTERACCIÓN CON LA COMUNIDAD\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE INMUEBLE\", \"monto\": 0}, {\"concepto\": \"CONSUMOS BÁSICOS\", \"monto\": 0}, {\"concepto\": \"EQUIPAMIENTO OFICINA PARLAMENTARIA\", \"monto\": 0}, {\"concepto\": \"MATERIALES DE OFICINA\", \"monto\": 0}, {\"concepto\": \"CORRESPONDENCIA\", \"monto\": 0}, {\"concepto\": \"GASTOS DE MANTENCIÓN OFICINA PARLAMENTARIA (INMUEBLE)\", \"monto\": 0}, {\"concepto\": \"REPARACIONES LOCATIVAS DEL INMUEBLE\", \"monto\": 0}, {\"concepto\": \"HABILITACIÓN DE SEDES PARLAMENTARIAS (CON AUTORIZACIÓN DE CRAP)\", \"monto\": 0}, {\"concepto\": \"SEGUROS DE BIENES\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINAS VIRTUALES\", \"monto\": 0}, {\"concepto\": \"SERVICIOS WEB\", \"monto\": 0}, {\"concepto\": \"CONTRATACIÓN SERVICIO DE ALMACENAMIENTO\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"MANTENCION Y REPARACIÓN DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"SERVICIOS MENORES\", \"monto\": 0}, {\"concepto\": \"COVID-19 PERSONAL DE APOYO\", \"monto\": 0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1177"
   },
   {
