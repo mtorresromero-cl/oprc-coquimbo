@@ -881,56 +881,16 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "seguridad",
-        "n": 60
-      },
-      {
         "palabra": "nacional",
         "n": 56
       },
       {
-        "palabra": "comisión",
-        "n": 133
-      },
-      {
-        "palabra": "país",
-        "n": 68
-      },
-      {
-        "palabra": "decir",
-        "n": 72
-      },
-      {
-        "palabra": "coquimbo",
-        "n": 79
-      },
-      {
-        "palabra": "proyecto",
-        "n": 234
-      },
-      {
-        "palabra": "acuerdo",
-        "n": 64
-      },
-      {
-        "palabra": "sino",
-        "n": 82
-      },
-      {
-        "palabra": "forma",
-        "n": 58
-      },
-      {
-        "palabra": "chile",
-        "n": 105
-      },
-      {
-        "palabra": "ambiental",
+        "palabra": "importante",
         "n": 57
       },
       {
-        "palabra": "vamos",
-        "n": 61
+        "palabra": "región",
+        "n": 91
       },
       {
         "palabra": "ciento",
@@ -941,44 +901,84 @@
         "n": 75
       },
       {
-        "palabra": "puede",
-        "n": 87
-      },
-      {
-        "palabra": "región",
-        "n": 91
+        "palabra": "ambiental",
+        "n": 57
       },
       {
         "palabra": "entonces",
         "n": 105
       },
       {
-        "palabra": "ahora",
-        "n": 56
-      },
-      {
-        "palabra": "creo",
-        "n": 55
-      },
-      {
-        "palabra": "gobierno",
-        "n": 114
-      },
-      {
-        "palabra": "importante",
-        "n": 57
+        "palabra": "sino",
+        "n": 82
       },
       {
         "palabra": "quiero",
         "n": 108
       },
       {
-        "palabra": "ejecutivo",
-        "n": 66
+        "palabra": "creo",
+        "n": 55
+      },
+      {
+        "palabra": "forma",
+        "n": 58
+      },
+      {
+        "palabra": "ahora",
+        "n": 56
+      },
+      {
+        "palabra": "comisión",
+        "n": 133
+      },
+      {
+        "palabra": "chile",
+        "n": 105
+      },
+      {
+        "palabra": "gobierno",
+        "n": 114
+      },
+      {
+        "palabra": "vamos",
+        "n": 61
+      },
+      {
+        "palabra": "puede",
+        "n": 87
+      },
+      {
+        "palabra": "país",
+        "n": 68
       },
       {
         "palabra": "materia",
         "n": 56
+      },
+      {
+        "palabra": "seguridad",
+        "n": 60
+      },
+      {
+        "palabra": "proyecto",
+        "n": 234
+      },
+      {
+        "palabra": "decir",
+        "n": 72
+      },
+      {
+        "palabra": "acuerdo",
+        "n": 64
+      },
+      {
+        "palabra": "coquimbo",
+        "n": 79
+      },
+      {
+        "palabra": "ejecutivo",
+        "n": 66
       }
     ],
     "enlaces": [

@@ -1280,10 +1280,10 @@
     "anno": 2026,
     "mes": 11,
     "categoria": "personal_apoyo",
-    "publicado": 0,
-    "monto": null,
-    "cantidad": null,
-    "detalle": null,
+    "publicado": 1,
+    "monto": 7880000.0,
+    "cantidad": 6,
+    "detalle": "[{\"nombre\": \"BENÍTEZ CARMONA MARÍA JOSÉ\", \"cargo\": \"Profesional\", \"renta\": 1100000.0}, {\"nombre\": \"GALLEGUILLOS CASTILLO PABLO ENRIQUE\", \"cargo\": \"Administrativo\", \"renta\": 700000.0}, {\"nombre\": \"GONZALEZ CHAPERON OSCAR IGNACIO\", \"cargo\": \"Profesional\", \"renta\": 2260000.0}, {\"nombre\": \"PALLAMAR URZUA JUAN PABLO\", \"cargo\": \"Profesional\", \"renta\": 1170000.0}, {\"nombre\": \"SILVA VILLANUEVA DANIEL LEOPOLDO\", \"cargo\": \"Profesional\", \"renta\": 1800000.0}, {\"nombre\": \"VALDES ANDRADES MARILUZ EMILIANA\", \"cargo\": \"Administrativo\", \"renta\": 850000.0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1142"
   },
   {
@@ -1291,9 +1291,9 @@
     "anno": 2026,
     "mes": 12,
     "categoria": "personal_apoyo",
-    "publicado": 1,
+    "publicado": 0,
     "monto": null,
-    "cantidad": 0,
+    "cantidad": null,
     "detalle": null,
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1142"
   },

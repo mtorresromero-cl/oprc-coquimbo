@@ -1,353 +1,326 @@
 [
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-11-18",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-12-01",
     "rol": "coautor",
-    "boletin": "18910-03",
-    "titulo": "Establece la participación de los trabajadores en los directorios de las empresas públicas",
+    "boletin": "18943-35",
+    "titulo": "Modifica la ley N° 20.422, para garantizar condiciones adecuadas de ubicación, visibilidad, acompañamiento de las personas con discapacidad en espectáculos públicos",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19595&prmBOLETIN=18910-03"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19622&prmBOLETIN=18943-35"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-11-09",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-11-16",
     "rol": "coautor",
-    "boletin": "18878-07",
-    "titulo": "Modifica la ley N° 19.856, para excluir del beneficio de reducción de condena a los condenados por narcotráfico, homicidio, delitos sexuales, secuestro, trata de personas, extorsión, crimen organizado y terrorismo",
+    "boletin": "18895-35",
+    "titulo": "Introduce la obligación de difusión de normas de buen trato hacia las personas mayores en el servicio privado de transporte de pasajeros",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19567&prmBOLETIN=18878-07"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19578&prmBOLETIN=18895-35"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-11-04",
+    "rol": "coautor",
+    "boletin": "18863-33",
+    "titulo": "Modifica el Código de Aguas para ordenar la formulación de los Planes Estratégicos de Recursos Hídricos en Cuencas, darles eficacia en las decisiones sobre el recurso e incorporar los ecosistemas hídricos entre sus contenidos",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19547&prmBOLETIN=18863-33"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-11-02",
+    "rol": "coautor",
+    "boletin": "18844-07",
+    "titulo": "Modifica la Carta Fundamental para establecer la imposibilidad del retiro de utilidades por parte de las administradoras de fondos de pensiones en caso de pérdidas atribuidas a decisiones de inversión cuyo riesgo haya sido advertido por el ente regulador",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19526&prmBOLETIN=18844-07"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-11-02",
+    "rol": "coautor",
+    "boletin": "18843-07",
+    "titulo": "Modifica el Código Penal y la ley N° 18010 para sancionar la usura agravada en los préstamos informales denominados \"gota a gota\" y su cobranza mediante violencia o intimidación",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19529&prmBOLETIN=18843-07"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-11-02",
+    "rol": "coautor",
+    "boletin": "18842-07",
+    "titulo": "Modifica la ley N° 19.856 y el Código Procesal Penal para precisar la aplicación inmediata de las exclusiones del artículo 17 al beneficio de reducción de condena e incorporar la participación de la víctima",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19528&prmBOLETIN=18842-07"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-26",
+    "rol": "coautor",
+    "boletin": "18828-11",
+    "titulo": "Modifica la ley N° 20.606, sobre composición nutricional de los alimentos y su publicidad, para exigir una oferta mínima de alimentos sin sellos de advertencia en las máquinas expendedoras instaladas en lugares accesibles al público",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19513&prmBOLETIN=18828-11"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-26",
+    "rol": "coautor",
+    "boletin": "18827-11",
+    "titulo": "Modifica la ley N° 19.419, que regula actividades que indica relacionadas con el tabaco, para suprimir la excepción que permite habilitar lugares para fumar en recintos deportivos, gimnasios y estadios",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19514&prmBOLETIN=18827-11"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-26",
+    "rol": "coautor",
+    "boletin": "18823-35",
+    "titulo": "Modifica la ley N° 20.422, para incorporar las necesidades de las personas ostomizadas en las condiciones de accesibilidad universal de los servicios higiénicos",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19512&prmBOLETIN=18823-35"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-23",
+    "rol": "coautor",
+    "boletin": "18871-13",
+    "titulo": "Modifica el Código del Trabajo con el objeto de eliminar la distinción por edad en el ingreso mínimo mensual para trabajadores y trabajadoras mayores de 65 años que realicen las mismas funciones y se encuentren afectos a una misma jornada de trabajo",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19544&prmBOLETIN=18871-13"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-21",
+    "rol": "coautor",
+    "boletin": "18815-06",
+    "titulo": "Modifica la ley N° 18.575, orgánica constitucional de Bases Generales de la Administración del Estado, para ampliar las incompatibilidades y establecer una inhabilidad de cuatro años a exautoridades y exfuncionarios directivos del Ministerio de Obras Públicas para desempeñarse en empresas concesionarias que mantengan contratos vigentes con el Estado",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19495&prmBOLETIN=18815-06"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-21",
+    "rol": "coautor",
+    "boletin": "18825-09",
+    "titulo": "Modifica textos legales que indica para incorporar la gestión integral de las aguas lluvias",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19507&prmBOLETIN=18825-09"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-20",
+    "rol": "coautor",
+    "boletin": "18807-07",
+    "titulo": "Modifica el Código Procesal Penal para hacer improcedente el arresto domiciliario y la caución económica, y consagrar la prisión preventiva preferente por peligro de fuga tras veredicto o sentencia condenatoria por delitos sexuales cometidos contra menores de edad",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19494&prmBOLETIN=18807-07"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-15",
+    "rol": "coautor",
+    "boletin": "18785-06",
+    "titulo": "Modifica la ley N° 18.834, sobre Estatuto Administrativo, para establecer un plazo máximo de duración del sumario administrativo y el cese de pleno derecho de la suspensión preventiva a su vencimiento",
+    "estado": "En tramitación",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19473&prmBOLETIN=18785-06"
+  },
+  {
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "fecha": "2026-10-14",
     "rol": "coautor",
-    "boletin": "18798-07",
-    "titulo": "Modifica el Código Penal para aumentar la pena a quienes graben, exhiban o difundan sus propios delitos en las redes sociales",
+    "boletin": "18782-15",
+    "titulo": "Modifica la ley N°18.290, de Tránsito, para establecer el uso preferente del asiento contiguo al conductor en taxis colectivos para personas con discapacidad, personas mayores y personas embarazadas",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19485&prmBOLETIN=18798-07"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19459&prmBOLETIN=18782-15"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-10-14",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-09",
     "rol": "coautor",
-    "boletin": "18796-13",
-    "titulo": "Establece la obligatoriedad de informar al candidato el resultado del proceso de contratación",
+    "boletin": "18787-35",
+    "titulo": "Regula la prevención y protección penal eficaz de los adultos mayores",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19477&prmBOLETIN=18796-13"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19481&prmBOLETIN=18787-35"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-10-07",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-10-08",
     "rol": "coautor",
-    "boletin": "18776-02",
-    "titulo": "Modifica la ley N° 17.798, sobre control de armas, con objeto de perfeccionar la regulación de la heredabilidad de las armas de fuego inscritas",
+    "boletin": "18786-03",
+    "titulo": "Modifica diversos cuerpos legales para facilitar la formalización, funcionamiento y desarrollo de las MIPYMES",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19460&prmBOLETIN=18776-02"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19476&prmBOLETIN=18786-03"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-10-06",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-09-25",
     "rol": "coautor",
-    "boletin": "18766-06",
-    "titulo": "Modifica la ley N° 18.603, orgánica constitucional de los partidos políticos, para establecer la inhabilidad de afiliación y la cesación de la militancia de los condenados por los delitos que indica",
+    "boletin": "18739-02",
+    "titulo": "Modifica la ley N° 18.916, que aprueba el Código Aeronáutico para la modernización e integración de nuevas medidas de seguridad en materia aeronáutica",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19466&prmBOLETIN=18766-06"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19426&prmBOLETIN=18739-02"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "fecha": "2026-09-09",
     "rol": "coautor",
-    "boletin": "18693-06",
-    "titulo": "Incorpora la dimensión animal en la gestión del riesgo de desastres",
+    "boletin": "18691-07",
+    "titulo": "Modifica el Código Penal para extender el delito de abigeato a la sustracción de aves de corral destinadas a la actividad pecuaria",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19375&prmBOLETIN=18693-06"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19377&prmBOLETIN=18691-07"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-09-02",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-09-07",
     "rol": "coautor",
-    "boletin": "18677-07",
-    "titulo": "Modifica la Carta Fundamental para aumentar el porcentaje del presupuesto anual que el Presidente de la República puede destinar a la atención de necesidades impostergables derivadas de calamidades públicas y otras emergencias",
+    "boletin": "18682-34",
+    "titulo": "Fortalece la protección de las mujeres víctimas de violencia y de las víctimas de violencia intrafamiliar, agravando la sanción aplicable al quebrantamiento de resoluciones judiciales dictadas en su favor",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19362&prmBOLETIN=18677-07"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19359&prmBOLETIN=18682-34"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-08-24",
-    "rol": "coautor",
-    "boletin": "18656-01",
-    "titulo": "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19339&prmBOLETIN=18656-01"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-08-19",
-    "rol": "coautor",
-    "boletin": "18653-08",
-    "titulo": "Modifica el decreto ley N° 1.350, de 1976, que crea la Corporación Nacional del Cobre de Chile, con el propósito de suprimir la participación de representantes de los trabajadores en su directorio",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19336&prmBOLETIN=18653-08"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-08-18",
-    "rol": "coautor",
-    "boletin": "18650-01",
-    "titulo": "Modifica la ley Nº 20.283, a fin de establecer un procedimiento simplificado para la aprobación de planes de manejo forestal en los casos que indica",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19335&prmBOLETIN=18650-01"
-  },
-  {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-08-14",
-    "rol": "coautor",
-    "boletin": "18612-07",
-    "titulo": "Modifica diversos cuerpos legales para fortalecer la protección de redes de suministro de servicios públicos o domiciliarios",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19283&prmBOLETIN=18612-07"
-  },
-  {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "fecha": "2026-08-12",
     "rol": "coautor",
-    "boletin": "18610-07",
-    "titulo": "Modifica la Constitución Política para disponer un plazo de prescripción en las acciones de cobro de los créditos otorgados conforme a la ley N° 20.027, sobre financiamiento de estudios de educación superior",
+    "boletin": "18605-15",
+    "titulo": "Modifica la ley N°18.290, de Tránsito, para disponer como infracción gravísima supuestos en que la víctima es una persona adulta mayor, con discapacidad o neurodivergente",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19285&prmBOLETIN=18610-07"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19289&prmBOLETIN=18605-15"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-08-12",
-    "rol": "coautor",
-    "boletin": "18600-06",
-    "titulo": "Declara feriado nacional el 17 de septiembre de 2026",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19287&prmBOLETIN=18600-06"
-  },
-  {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-08-12",
-    "rol": "coautor",
-    "boletin": "18606-08",
-    "titulo": "Regula situación de labores mineras abandonadas",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19288&prmBOLETIN=18606-08"
-  },
-  {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "fecha": "2026-08-11",
     "rol": "coautor",
-    "boletin": "18594-25",
-    "titulo": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección",
+    "boletin": "18604-07",
+    "titulo": "Modifica el Código Penal para agravar la pena por la receptación de vehículos en supuestos que indica",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19277&prmBOLETIN=18594-25"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19282&prmBOLETIN=18604-07"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
     "fecha": "2026-08-05",
     "rol": "coautor",
-    "boletin": "18563-07",
-    "titulo": "Incorpora en el Código Penal el delito de apología pública a la discriminación, el maltrato y el abuso sexual en contra de niños, niñas, adolescentes y personas con discapacidad",
+    "boletin": "18566-07",
+    "titulo": "Dispone un sistema general de control de consumo de drogas en las autoridades que indica",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19246&prmBOLETIN=18563-07"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19245&prmBOLETIN=18566-07"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-08-04",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-07-22",
     "rol": "coautor",
-    "boletin": "18541-06",
-    "titulo": "Modifica el Código Penal para incorporar una agravante en caso de robo o hurto cometido durante situaciones de desastre natural o evacuación preventiva",
+    "boletin": "18511-07",
+    "titulo": "Incorpora a las víctimas de los delitos de estafa y otros engaños como personas de atención prioritaria en el Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19219&prmBOLETIN=18541-06"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19199&prmBOLETIN=18511-07"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-07-29",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-07-21",
     "rol": "coautor",
-    "boletin": "18527-04",
-    "titulo": "Modifica la ley N°21.091, sobre educación superior, para que los establecimientos promuevan la inserción laboral y empleabilidad de sus egresados",
+    "boletin": "18509-35",
+    "titulo": "Modifica la ley N°20.422, sobre igualdad de oportunidades e inclusión social de personas con discapacidad, para especificar el deber de señalización auditiva de estaciones y paradas en los servicios de transporte público",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19210&prmBOLETIN=18527-04"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19192&prmBOLETIN=18509-35"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-07-23",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-07-05",
     "rol": "coautor",
-    "boletin": "18514-07",
-    "titulo": "Protege la integridad psíquica de los funcionarios que participen como agentes encubiertos o reveladores en investigaciones de delitos sexuales contra niños, niñas y adolescentes",
+    "boletin": "18450-01",
+    "titulo": "Establece exigencias mínimas de factibilidad sanitaria y acreditación de derechos de agua en la etapa de subdivisión rural",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19197&prmBOLETIN=18514-07"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19137&prmBOLETIN=18450-01"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-07-14",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-06-17",
     "rol": "coautor",
-    "boletin": "18484-15",
-    "titulo": "Modifica la ley N°18.290, de Tránsito, para que las escuelas de conducción instruyan programas sobre defensa y reacción ante actos delictuales de alta connotación",
+    "boletin": "18402-33",
+    "titulo": "Modifica el Código de Aguas para fortalecer la protección de nacientes, vertientes y cabeceras de cuenca",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19167&prmBOLETIN=18484-15"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19071&prmBOLETIN=18402-33"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-07-06",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-06-16",
     "rol": "coautor",
-    "boletin": "18453-13",
-    "titulo": "Reconoce equivalencias a la experiencia laboral para promover la inserción laboral de las personas jóvenes",
+    "boletin": "18398-06",
+    "titulo": "Modifica la ley N° 18.695, orgánica constitucional de Municipalidades, en materia de descanso maternal prenatal y postnatal de las concejalas",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19141&prmBOLETIN=18453-13"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19083&prmBOLETIN=18398-06"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-07-01",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-06-10",
     "rol": "coautor",
-    "boletin": "18448-25",
-    "titulo": "Modifica la ley N°18.961, orgánica constitucional de Carabineros de Chile, en cuanto a los procedimientos de evaluación médica que fundamentan retiros de personal",
+    "boletin": "18354-07",
+    "titulo": "Modifica el artículo 19 N°16 de la Constitución Política, para disponer un procedimiento de negociación de reajustes salariales en el sector público y privado",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19131&prmBOLETIN=18448-25"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19027&prmBOLETIN=18354-07"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-06-18",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-06-09",
     "rol": "coautor",
-    "boletin": "18409-03",
-    "titulo": "Modifica el artículo 38 de la Ley General de Bancos, incorporando nuevas exigencias en materia de seguridad y autenticación para las personas que realicen trámites presenciales ante instituciones bancarias del país",
+    "boletin": "18348-13",
+    "titulo": "Modifica el Código del Trabajo en materia de permiso por fallecimiento de un hijo o de la persona bajo el cuidado personal del trabajador",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19102&prmBOLETIN=18409-03"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19019&prmBOLETIN=18348-13"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-06-15",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-05-12",
     "rol": "coautor",
-    "boletin": "18382-29",
-    "titulo": "Modifica ley N° 19.712, del Deporte, para establecer medidas de seguridad, protección y resguardo de la infancia y la adolescencia, en actividades físicas, deportivas y recreativas",
+    "boletin": "18265-07",
+    "titulo": "Modifica textos legales que indica en materia de procedencia de la prisión preventiva y penas sustitutivas a las privativas y restrictivas de libertad",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19064&prmBOLETIN=18382-29"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18950&prmBOLETIN=18265-07"
   },
   {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-06-12",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-05-09",
     "rol": "coautor",
-    "boletin": "18366-25",
-    "titulo": "Modifica ley N° 21.560 y deroga norma del Código de Justicia Militar",
+    "boletin": "18252-07",
+    "titulo": "Modifica el artículo 38 bis de la Constitución Política de la República",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19043&prmBOLETIN=18366-25"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18915&prmBOLETIN=18252-07"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-06-08",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-05-06",
     "rol": "coautor",
-    "boletin": "18343-16",
-    "titulo": "Modifica el inciso segundo del artículo 355 del Reglamento de la Cámara de Diputados, con el objeto de aumentar el quorum de los acuerdos adoptados por la Comisión de Ética que apliquen sanciones por faltas a los deberes parlamentarios",
+    "boletin": "18249-07",
+    "titulo": "Modifica el artículo 325 del Código Procesal Penal con el objeto de permitir la rendición de prueba anticipada en el juicio oral en caso de incomparecencia injustificada del imputado",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19023&prmBOLETIN=18343-16"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18912&prmBOLETIN=18249-07"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-06-05",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-05-04",
     "rol": "coautor",
-    "boletin": "18330-07",
-    "titulo": "Modifica el Código Procesal Penal para restringir la presentación de querellas por parte de parlamentarios en ejercicio",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19007&prmBOLETIN=18330-07"
+    "boletin": "18237-33",
+    "titulo": "Prorroga el plazo establecido en el artículo segundo transitorio de la ley N° 21.435, que reforma el Código de Aguas",
+    "estado": "Publicado",
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18900&prmBOLETIN=18237-33"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-06-04",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-05-04",
     "rol": "coautor",
-    "boletin": "18325-06",
-    "titulo": "Establece un régimen especial de nacionalización para deportistas de alto rendimiento y proyección internacional",
+    "boletin": "18236-18",
+    "titulo": "Fortalece la protección de las víctimas de violencia intrafamiliar y previene su revictimización",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19003&prmBOLETIN=18325-06"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18899&prmBOLETIN=18236-18"
   },
   {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-06-01",
+    "autoridad_id": "eileen-patricia-urqueta-rojas-diputado",
+    "fecha": "2026-04-07",
     "rol": "coautor",
-    "boletin": "18312-07",
-    "titulo": "Modifica el Código Penal para agravar las sanciones aplicables a ciertos delitos cometidos por asociaciones delictivas o criminales, o por cuenta o encargo de estas",
+    "boletin": "18161-07",
+    "titulo": "Modifica el Código Penal para fortalecer la protección de la comunidad educativa agravando las penas aplicables a los delitos cometidos en contra de docentes y trabajadores de la educación",
     "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18981&prmBOLETIN=18312-07"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-04-29",
-    "rol": "coautor",
-    "boletin": "18235-19",
-    "titulo": "Impone a las plataformas de redes sociales la obligación de eliminar contenido que induzca a la realización de conductas extremas que pongan en riesgo la integridad o salud de las personas",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18897&prmBOLETIN=18235-19"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-04-29",
-    "rol": "coautor",
-    "boletin": "18229-11",
-    "titulo": "Introduce la obligación de contar con desfibriladores externos automáticos en encuentros de fútbol no profesional",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18894&prmBOLETIN=18229-11"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-04-28",
-    "rol": "coautor",
-    "boletin": "18226-15",
-    "titulo": "Autoriza la aplicación de prefijos telefónicos en la identificación de llamadas de cobranza extrajudicial",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18891&prmBOLETIN=18226-15"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-04-28",
-    "rol": "coautor",
-    "boletin": "18227-11",
-    "titulo": "Modifica el Código Sanitario para reforzar las exigencias aplicables al etiquetado de productos alimenticios en materia de fecha de vencimiento",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18892&prmBOLETIN=18227-11"
-  },
-  {
-    "autoridad_id": "bernardo-antonio-salinas-maya-diputado",
-    "fecha": "2026-04-20",
-    "rol": "coautor",
-    "boletin": "18209-04",
-    "titulo": "Establece requisitos de legalidad, transparencia y auditoría para la ejecución de cobros de créditos educativos con garantía estatal",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18873&prmBOLETIN=18209-04"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-04-20",
-    "rol": "coautor",
-    "boletin": "18200-06",
-    "titulo": "Modifica la ley N° 19.886, de bases sobre contratos administrativos de suministro y prestación de servicios, con el objeto de establecer una inhabilidad especial respecto de las personas jurídicas que indica",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18868&prmBOLETIN=18200-06"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-04-20",
-    "rol": "coautor",
-    "boletin": "18199-12",
-    "titulo": "Modifica la ley N° 20.920, que establece marco para la gestión de residuos, la responsabilidad extendida del productor y fomento al reciclaje, para sancionar las infracciones en la gestión de desechos textiles",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18881&prmBOLETIN=18199-12"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-01-20",
-    "rol": "coautor",
-    "boletin": "18068-13",
-    "titulo": "Modifica el Código del Trabajo para imponer al empleador la obligación de proveer a los trabajadores capacitación en respiración cardiopulmonar, en los establecimientos que indica",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18729&prmBOLETIN=18068-13"
-  },
-  {
-    "autoridad_id": "marco-antonio-sulantay-olivares-diputado",
-    "fecha": "2026-01-14",
-    "rol": "coautor",
-    "boletin": "18062-18",
-    "titulo": "Prohíbe el ingreso, registro y uso de redes sociales a personas menores de dieciséis años de edad",
-    "estado": "En tramitación",
-    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18725&prmBOLETIN=18062-18"
+    "url_bcn": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18825&prmBOLETIN=18161-07"
   }
 ]
