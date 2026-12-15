@@ -1168,3 +1168,67 @@ dispare exactamente el día 1.
 | `informe-mensual.yml` | Sin red de seguridad si el `schedule` del día 1 no dispara | 🔴 Alta — resolver antes del 1 de octubre |
 
 ---
+
+## 2026-12-15 — camara.cl empieza a bloquear por reputación de IP, igual que senado.cl
+
+El reordenamiento del cron del 23-11 (correr `intervenciones_sala.py` antes
+de `gasto_parlamentario.py`, ver commit `abf6948`) partía de un diagnóstico
+correcto para ese momento: camara.cl bloqueaba por **volumen sostenido
+dentro de la misma corrida** (el scraper pesado de gastos agotaba la IP y
+el que corría después heredaba el bloqueo). Ese diagnóstico ya no explica
+lo que pasa ahora.
+
+Revisando los logs de las últimas 4 corridas semanales
+(`gh run view <id> --log`):
+
+- **23-nov**: bloqueado en el primer intento, pero los reintentos con
+  backoff lograban pasar — encontró 102 sesiones y trajo datos.
+- **01-dic**: mismo patrón, pero necesitó muchos más reintentos (varias
+  rondas de GET/POST fallidos) antes de lograr pasar algo — diciembre
+  quedó con datos parciales de gasto parlamentario (~12 de 28 registros
+  esperados).
+- **08-dic**: la mayoría de los intentos ya fallaban: se colaban algunas
+  sesiones pero casi nada de contenido real.
+- **15-dic**: bloqueo total. Los 4 reintentos de cada petición (con
+  backoff creciente hasta 60s) fallaron sin excepción, tanto para
+  `intervenciones_sala.py` (`sesiones_sala.aspx`) como para
+  `gasto_parlamentario.py` (`gastosoperacionales.aspx`,
+  `asesoriaexterna.aspx`, `pasajesaereos.aspx`, `personaldepoyo.aspx`).
+
+La progresión semana a semana (pasa casi siempre → pasa a veces → casi
+nunca → nunca) es el mismo patrón que ya vivimos con senado.cl en
+septiembre (ver más arriba): no es un tema de volumen ni de orden de los
+scrapers dentro de una corrida — es que camara.cl está endureciendo el
+bloqueo de reputación sobre los rangos de IP de GitHub Actions a lo largo
+del tiempo, acumulativo entre corridas, no reseteable con un reordenamiento.
+Confirmado que el bloqueo es solo sobre las páginas ASP.NET legacy de
+camara.cl (`sesiones_sala.aspx`, `intervenciones.aspx`, `/diputados/detalle/*.aspx`)
+— los scrapers ya migrados a quieneseljefe.cl (`camara_mociones.py`,
+`camara_asistencia.py`, `camara_votaciones.py`) siguen funcionando bien.
+
+**Consecuencia:** desde el 18-11 no entra ninguna intervención nueva en
+sala de diputados (aunque hubo sesiones reales el 24-11, 1-12 y 7-12), y
+el gasto parlamentario de diciembre quedó incompleto. El bug separado del
+sueldo del alcalde de Ovalle (ver más abajo) no tiene relación con esto —
+es de un set de cargos incompleto en `datos.ts`, ya corregido.
+
+**Sin arreglo de código disponible**, igual que con senado.cl: es un
+bloqueo de infraestructura por IP, no por fingerprint ni por volumen
+dentro de la corrida. La única vía sería cambiar la IP de origen (proxy
+residencial o similar), que es una decisión de infraestructura fuera del
+alcance de este repo por ahora.
+
+### Bug aparte, mismo día: sueldo del alcalde de Ovalle mostraba julio en vez de septiembre
+
+`remuneracionAlcaldesPorComuna()` en `site/src/lib/datos.ts` filtra los
+registros de `remuneracion-autoridad.json` contra un set fijo de cargos
+válidos (`CARGOS_ALCALDE_VALIDOS`) para excluir cargos que no son el de
+alcalde/sa. El scraper de transparencia etiqueta el cargo con variantes de
+texto que cambian según el mes publicado — el registro de julio de Ovalle
+venía como `"ALCALDE ALCALDIA"` (sin barra, sí estaba en el set) y el de
+septiembre como `"ALCALDE / ALCALDIA"` (con barra, no estaba). Al filtrar
+el de septiembre, la función se quedaba con julio como "el más reciente
+válido", aunque había un dato más nuevo en la base. Corregido agregando
+esa variante al set (commit `2a7925f`).
+
+---
