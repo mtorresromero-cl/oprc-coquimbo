@@ -140,7 +140,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 				['#municipios', 'Municipios'],
 				['#mensual', 'Mes a mes'],
 				['#trato-directo', 'Trato directo'],
-				['#publicidad', 'Publicidad'],
+				['#avisos', 'Publicidad'],
 				['#proveedores', 'Proveedores'],
 				['#otros-organismos', 'Otros organismos'],
 				['#probidad', 'Autoridades con empresas proveedoras'],
@@ -339,7 +339,8 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 		</section>
 
 		<!-- ================= PUBLICIDAD ================= -->
-		<section id="publicidad" class="mt-14 scroll-mt-40">
+		<!-- id "avisos" y no "publicidad": EasyList (uBlock, AdBlock, Brave) oculta ###publicidad -->
+		<section id="avisos" class="mt-14 scroll-mt-40">
 			<h2 class="text-xl font-semibold text-slate-900">Publicidad</h2>
 			{vistas.map((v) => (
 				<div data-periodo={v.clave} class={oculto(v.clave)}>
