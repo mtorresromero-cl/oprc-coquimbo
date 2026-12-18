@@ -1263,3 +1263,26 @@ Nueva sección `/compras-publicas/` y bloque "Compras públicas" en cada `/munic
   claves de nivel superior siguen siendo el total, que usa la ficha de cada comuna. La sección de
   autoridades con empresas proveedoras muestra siempre todo el período. Publicidad excluye ahora
   merchandising y señalética aunque vengan con código 8210 (total bajó de $3.288 a $2.779 MM).
+- 2026-12-18: **publicado** (commit `11be2f7`): sección, ficha de comuna, menú Datos y bloque nuevo en
+  la portada (`site/src/pages/index.astro`, último año completo: % sin licitación, comuna con más trato
+  directo, publicidad y autoridades con empresas proveedoras; cada tarjeta enlaza a
+  `/compras-publicas/?anio=AAAA#seccion`). La tabla de medios tiene desplegable con todos los
+  clientes de cada proveedor y aclara que la comuna es la registrada en Mercado Público. Las palabras
+  clave de publicidad se buscan solo en la especificación del comprador: el nombre genérico del
+  producto ("Regalos publicitarios") daba falsos positivos.
+- 2026-12-18: **ojo con la palabra "publicidad" en ids, clases y rutas** (commit `b2a4c44`). EasyList,
+  activa por defecto en uBlock Origin, AdBlock, Brave y bloqueadores de Safari, trae `###publicidad`, y
+  AdGuard Spanish trae `##.publicidad`: la sección entera quedaba oculta para quien navega con
+  bloqueador (el `#publicidad` se marcaba en la URL pero no se veía nada). Se renombró a `#avisos`.
+  Antes de usar un id o una ruta nueva con palabras de ese campo, revisar las listas.
+- 2026-12-18: **nota del blog sin publicar**, a la espera de aprobación de Miguel para el lunes 21-dic:
+  `site/src/content/blog/2026-12-21-avisos-estatales-coquimbo.md` (el slug evita "publicidad" por lo
+  mismo) con imágenes en `site/public/blog/2026-12-21-avisos-estatales-coquimbo/`. Carrusel de 7
+  láminas + una opcional de la Universidad de La Serena en `RRSS/2026-12-21-publicidad-estatal/`,
+  generado con `scripts/carrusel_publicidad.py` (estilo del carrusel de comunicados). Hallazgos: $2.779
+  MM en publicidad ene 2023–nov 2026; El Día 20%; Paihuano $3.722 por habitante al año; menos avisos
+  municipales antes de las municipales de 2024; la Universidad de La Serena es el organismo que más
+  gasta ($484 MM, se triplicó 2023–2025, 63% por Compra Ágil). Pendiente antes de publicar: confirmar
+  que Antonio Puga y Cía. edita El Día, y decidir si se declara que Diarios Comunales Ltda. (RUT
+  76.304.243-K) aparece como proveedor de publicidad ($10,9 MM). La Ley 19.896 quedó fuera de la nota
+  porque no se pudo leer su texto. El blog no filtra fechas futuras: publicar el mismo lunes.
