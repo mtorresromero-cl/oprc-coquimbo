@@ -1286,3 +1286,10 @@ Nueva sección `/compras-publicas/` y bloque "Compras públicas" en cada `/munic
   que Antonio Puga y Cía. edita El Día, y decidir si se declara que Diarios Comunales Ltda. (RUT
   76.304.243-K) aparece como proveedor de publicidad ($10,9 MM). La Ley 19.896 quedó fuera de la nota
   porque no se pudo leer su texto. El blog no filtra fechas futuras: publicar el mismo lunes.
+- 2026-12-18: **montos con y sin IVA.** La caché guarda además `bruto` y `pub_bruto` (total de la OC con
+  impuestos, `MontoTotalOC_PesosChilenos`), y el JSON trae `periodos_iva` junto a `periodos`. La
+  página muestra por defecto **con IVA** (lo que paga el Estado) y tiene un selector "Con IVA / Sin
+  IVA" (`?montos=neto`); la portada usa con IVA. La diferencia ronda 17–18%, no 19%, por proveedores
+  exentos o con boleta de honorarios. Con IVA: total $1,51 billones y publicidad $3.288 MM
+  (neto: $1,30 billones y $2.779 MM). La ficha de cada comuna, el cruce con InfoProbidad, la nota del
+  blog y el carrusel siguen en neto y lo dicen.

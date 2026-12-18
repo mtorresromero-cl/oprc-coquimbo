@@ -107,6 +107,8 @@ export interface Periodo {
 
 export interface ComprasPublicas {
 	periodos: Record<string, Periodo>;
+	// mismos bloques con el total de cada orden con impuestos (IVA)
+	periodos_iva: Record<string, Periodo>;
 	meta: {
 		generado: string;
 		desde: string;

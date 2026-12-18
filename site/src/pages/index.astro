@@ -20,7 +20,8 @@ import { compras, fp, pct, formatoMonto, nombreProveedor } from '../lib/compras'
 // Bloque de portada de Compras públicas: último año completo, para que las
 // cifras sean de un año cerrado y se puedan verificar en /compras-publicas/?anio=AAAA.
 const ANNO_COMPRAS = compras.meta.annos_completos.at(-1)!;
-const comprasAnno = compras.periodos[ANNO_COMPRAS];
+// con IVA, igual que lo que muestra /compras-publicas/ por defecto
+const comprasAnno = compras.periodos_iva[ANNO_COMPRAS];
 const modCompras = comprasAnno.meta.modalidades;
 const totalModCompras = Object.values(modCompras).reduce((s, v) => s + v, 0) || 1;
 const munisCompras = comprasAnno.organismos.filter((o) => o.comuna_id && o.total > 0);
@@ -421,7 +422,7 @@ const ICONOS: Record<string, string> = {
 						<p class="mt-2 max-w-2xl text-base text-slate-600">
 							Qué compran los municipios, el Gobierno Regional y los servicios públicos de la región, a quién y de qué
 							forma. En {ANNO_COMPRAS} comprometieron {formatoMonto(comprasAnno.meta.total)} en{' '}
-							{comprasAnno.meta.oc.toLocaleString('es-CL')} órdenes de compra.
+							{comprasAnno.meta.oc.toLocaleString('es-CL')} órdenes de compra, IVA incluido.
 						</p>
 					</div>
 					<a

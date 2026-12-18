@@ -223,6 +223,10 @@ def compactar(items: pd.DataFrame) -> pd.DataFrame:
             "causal": oc["ProcedenciaOC"].values,
             "neto": neto_clp.values,
             "pub": (neto_clp * prop_pub).round().values,
+            # con impuestos (IVA u otros) = lo que efectivamente se paga; si
+            # falta el total, se usa el neto
+            "bruto": total_clp.fillna(neto_clp).round().values,
+            "pub_bruto": (total_clp.fillna(neto_clp) * prop_pub).round().values,
             "prov_rut": oc["RutSucursal"].str.upper().str.replace(".", "", regex=False).values,
             "prov": oc["NombreProveedor"].str.strip().values,
             "prov_comuna": oc["ComunaProveedor"].values,
@@ -524,6 +528,25 @@ class ChileCompraScraper(BaseScraper):
         pub = df[df["pub"] > 0]
         rubros_region = df.groupby("rubro")["neto"].sum().sort_values(ascending=False).head(12)
 
+        def mensual_de(sub: pd.DataFrame) -> list[dict]:
+            salida = []
+            for mes, g in sub.groupby("mes"):
+                mu = g[g["es_muni"]]
+                salida.append(
+                    {
+                        "mes": mes,
+                        "total": round(float(g["neto"].sum())),
+                        "municipal": round(float(mu["neto"].sum())),
+                        "publicidad": round(float(g["pub"].sum())),
+                        "publicidad_municipal": round(float(mu["pub"].sum())),
+                        "trato_directo": round(
+                            float(g.loc[g["modalidad"] == "trato_directo", "neto"].sum())
+                        ),
+                        "oc": int(len(g)),
+                    }
+                )
+            return salida
+
         def periodo(sub: pd.DataFrame, completos: list[int]) -> dict:
             """Bloque compacto con todo lo que muestra /compras-publicas/ para un
             período (un año o el total). `completos`: años con diciembre cerrado,
@@ -591,7 +614,7 @@ class ChileCompraScraper(BaseScraper):
                     },
                 },
                 "organismos": orgs,
-                "mensual": [m for m in mensual if sub["mes"].min() <= m["mes"] <= sub["mes"].max()],
+                "mensual": mensual_de(sub),
                 "causales_trato_directo": [
                     {"causal": c, "monto": round(float(r["sum"])), "oc": int(r["size"])}
                     for c, r in caus.head(9).iterrows()
@@ -605,9 +628,21 @@ class ChileCompraScraper(BaseScraper):
         periodos = {"todo": periodo(df, annos_completos)}
         for a in annos:
             periodos[str(a)] = periodo(df[df["anno"] == a], [a] if a in annos_completos else [])
+        if "bruto" in df:
+            dfi = df.assign(
+                neto=df["bruto"].fillna(df["neto"]), pub=df["pub_bruto"].fillna(df["pub"])
+            )
+            periodos_iva = {"todo": periodo(dfi, annos_completos)}
+            for a in annos:
+                periodos_iva[str(a)] = periodo(
+                    dfi[dfi["anno"] == a], [a] if a in annos_completos else []
+                )
+        else:
+            periodos_iva = periodos
 
         return {
             "periodos": periodos,
+            "periodos_iva": periodos_iva,
             "meta": {
                 "generado": datetime.now().isoformat(timespec="seconds"),
                 "desde": df["mes"].min(),

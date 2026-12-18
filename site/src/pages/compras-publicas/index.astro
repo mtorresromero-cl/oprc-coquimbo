@@ -27,10 +27,16 @@ const annoParcial = meta.annos.find((a) => !meta.annos_completos.includes(a));
 // renderizados y el script de abajo muestra el elegido (?anio=2024 en la URL).
 const INICIAL = 'todo';
 const CLAVES = [...meta.annos, 'todo'];
+// Montos: con IVA (lo que efectivamente se paga) o netos. Por defecto con IVA; ?montos=neto en la URL.
+const MEDIDA_INICIAL = 'iva';
+const MEDIDAS = [
+	{ clave: 'iva', etiqueta: 'Con IVA' },
+	{ clave: 'neto', etiqueta: 'Sin IVA' },
+];
 const poblacion = Object.fromEntries(comunas.map((c) => [c.id, c.poblacion]));
 
-function vista(clave: string) {
-	const p: Periodo = compras.periodos[clave];
+function vista(clave: string, medida: string) {
+	const p: Periodo = (medida === 'iva' ? compras.periodos_iva : compras.periodos)[clave];
 	const m = p.meta;
 	const totalMod = Object.values(m.modalidades).reduce((s, v) => s + v, 0) || 1;
 	const munis = p.organismos
@@ -67,9 +73,11 @@ function vista(clave: string) {
 				: `en ${clave}`,
 		esTodo,
 		parcial,
+		medida,
+		conIva: medida === 'iva',
 	};
 }
-const vistas = CLAVES.map(vista);
+const vistas = MEDIDAS.flatMap((md) => CLAVES.map((c) => vista(c, md.clave)));
 
 // organismo propio de cada autoridad: su municipalidad (alcalde/concejal)
 // o el Gobierno Regional (gobernador/consejero). Se compara contra el inicio
@@ -96,7 +104,8 @@ function barraModalidades(m: Record<Modalidad, number>) {
 	const t = Object.values(m).reduce((s, v) => s + v, 0) || 1;
 	return MODALIDADES.map((k) => ({ k, w: (100 * m[k]) / t }));
 }
-const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
+const oculto = (v: { clave: string; medida: string }) =>
+	v.clave === INICIAL && v.medida === MEDIDA_INICIAL ? '' : 'hidden';
 ---
 
 <Layout
@@ -118,7 +127,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 
 	<!-- barra de período: queda fija bajo el encabezado al hacer scroll -->
 	<div data-barra-periodo class="sticky top-[80px] z-10 border-b border-slate-200 bg-white/95 backdrop-blur">
-		<div class="mx-auto flex max-w-6xl flex-nowrap items-center gap-2 overflow-x-auto px-6 py-2.5 sm:py-3">
+		<div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-2 gap-y-1.5 px-4 py-2 sm:flex-nowrap sm:px-6 sm:py-3">
 			<span class="mr-1 hidden text-xs font-semibold tracking-wide text-slate-500 uppercase sm:inline">Período</span>
 			{CLAVES.map((c) => (
 				<button
@@ -131,6 +140,20 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 				</button>
 			))}
 			{annoParcial && <span class="ml-1 shrink-0 text-xs whitespace-nowrap text-slate-400">* hasta {etiquetaMes(meta.hasta)}</span>}
+			<span class="ml-auto hidden text-xs font-semibold tracking-wide text-slate-500 uppercase sm:inline">Montos</span>
+			<div class="ml-auto flex shrink-0 overflow-hidden rounded-full border border-slate-200 sm:ml-0" role="group" aria-label="Montos con o sin IVA">
+				{MEDIDAS.map((md) => (
+					<button
+						type="button"
+						data-boton-medida={md.clave}
+						aria-pressed={md.clave === MEDIDA_INICIAL ? 'true' : 'false'}
+						title={md.clave === 'iva' ? 'Lo que efectivamente paga el Estado' : 'Monto neto, sin impuestos'}
+						class="px-3 py-1 text-sm font-semibold transition sm:py-1.5 aria-pressed:bg-slate-800 aria-pressed:text-white bg-white text-slate-600 hover:text-slate-900"
+					>
+						{md.etiqueta}
+					</button>
+				))}
+			</div>
 		</div>
 	</div>
 
@@ -154,14 +177,14 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 
 		<!-- ================= CIFRAS CLAVE ================= -->
 		{vistas.map((v) => (
-			<div data-periodo={v.clave} class={oculto(v.clave)}>
+			<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 				<section class="grid grid-cols-2 gap-4 lg:grid-cols-4">
 					<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
 						<p class="text-xs text-slate-500">Monto comprometido {v.esTodo ? '' : v.clave}</p>
 						<p class="mt-1 text-2xl font-bold text-slate-900" title={`$${Math.round(v.m.total / 1e6).toLocaleString('es-CL')} millones`}>
 							{formatoMonto(v.m.total)}
 						</p>
-						<p class="mt-0.5 text-xs text-slate-400">en {v.m.oc.toLocaleString('es-CL')} órdenes de compra, sin IVA</p>
+						<p class="mt-0.5 text-xs text-slate-400">en {v.m.oc.toLocaleString('es-CL')} órdenes de compra, {v.conIva ? 'con IVA' : 'sin IVA (neto)'}</p>
 					</div>
 					<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
 						<p class="text-xs text-slate-500">Las 15 municipalidades</p>
@@ -206,7 +229,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 				))}
 			</div>
 			{vistas.map((v) => (
-				<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 					<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
 						<table class="tabla-ordenable w-full min-w-[960px] text-sm">
 							<thead>
@@ -275,7 +298,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 				municipalidades. Las líneas marcan elecciones.
 			</p>
 			{vistas.map((v) => (
-				<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 					<GraficoMensual
 						meses={v.p.mensual.map((m) => ({ mes: m.mes, total: m.total, parte: m.municipal }))}
 						etiqueta={`Monto comprometido por mes ${v.cuando}`}
@@ -289,7 +312,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 		<section id="trato-directo" class="mt-14 scroll-mt-40">
 			<h2 class="text-xl font-semibold text-slate-900">Trato directo</h2>
 			{vistas.map((v) => (
-				<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 					<p class="mt-1 max-w-3xl text-base text-slate-500">
 						{formatoMonto(v.m.modalidades.trato_directo)} se contrataron {v.cuando} sin licitación ni Compra Ágil. La
 						ley permite el trato directo en casos definidos; cada orden declara su causal. Que una compra sea directa
@@ -343,7 +366,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 		<section id="avisos" class="mt-14 scroll-mt-40">
 			<h2 class="text-xl font-semibold text-slate-900">Publicidad</h2>
 			{vistas.map((v) => (
-				<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 					<p class="mt-1 max-w-3xl text-base text-slate-500">
 						{formatoMonto(v.m.publicidad)} {v.cuando} en avisos en radio, prensa, televisión, internet y vía pública.
 						No incluye imprenta (pendones, papelería), merchandising ni señalética. Cuenta tanto avisos legales
@@ -430,7 +453,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 				recolección de residuos: contratos de varios años que se registran en pocas órdenes grandes.
 			</p>
 			{vistas.map((v) => (
-				<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 					<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
 						<table class="w-full min-w-[720px] text-sm">
 							<thead>
@@ -483,7 +506,7 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 		<section id="otros-organismos" class="mt-14 scroll-mt-40">
 			<h2 class="text-xl font-semibold text-slate-900">Gobierno Regional y servicios públicos</h2>
 			{vistas.map((v) => (
-				<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<div data-periodo={v.clave} data-medida={v.medida} class={oculto(v)}>
 					<p class="mt-1 max-w-3xl text-base text-slate-500">
 						Los 20 organismos no municipales con más monto comprometido {v.cuando}. Hay {v.m.organismos} organismos con al
 						menos una orden. El Gobierno Regional compra poco por esta vía: la mayor parte de su presupuesto se
@@ -622,7 +645,13 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 				</p>
 				<p>
 					<strong>Exclusiones.</strong> Órdenes canceladas o eliminadas, y las que ChileCompra marca como erróneas
-					por montos mal digitados. Los montos son netos, sin IVA, en pesos de cada año (sin ajuste por inflación).
+					por montos mal digitados. Los montos están en pesos de cada año, sin ajuste por inflación.
+				</p>
+				<p>
+					<strong>Con o sin IVA.</strong> Por defecto se muestra el total de cada orden con impuestos, que es lo
+					que efectivamente paga el Estado. Con «Sin IVA» se ve el monto neto, la cifra que usa ChileCompra en
+					sus reportes. La diferencia no es siempre 19%: hay proveedores exentos o que emiten boleta de
+					honorarios. La sección de autoridades con empresas proveedoras usa montos netos.
 				</p>
 				<p>
 					<strong>Modalidades.</strong> Licitación (pública o privada), convenio marco (compra por catálogo
@@ -656,23 +685,34 @@ const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
 	ajustarBarra();
 	addEventListener('resize', ajustarBarra);
 	const botones = document.querySelectorAll<HTMLButtonElement>('[data-boton-periodo]');
+	const botonesMedida = document.querySelectorAll<HTMLButtonElement>('[data-boton-medida]');
 	const bloques = document.querySelectorAll<HTMLElement>('[data-periodo]');
 	const claves = [...botones].map((b) => b.dataset.botonPeriodo!);
+	const estado = { periodo: 'todo', medida: 'iva' };
 
-	function mostrar(clave: string, actualizarUrl = true) {
-		if (!claves.includes(clave)) return;
-		bloques.forEach((b) => b.classList.toggle('hidden', b.dataset.periodo !== clave));
-		botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.botonPeriodo === clave)));
+	function pintar(actualizarUrl = true) {
+		bloques.forEach((b) =>
+			b.classList.toggle('hidden', b.dataset.periodo !== estado.periodo || b.dataset.medida !== estado.medida)
+		);
+		botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.botonPeriodo === estado.periodo)));
+		botonesMedida.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.botonMedida === estado.medida)));
 		if (actualizarUrl) {
 			const url = new URL(location.href);
-			if (clave === 'todo') url.searchParams.delete('anio');
-			else url.searchParams.set('anio', clave);
+			if (estado.periodo === 'todo') url.searchParams.delete('anio');
+			else url.searchParams.set('anio', estado.periodo);
+			if (estado.medida === 'iva') url.searchParams.delete('montos');
+			else url.searchParams.set('montos', estado.medida);
 			history.replaceState(null, '', url);
 		}
 	}
-	botones.forEach((b) => b.addEventListener('click', () => mostrar(b.dataset.botonPeriodo!)));
-	const inicial = new URL(location.href).searchParams.get('anio');
-	if (inicial) mostrar(inicial, false);
+	botones.forEach((b) => b.addEventListener('click', () => { estado.periodo = b.dataset.botonPeriodo!; pintar(); }));
+	botonesMedida.forEach((b) => b.addEventListener('click', () => { estado.medida = b.dataset.botonMedida!; pintar(); }));
+	const params = new URL(location.href).searchParams;
+	const anioUrl = params.get('anio');
+	const montosUrl = params.get('montos');
+	if (anioUrl && claves.includes(anioUrl)) estado.periodo = anioUrl;
+	if (montosUrl === 'neto') estado.medida = 'neto';
+	if (anioUrl || montosUrl) pintar(false);
 
 	// ---- orden de tablas al hacer clic en el encabezado (sin dependencias) ----
 	document.querySelectorAll<HTMLTableElement>('table.tabla-ordenable').forEach((tabla) => {
