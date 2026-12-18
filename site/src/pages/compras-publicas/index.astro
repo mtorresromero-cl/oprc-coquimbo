@@ -1,0 +1,697 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GraficoMensual from '../../components/compras/GraficoMensual.astro';
+import { autoridades, cargoDeAutoridad, comunas, nombreComuna } from '../../lib/datos';
+import {
+	compras,
+	MODALIDADES,
+	MODALIDAD_LABEL,
+	MODALIDAD_COLOR,
+	MODALIDAD_DESCRIPCION,
+	fp,
+	pct,
+	formatoMonto,
+	formatoMM,
+	etiquetaMes,
+	nombreOrganismo,
+	nombreProveedor,
+	type Modalidad,
+	type Periodo,
+} from '../../lib/compras';
+
+const { meta } = compras;
+const rangoTexto = `${etiquetaMes(meta.desde)} a ${etiquetaMes(meta.hasta)}`;
+const annoParcial = meta.annos.find((a) => !meta.annos_completos.includes(a));
+
+// Botones de período: un año cada uno y "Todo". La página trae los cinco
+// renderizados y el script de abajo muestra el elegido (?anio=2024 en la URL).
+const INICIAL = 'todo';
+const CLAVES = [...meta.annos, 'todo'];
+const poblacion = Object.fromEntries(comunas.map((c) => [c.id, c.poblacion]));
+
+function vista(clave: string) {
+	const p: Periodo = compras.periodos[clave];
+	const m = p.meta;
+	const totalMod = Object.values(m.modalidades).reduce((s, v) => s + v, 0) || 1;
+	const munis = p.organismos
+		.filter((o) => o.comuna_id)
+		.map((o) => ({
+			...o,
+			nombreComuna: nombreComuna(o.comuna_id) ?? o.nombre,
+			porHabitante: poblacion[o.comuna_id!] ? o.total / poblacion[o.comuna_id!]! : null,
+		}))
+		.sort((a, b) => b.total - a.total);
+	const otros = p.organismos.filter((o) => !o.comuna_id).slice(0, 20);
+	const gore = p.organismos.find((o) => o.es_gore);
+	const pubOrgs = [...p.organismos].filter((o) => o.publicidad > 0).sort((a, b) => b.publicidad - a.publicidad).slice(0, 15);
+	const esTodo = clave === 'todo';
+	const parcial = clave === annoParcial;
+	return {
+		clave,
+		p,
+		m,
+		totalMod,
+		munis,
+		otros,
+		gore,
+		pubOrgs,
+		maxPubOrg: Math.max(...pubOrgs.map((o) => o.publicidad), 1),
+		totalCaus: p.causales_trato_directo.reduce((s, c) => s + c.monto, 0),
+		maxCaus: Math.max(...p.causales_trato_directo.map((c) => c.monto), 1),
+		maxRubro: Math.max(...p.rubros_region.map((r) => r.monto), 1),
+		// "en 2024", "en 2026 (hasta nov)", "entre ene 2023 y nov 2026"
+		cuando: esTodo
+			? `entre ${etiquetaMes(m.desde)} y ${etiquetaMes(m.hasta)}`
+			: parcial
+				? `en ${clave} (hasta ${etiquetaMes(m.hasta).split(' ')[0]})`
+				: `en ${clave}`,
+		esTodo,
+		parcial,
+	};
+}
+const vistas = CLAVES.map(vista);
+
+// organismo propio de cada autoridad: su municipalidad (alcalde/concejal)
+// o el Gobierno Regional (gobernador/consejero). Se compara contra el inicio
+// del período ACTUAL del catálogo: quien fue reelecto pudo ejercer antes.
+const codMunicipio = Object.fromEntries(compras.organismos.filter((o) => o.comuna_id).map((o) => [o.comuna_id, o.cod]));
+const codGore = compras.organismos.find((o) => o.es_gore)?.cod;
+const probidad = compras.probidad
+	.map((p) => {
+		const autoridad = autoridades.find((a) => a.id === p.autoridad_id);
+		const inicio = autoridad?.periodo_inicio ?? null;
+		const propio =
+			autoridad && ['alcalde', 'concejal'].includes(autoridad.cargo) && autoridad.comuna
+				? codMunicipio[autoridad.comuna]
+				: autoridad && ['gobernador', 'core'].includes(autoridad.cargo)
+					? codGore
+					: undefined;
+		const enCargo = inicio ? p.ordenes.filter((o) => o.fecha >= inicio) : [];
+		const enCargoPropio = enCargo.filter((o) => propio && o.org_cod === propio);
+		return { ...p, autoridad, inicio, enCargo, enCargoPropio };
+	})
+	.sort((a, b) => b.enCargoPropio.length - a.enCargoPropio.length || b.enCargo.length - a.enCargo.length || b.monto - a.monto);
+
+function barraModalidades(m: Record<Modalidad, number>) {
+	const t = Object.values(m).reduce((s, v) => s + v, 0) || 1;
+	return MODALIDADES.map((k) => ({ k, w: (100 * m[k]) / t }));
+}
+const oculto = (clave: string) => (clave === INICIAL ? '' : 'hidden');
+---
+
+<Layout
+	title="Compras públicas — OPRC"
+	description="Qué compran, a quién y cómo los municipios, el Gobierno Regional y los servicios públicos de la Región de Coquimbo, según Mercado Público."
+>
+	<section class="relative overflow-hidden bg-slate-900">
+		<div class="pointer-events-none absolute -right-32 -top-32 h-[32rem] w-[32rem] rounded-full bg-brand-600/30 blur-3xl"></div>
+		<div class="pointer-events-none absolute -bottom-40 left-1/3 h-[28rem] w-[28rem] rounded-full bg-brand-800/30 blur-3xl"></div>
+		<div class="relative mx-auto max-w-6xl px-6 py-20">
+			<p class="text-sm font-semibold tracking-widest text-brand-300 uppercase">Datos</p>
+			<h1 class="mt-4 text-4xl font-bold tracking-tight text-white sm:text-5xl">Compras públicas</h1>
+			<p class="mt-5 max-w-2xl text-lg text-slate-300">
+				Qué compran los municipios, el Gobierno Regional y los servicios públicos de la región, a quién
+				y de qué forma. Todas las órdenes de compra registradas en Mercado Público de {rangoTexto}.
+			</p>
+		</div>
+	</section>
+
+	<!-- barra de período: queda fija bajo el encabezado al hacer scroll -->
+	<div data-barra-periodo class="sticky top-[80px] z-10 border-b border-slate-200 bg-white/95 backdrop-blur">
+		<div class="mx-auto flex max-w-6xl flex-nowrap items-center gap-2 overflow-x-auto px-6 py-2.5 sm:py-3">
+			<span class="mr-1 hidden text-xs font-semibold tracking-wide text-slate-500 uppercase sm:inline">Período</span>
+			{CLAVES.map((c) => (
+				<button
+					type="button"
+					data-boton-periodo={c}
+					aria-pressed={c === INICIAL ? 'true' : 'false'}
+					class="shrink-0 rounded-full border px-3 py-1 text-sm font-semibold transition sm:px-4 sm:py-1.5 aria-pressed:border-brand-700 aria-pressed:bg-brand-700 aria-pressed:text-white border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:text-brand-700"
+				>
+					{c === 'todo' ? 'Todo' : c}{c === annoParcial ? '*' : ''}
+				</button>
+			))}
+			{annoParcial && <span class="ml-1 shrink-0 text-xs whitespace-nowrap text-slate-400">* hasta {etiquetaMes(meta.hasta)}</span>}
+		</div>
+	</div>
+
+	<main class="mx-auto max-w-6xl px-6 py-10">
+		<nav class="mb-10 flex flex-wrap gap-2 text-sm">
+			{[
+				['#municipios', 'Municipios'],
+				['#mensual', 'Mes a mes'],
+				['#trato-directo', 'Trato directo'],
+				['#publicidad', 'Publicidad'],
+				['#proveedores', 'Proveedores'],
+				['#otros-organismos', 'Otros organismos'],
+				['#probidad', 'Autoridades con empresas proveedoras'],
+				['#metodologia', 'Metodología'],
+			].map(([href, label]) => (
+				<a href={href} class="rounded-full border border-slate-200 bg-white px-3 py-1 font-medium text-slate-700 hover:border-brand-300 hover:text-brand-700">
+					{label}
+				</a>
+			))}
+		</nav>
+
+		<!-- ================= CIFRAS CLAVE ================= -->
+		{vistas.map((v) => (
+			<div data-periodo={v.clave} class={oculto(v.clave)}>
+				<section class="grid grid-cols-2 gap-4 lg:grid-cols-4">
+					<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+						<p class="text-xs text-slate-500">Monto comprometido {v.esTodo ? '' : v.clave}</p>
+						<p class="mt-1 text-2xl font-bold text-slate-900" title={`$${Math.round(v.m.total / 1e6).toLocaleString('es-CL')} millones`}>
+							{formatoMonto(v.m.total)}
+						</p>
+						<p class="mt-0.5 text-xs text-slate-400">en {v.m.oc.toLocaleString('es-CL')} órdenes de compra, sin IVA</p>
+					</div>
+					<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+						<p class="text-xs text-slate-500">Las 15 municipalidades</p>
+						<p class="mt-1 text-2xl font-bold text-slate-900">{formatoMonto(v.m.municipal)}</p>
+						<p class="mt-0.5 text-xs text-slate-400">{fp(pct(v.m.municipal, v.m.total))} del total regional</p>
+					</div>
+					<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+						<p class="text-xs text-slate-500">Sin licitación</p>
+						<p class="mt-1 text-2xl font-bold text-brand-700">
+							{fp(pct(v.m.modalidades.trato_directo + v.m.modalidades.compra_agil, v.totalMod))}
+						</p>
+						<p class="mt-0.5 text-xs text-slate-400">
+							del monto: {fp(pct(v.m.modalidades.trato_directo, v.totalMod))} trato directo y {fp(pct(v.m.modalidades.compra_agil, v.totalMod))} Compra Ágil
+						</p>
+					</div>
+					<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+						<p class="text-xs text-slate-500">Queda en la región</p>
+						<p class="mt-1 text-2xl font-bold text-slate-900">{fp(v.m.pct_local)}</p>
+						<p class="mt-0.5 text-xs text-slate-400">del monto va a proveedores con domicilio en la región, de {v.m.proveedores.toLocaleString('es-CL')} en total</p>
+					</div>
+				</section>
+			</div>
+		))}
+		<p class="mt-3 text-sm text-slate-500">
+			Una orden de compra registra un compromiso, no un pago: un contrato de varios años puede quedar en una sola
+			orden. Por eso los montos sirven para comparar organismos y modalidades, no como gasto anual exacto.
+		</p>
+
+		<!-- ================= MUNICIPIOS ================= -->
+		<section id="municipios" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Las 15 municipalidades</h2>
+			<p class="mt-1 max-w-3xl text-base text-slate-500">
+				Haz clic en una columna para ordenar. La barra muestra cómo se repartió el monto entre modalidades de
+				compra; el rojo es trato directo.
+			</p>
+			<div class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600">
+				{MODALIDADES.map((m) => (
+					<span class="inline-flex items-center gap-1.5" title={MODALIDAD_DESCRIPCION[m]}>
+						<span class="inline-block h-2.5 w-2.5 rounded-sm" style={`background:${MODALIDAD_COLOR[m]}`}></span>
+						{MODALIDAD_LABEL[m]}
+					</span>
+				))}
+			</div>
+			{vistas.map((v) => (
+				<div data-periodo={v.clave} class={oculto(v.clave)}>
+					<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+						<table class="tabla-ordenable w-full min-w-[960px] text-sm">
+							<thead>
+								<tr class="bg-slate-50 text-left text-xs font-semibold tracking-wide text-slate-500 uppercase">
+									<th class="px-4 py-2" data-tipo="texto">Comuna</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Monto (MM$)</th>
+									<th class="px-4 py-2 text-right" data-tipo="num" title="Monto del período dividido por la población">Por habitante</th>
+									<th class="px-4 py-2" data-tipo="num" title="Ordena por % de trato directo">Modalidades</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Trato directo</th>
+									<th class="px-4 py-2 text-right" data-tipo="num" title="Parte del monto que se llevó el proveedor más grande">Mayor proveedor</th>
+									<th class="px-4 py-2 text-right" data-tipo="num" title="Parte del monto que fue a proveedores de la región">En la región</th>
+									<th class="px-4 py-2 text-right" data-tipo="num" title="Parte del monto del año comprometida en diciembre">Diciembre</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Publicidad (MM$)</th>
+								</tr>
+							</thead>
+							<tbody class="divide-y divide-slate-100">
+								{v.munis.map((o) => {
+									const pctTD = pct(o.modalidades.trato_directo, o.total, 1);
+									return (
+										<tr>
+											<td class="px-4 py-2.5 whitespace-nowrap" data-valor={o.nombreComuna}>
+												<a href={`/municipios/${o.comuna_id}/#compras`} class="font-medium text-slate-900 hover:text-brand-600 hover:underline">
+													{o.nombreComuna}
+												</a>
+											</td>
+											<td class="px-4 py-2.5 text-right font-semibold text-slate-900" data-valor={o.total}>{formatoMM(o.total)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.porHabitante ?? 0}>
+												{o.porHabitante ? `$${Math.round(o.porHabitante).toLocaleString('es-CL')}` : '—'}
+											</td>
+											<td class="px-4 py-2.5" data-valor={pctTD}>
+												<div class="flex h-2.5 w-40 overflow-hidden rounded-full bg-slate-100">
+													{barraModalidades(o.modalidades).map(({ k, w }) => (
+														<div style={`width:${w}%;background:${MODALIDAD_COLOR[k]}`} title={`${MODALIDAD_LABEL[k]}: ${w.toFixed(1)}%`}></div>
+													))}
+												</div>
+											</td>
+											<td class="px-4 py-2.5 text-right font-medium text-brand-700" data-valor={pctTD}>{fp(pctTD)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.pct_top1}>{fp(o.pct_top1)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.pct_local}>{fp(o.pct_local)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.pct_diciembre ?? 0}>{fp(o.pct_diciembre)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.publicidad}>{formatoMM(o.publicidad)}</td>
+										</tr>
+									);
+								})}
+							</tbody>
+						</table>
+					</div>
+					<p class="mt-3 text-sm text-slate-500">
+						{v.esTodo
+							? '"Por habitante" divide el monto de todo el período por la población. "Diciembre" es el promedio de los años completos.'
+							: `"Por habitante" divide el monto de ${v.clave} por la población. ${v.parcial ? `"Diciembre" queda vacío porque ${v.clave} aún no termina.` : ''}`}{' '}
+						"Diciembre" es la parte del monto anual comprometida en el último mes; si cada mes pesara lo mismo, sería
+						8%. "Mayor proveedor" es la parte que se llevó una sola empresa. "Informada después" son contratos
+						acordados fuera de Mercado Público y registrados luego como «orden de compra para informar»; varios son,
+						en la práctica, contrataciones directas.
+					</p>
+				</div>
+			))}
+		</section>
+
+		<!-- ================= MENSUAL ================= -->
+		<section id="mensual" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Mes a mes</h2>
+			<p class="mt-1 max-w-3xl text-base text-slate-500">
+				Monto comprometido cada mes por todos los organismos de la región; en azul, la parte de las
+				municipalidades. Las líneas marcan elecciones.
+			</p>
+			{vistas.map((v) => (
+				<div data-periodo={v.clave} class={oculto(v.clave)}>
+					<GraficoMensual
+						meses={v.p.mensual.map((m) => ({ mes: m.mes, total: m.total, parte: m.municipal }))}
+						etiqueta={`Monto comprometido por mes ${v.cuando}`}
+						unidad="mil MM$"
+					/>
+				</div>
+			))}
+		</section>
+
+		<!-- ================= TRATO DIRECTO ================= -->
+		<section id="trato-directo" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Trato directo</h2>
+			{vistas.map((v) => (
+				<div data-periodo={v.clave} class={oculto(v.clave)}>
+					<p class="mt-1 max-w-3xl text-base text-slate-500">
+						{formatoMonto(v.m.modalidades.trato_directo)} se contrataron {v.cuando} sin licitación ni Compra Ágil. La
+						ley permite el trato directo en casos definidos; cada orden declara su causal. Que una compra sea directa
+						no la hace irregular, pero es donde hay menos competencia y conviene mirar más de cerca.
+					</p>
+					<div class="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-2">
+						<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+							<p class="text-xs font-semibold tracking-wide text-slate-500 uppercase">Causales declaradas, por monto</p>
+							<ul class="mt-4 space-y-3">
+								{v.p.causales_trato_directo.map((c) => (
+									<li>
+										<div class="flex items-baseline justify-between gap-3 text-sm">
+											<span class="min-w-0 text-slate-700">{c.causal}</span>
+											<span class="shrink-0 font-semibold text-slate-900">{fp(pct(c.monto, v.totalCaus))}</span>
+										</div>
+										<div class="mt-1 h-1.5 rounded bg-slate-100">
+											<div class="h-1.5 rounded bg-brand-600" style={`width:${(100 * c.monto) / v.maxCaus}%`}></div>
+										</div>
+										<p class="mt-0.5 text-xs text-slate-400">{formatoMonto(c.monto)} · {c.oc.toLocaleString('es-CL')} órdenes</p>
+									</li>
+								))}
+							</ul>
+						</div>
+						<div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+							<p class="border-b border-slate-100 bg-slate-50 px-4 py-2 text-xs font-semibold tracking-wide text-slate-500 uppercase">
+								Los tratos directos municipales más grandes
+							</p>
+							<ul class="divide-y divide-slate-100 text-sm">
+								{v.p.tratos_directos_municipales.map((t) => (
+									<li class="px-4 py-3">
+										<div class="flex items-baseline justify-between gap-3">
+											<a href={t.link} target="_blank" rel="noopener" class="min-w-0 font-medium text-slate-900 hover:text-brand-600 hover:underline">
+												{nombreProveedor(t.prov)}
+											</a>
+											<span class="shrink-0 font-semibold text-slate-900">{formatoMonto(t.monto)}</span>
+										</div>
+										<p class="mt-0.5 text-xs text-slate-500">
+											{t.comuna_id ? nombreComuna(t.comuna_id) : nombreOrganismo(t.org)} · {t.fecha} · {t.causal}
+										</p>
+									</li>
+								))}
+							</ul>
+						</div>
+					</div>
+				</div>
+			))}
+		</section>
+
+		<!-- ================= PUBLICIDAD ================= -->
+		<section id="publicidad" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Publicidad</h2>
+			{vistas.map((v) => (
+				<div data-periodo={v.clave} class={oculto(v.clave)}>
+					<p class="mt-1 max-w-3xl text-base text-slate-500">
+						{formatoMonto(v.m.publicidad)} {v.cuando} en avisos en radio, prensa, televisión, internet y vía pública.
+						No incluye imprenta (pendones, papelería), merchandising ni señalética. Cuenta tanto avisos legales
+						obligatorios como campañas.
+					</p>
+					<GraficoMensual
+						meses={v.p.mensual.map((m) => ({ mes: m.mes, total: m.publicidad, parte: m.publicidad_municipal }))}
+						etiqueta={`Publicidad comprometida por mes ${v.cuando}`}
+						unidad="MM$"
+					/>
+					<p class="mt-2 text-xs text-slate-500">En azul, municipalidades; en gris, el resto de los organismos.</p>
+
+					<div class="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-2">
+						<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+							<p class="text-xs font-semibold tracking-wide text-slate-500 uppercase">Quién compra más publicidad</p>
+							<ul class="mt-4 space-y-3">
+								{v.pubOrgs.map((o) => (
+									<li>
+										<div class="flex items-baseline justify-between gap-3 text-sm">
+											<span class="min-w-0 text-slate-700">{nombreOrganismo(o.nombre)}</span>
+											<span class="shrink-0 font-semibold text-slate-900">{formatoMonto(o.publicidad)}</span>
+										</div>
+										<div class="mt-1 h-1.5 rounded bg-slate-100">
+											<div class="h-1.5 rounded" style={`width:${(100 * o.publicidad) / v.maxPubOrg}%;background:${o.comuna_id ? '#2a78d6' : '#94a3b8'}`}></div>
+										</div>
+									</li>
+								))}
+							</ul>
+						</div>
+						<div class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+							<p class="border-b border-slate-100 bg-slate-50 px-4 py-2 text-xs font-semibold tracking-wide text-slate-500 uppercase">
+								Quién recibe: medios y agencias
+							</p>
+							<table class="w-full text-sm">
+								<thead>
+									<tr class="text-left text-xs text-slate-500">
+										<th class="px-4 py-2 font-medium">Proveedor</th>
+										<th class="px-4 py-2 text-right font-medium">Monto</th>
+										<th class="px-4 py-2 text-right font-medium" title="Organismos distintos que le compraron publicidad">Clientes</th>
+									</tr>
+								</thead>
+								<tbody class="divide-y divide-slate-100">
+									{v.p.publicidad_proveedores.map((p) => (
+										<tr>
+											<td class="px-4 py-2.5">
+												<p class="font-medium text-slate-900">{nombreProveedor(p.nombre)}</p>
+												<p class="text-xs text-slate-400">{p.comuna}</p>
+												<details class="group mt-1 text-xs">
+													<summary class="cursor-pointer list-none font-medium text-brand-700 hover:underline">
+														Ver {p.organismos === 1 ? 'el cliente' : `los ${p.organismos} clientes`}
+														<span class="group-open:hidden">▾</span><span class="hidden group-open:inline">▴</span>
+													</summary>
+													<ul class="mt-1.5 max-h-64 space-y-0.5 overflow-y-auto border-l-2 border-slate-100 pl-2 pr-1 text-slate-600">
+														{p.compradores.map((c) => (
+															<li class="flex justify-between gap-3">
+																<span class="min-w-0">{nombreOrganismo(c.org)}</span>
+																<span class="shrink-0 text-slate-500">{formatoMonto(c.monto)}</span>
+															</li>
+														))}
+													</ul>
+												</details>
+											</td>
+											<td class="px-4 py-2.5 text-right align-top whitespace-nowrap text-slate-900">{formatoMonto(p.monto)}</td>
+											<td class="px-4 py-2.5 text-right align-top text-slate-700">{p.organismos}</td>
+										</tr>
+									))}
+								</tbody>
+							</table>
+							<p class="border-t border-slate-100 px-4 py-2 text-xs text-slate-400">
+								La comuna es la que cada proveedor tiene registrada en Mercado Público, que puede ser su casa matriz y no
+								donde opera el medio.
+							</p>
+						</div>
+					</div>
+				</div>
+			))}
+		</section>
+
+		<!-- ================= PROVEEDORES ================= -->
+		<section id="proveedores" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Los proveedores municipales más grandes</h2>
+			<p class="mt-1 max-w-3xl text-base text-slate-500">
+				Empresas que más monto recibieron de las 15 municipalidades. Muchas son concesiones de aseo, áreas verdes o
+				recolección de residuos: contratos de varios años que se registran en pocas órdenes grandes.
+			</p>
+			{vistas.map((v) => (
+				<div data-periodo={v.clave} class={oculto(v.clave)}>
+					<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+						<table class="w-full min-w-[720px] text-sm">
+							<thead>
+								<tr class="bg-slate-50 text-left text-xs font-semibold tracking-wide text-slate-500 uppercase">
+									<th class="px-4 py-2">Proveedor</th>
+									<th class="px-4 py-2 text-right">Monto</th>
+									<th class="px-4 py-2 text-right">Órdenes</th>
+									<th class="px-4 py-2">Principales compradores</th>
+								</tr>
+							</thead>
+							<tbody class="divide-y divide-slate-100">
+								{v.p.top_proveedores_municipales.map((p) => (
+									<tr>
+										<td class="px-4 py-2.5">
+											<p class="font-medium text-slate-900">{nombreProveedor(p.nombre)}</p>
+											<p class="text-xs text-slate-400">{p.rut} · {p.comuna}</p>
+										</td>
+										<td class="px-4 py-2.5 text-right whitespace-nowrap font-semibold text-slate-900">{formatoMonto(p.monto)}</td>
+										<td class="px-4 py-2.5 text-right text-slate-700">{p.oc.toLocaleString('es-CL')}</td>
+										<td class="px-4 py-2.5 text-xs text-slate-600">
+											{p.compradores.map((c) => `${nombreOrganismo(c.org).replace('Municipalidad de ', '')} (${formatoMM(c.monto)} MM$)`).join(' · ')}
+										</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+
+					<div class="mt-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+						<p class="text-xs font-semibold tracking-wide text-slate-500 uppercase">Qué se compra en la región, por rubro</p>
+						<ul class="mt-4 grid grid-cols-1 gap-x-10 gap-y-3 md:grid-cols-2">
+							{v.p.rubros_region.map((r) => (
+								<li>
+									<div class="flex items-baseline justify-between gap-3 text-sm">
+										<span class="min-w-0 text-slate-700">{r.rubro}</span>
+										<span class="shrink-0 font-semibold text-slate-900">{formatoMonto(r.monto)}</span>
+									</div>
+									<div class="mt-1 h-1.5 rounded bg-slate-100">
+										<div class="h-1.5 rounded bg-slate-500" style={`width:${(100 * r.monto) / v.maxRubro}%`}></div>
+									</div>
+								</li>
+							))}
+						</ul>
+					</div>
+				</div>
+			))}
+		</section>
+
+		<!-- ================= OTROS ORGANISMOS ================= -->
+		<section id="otros-organismos" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Gobierno Regional y servicios públicos</h2>
+			{vistas.map((v) => (
+				<div data-periodo={v.clave} class={oculto(v.clave)}>
+					<p class="mt-1 max-w-3xl text-base text-slate-500">
+						Los 20 organismos no municipales con más monto comprometido {v.cuando}. Hay {v.m.organismos} organismos con al
+						menos una orden. El Gobierno Regional compra poco por esta vía: la mayor parte de su presupuesto se
+						transfiere a municipios y servicios, que son quienes licitan. La barra muestra cómo se repartió el monto
+						entre modalidades de compra.
+					</p>
+					<div class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600">
+						{MODALIDADES.map((m) => (
+							<span class="inline-flex items-center gap-1.5" title={MODALIDAD_DESCRIPCION[m]}>
+								<span class="inline-block h-2.5 w-2.5 rounded-sm" style={`background:${MODALIDAD_COLOR[m]}`}></span>
+								{MODALIDAD_LABEL[m]}
+							</span>
+						))}
+					</div>
+					<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
+						<table class="tabla-ordenable w-full min-w-[860px] text-sm">
+							<thead>
+								<tr class="bg-slate-50 text-left text-xs font-semibold tracking-wide text-slate-500 uppercase">
+									<th class="px-4 py-2" data-tipo="texto">Organismo</th>
+									<th class="px-4 py-2" data-tipo="texto">Sector</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Monto (MM$)</th>
+									<th class="px-4 py-2" data-tipo="num">Modalidades</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Trato directo</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Mayor proveedor</th>
+									<th class="px-4 py-2 text-right" data-tipo="num">Publicidad (MM$)</th>
+								</tr>
+							</thead>
+							<tbody class="divide-y divide-slate-100">
+								{v.otros.map((o) => {
+									const pctTD = pct(o.modalidades.trato_directo, o.total, 1);
+									return (
+										<tr class={o.es_gore ? 'bg-brand-50/40' : ''}>
+											<td class="px-4 py-2.5 font-medium text-slate-900" data-valor={o.nombre}>{nombreOrganismo(o.nombre)}</td>
+											<td class="px-4 py-2.5 text-slate-500" data-valor={o.sector ?? ''}>{o.sector}</td>
+											<td class="px-4 py-2.5 text-right font-semibold text-slate-900" data-valor={o.total}>{formatoMM(o.total)}</td>
+											<td class="px-4 py-2.5" data-valor={pctTD}>
+												<div class="flex h-2.5 w-32 overflow-hidden rounded-full bg-slate-100">
+													{barraModalidades(o.modalidades).map(({ k, w }) => (
+														<div style={`width:${w}%;background:${MODALIDAD_COLOR[k]}`} title={`${MODALIDAD_LABEL[k]}: ${w.toFixed(1)}%`}></div>
+													))}
+												</div>
+											</td>
+											<td class="px-4 py-2.5 text-right font-medium text-brand-700" data-valor={pctTD}>{fp(pctTD)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.pct_top1}>{fp(o.pct_top1)}</td>
+											<td class="px-4 py-2.5 text-right text-slate-700" data-valor={o.publicidad}>{formatoMM(o.publicidad)}</td>
+										</tr>
+									);
+								})}
+							</tbody>
+						</table>
+					</div>
+					{v.gore && !v.otros.includes(v.gore) && (
+						<p class="mt-3 text-sm text-slate-500">
+							Gobierno Regional: {formatoMonto(v.gore.total)} en {v.gore.oc.toLocaleString('es-CL')} órdenes, {fp(pct(v.gore.modalidades.trato_directo, v.gore.total, 1))} por trato directo.
+						</p>
+					)}
+				</div>
+			))}
+			<p class="mt-3 max-w-3xl text-sm text-slate-500">
+				<span class="font-medium text-slate-700">Publicidad en servicios públicos.</span> No es solo propaganda.
+				Buena parte son publicaciones que la ley obliga a hacer en diarios, como las nóminas de vocales de mesa y el
+				facsímil de las cédulas que publica el Servel antes de cada elección, o los llamados a licitación y
+				concurso. También hay campañas sanitarias de la Seremi de Salud (zoonosis, salud ocupacional), la
+				difusión de cuentas públicas y los avisos de la Universidad de La Serena en diarios, carreteras y televisión.
+			</p>
+		</section>
+
+		<!-- ================= PROBIDAD ================= -->
+		<section id="probidad" class="mt-14 scroll-mt-40">
+			<h2 class="text-xl font-semibold text-slate-900">Autoridades con empresas que le venden al Estado</h2>
+			<p class="mt-1 max-w-3xl text-base text-slate-500">
+				Cruzamos el RUT de cada sociedad que las autoridades de la región declaran en InfoProbidad con los
+				proveedores de Mercado Público. Esta sección muestra siempre todo el período, desde {etiquetaMes(meta.desde)}.
+				Una coincidencia no implica una falta: la ley limita algunos contratos entre una autoridad y el organismo
+				donde ejerce, pero permite muchos otros. Cada tarjeta indica si las ventas ocurrieron durante el período
+				actual de la autoridad; quien fue reelecto pudo ejercer el cargo también antes.
+			</p>
+			{probidad.length === 0 ? (
+				<p class="mt-4 text-sm text-slate-500">Ninguna sociedad declarada aparece como proveedora en el período.</p>
+			) : (
+				<ul class="mt-5 grid gap-4 md:grid-cols-2">
+					{probidad.map((p) => (
+						<li class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+							<p class="text-xs font-semibold tracking-wide text-slate-500 uppercase">
+								{p.autoridad ? `${cargoDeAutoridad(p.autoridad)}${p.autoridad.comuna ? ` de ${nombreComuna(p.autoridad.comuna)}` : ''}` : 'Autoridad'}
+							</p>
+							<p class="mt-1 text-lg font-semibold text-slate-900">
+								{p.autoridad ? (
+									<a href={`/autoridades/${p.autoridad.id}/`} class="hover:text-brand-600 hover:underline">{p.autoridad.nombre_completo}</a>
+								) : p.autoridad_id}
+							</p>
+							<p class="mt-2 text-sm text-slate-700">
+								Declara {p.porcentaje ? `${p.porcentaje}% de ` : ''}<span class="font-medium">{p.razon_social}</span> ({p.rut}){p.controlador ? ', como controlador' : ''}.
+							</p>
+							<p class="mt-2 text-sm text-slate-700">
+								Esa empresa recibió <span class="font-semibold">{formatoMonto(p.monto)}</span> en {p.oc} {p.oc === 1 ? 'orden' : 'órdenes'} de compra
+								entre {p.desde} y {p.hasta}:
+							</p>
+							<ul class="mt-1 list-disc pl-5 text-sm text-slate-600">
+								{p.compradores.map((c) => (
+									<li>{nombreOrganismo(c.org)}: {formatoMonto(c.monto)} ({c.oc})</li>
+								))}
+							</ul>
+							{p.inicio && (
+								<p class={`mt-3 rounded-md px-3 py-2 text-xs ${p.enCargoPropio.length ? 'bg-brand-50 text-brand-800' : 'bg-slate-50 text-slate-600'}`}>
+									{p.enCargoPropio.length > 0
+										? `${p.enCargoPropio.length} ${p.enCargoPropio.length === 1 ? 'orden' : 'órdenes'} (${formatoMonto(p.enCargoPropio.reduce((s, o) => s + o.monto, 0))}) de su propio organismo desde que asumió el período actual, el ${p.inicio}.`
+										: p.enCargo.length > 0
+											? `${p.enCargo.length} ${p.enCargo.length === 1 ? 'orden' : 'órdenes'} desde que asumió el período actual (${p.inicio}), todas de otros organismos.`
+											: `Todas las órdenes son anteriores a que asumiera el período actual, el ${p.inicio}.`}
+								</p>
+							)}
+							<p class="mt-3 text-xs text-slate-400">
+								<a href={p.fuente_url} target="_blank" rel="noopener" class="hover:text-brand-600 hover:underline">
+									Declaración del {p.fecha_declaracion}
+								</a>
+							</p>
+						</li>
+					))}
+				</ul>
+			)}
+		</section>
+
+		<!-- ================= METODOLOGÍA ================= -->
+		<section id="metodologia" class="mt-14 scroll-mt-40 max-w-3xl">
+			<h2 class="text-xl font-semibold text-slate-900">Cómo se hizo</h2>
+			<div class="prose prose-slate mt-3 max-w-none prose-p:text-base">
+				<p>
+					<strong>Fuente.</strong> Archivos mensuales de órdenes de compra que publica ChileCompra en su{' '}
+					<a href={meta.fuente} target="_blank" rel="noopener">portal de datos abiertos</a>. Se toman las órdenes
+					emitidas por unidades de compra con sede en la Región de Coquimbo, de {rangoTexto}. Se actualiza cada
+					semana; los dos últimos meses se vuelven a descargar porque ChileCompra los sigue corrigiendo.
+				</p>
+				<p>
+					<strong>Períodos.</strong> Cada año agrupa las órdenes según su fecha de envío. {annoParcial && `${annoParcial} llega hasta ${etiquetaMes(meta.hasta)}, así que no es comparable con un año completo en montos totales.`}
+				</p>
+				<p>
+					<strong>Exclusiones.</strong> Órdenes canceladas o eliminadas, y las que ChileCompra marca como erróneas
+					por montos mal digitados. Los montos son netos, sin IVA, en pesos de cada año (sin ajuste por inflación).
+				</p>
+				<p>
+					<strong>Modalidades.</strong> Licitación (pública o privada), convenio marco (compra por catálogo
+					ChileCompra Express), Compra Ágil (compras pequeñas con cotización en la plataforma) y trato directo (las
+					demás causales de contratación directa, como emergencia o proveedor único). Aparte quedan las órdenes
+					«para informar»: contratos acordados fuera de la plataforma que se registran después.
+				</p>
+				<p>
+					<strong>Publicidad.</strong> Líneas con código de producto de la familia 8210 del clasificador de
+					Naciones Unidas que usa Mercado Público (avisos en prensa, radio, televisión, internet, vía pública y
+					agencias), más servicios cuya descripción menciona publicidad, frases radiales, spots o avisos en medios.
+					Se excluyen merchandising, imprenta y señalética aunque vengan con esos códigos.
+				</p>
+				<p>
+					<strong>Lo que no aparece.</strong> Compras fuera de Mercado Público (las corporaciones municipales de
+					educación y salud no siempre lo usan), obras del MOP y Minvu que la ley exime de emitir órdenes en la
+					plataforma, y compras de oficinas centrales en Santiago que benefician a la región.
+				</p>
+				<p class="text-sm text-slate-500">Datos generados el {meta.generado.slice(0, 10)}.</p>
+			</div>
+		</section>
+	</main>
+</Layout>
+
+<script>
+	// ---- selector de período ----
+	// la barra se pega justo bajo el encabezado fijo, mida lo que mida en cada pantalla
+	const barra = document.querySelector<HTMLElement>('[data-barra-periodo]');
+	const encabezado = document.querySelector<HTMLElement>('header.sticky');
+	const ajustarBarra = () => { if (barra && encabezado) barra.style.top = `${encabezado.offsetHeight}px`; };
+	ajustarBarra();
+	addEventListener('resize', ajustarBarra);
+	const botones = document.querySelectorAll<HTMLButtonElement>('[data-boton-periodo]');
+	const bloques = document.querySelectorAll<HTMLElement>('[data-periodo]');
+	const claves = [...botones].map((b) => b.dataset.botonPeriodo!);
+
+	function mostrar(clave: string, actualizarUrl = true) {
+		if (!claves.includes(clave)) return;
+		bloques.forEach((b) => b.classList.toggle('hidden', b.dataset.periodo !== clave));
+		botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.botonPeriodo === clave)));
+		if (actualizarUrl) {
+			const url = new URL(location.href);
+			if (clave === 'todo') url.searchParams.delete('anio');
+			else url.searchParams.set('anio', clave);
+			history.replaceState(null, '', url);
+		}
+	}
+	botones.forEach((b) => b.addEventListener('click', () => mostrar(b.dataset.botonPeriodo!)));
+	const inicial = new URL(location.href).searchParams.get('anio');
+	if (inicial) mostrar(inicial, false);
+
+	// ---- orden de tablas al hacer clic en el encabezado (sin dependencias) ----
+	document.querySelectorAll<HTMLTableElement>('table.tabla-ordenable').forEach((tabla) => {
+		const ths = tabla.querySelectorAll<HTMLTableCellElement>('thead th');
+		ths.forEach((th, col) => {
+			th.classList.add('cursor-pointer', 'select-none', 'hover:text-brand-700');
+			let desc = true;
+			th.addEventListener('click', () => {
+				const cuerpo = tabla.tBodies[0];
+				const filas = [...cuerpo.rows];
+				const num = th.dataset.tipo === 'num';
+				filas.sort((a, b) => {
+					const va = a.cells[col].dataset.valor ?? '';
+					const vb = b.cells[col].dataset.valor ?? '';
+					const r = num ? Number(va) - Number(vb) : va.localeCompare(vb, 'es');
+					return desc ? -r : r;
+				});
+				desc = !desc;
+				filas.forEach((f) => cuerpo.appendChild(f));
+			});
+		});
+	});
+</script>

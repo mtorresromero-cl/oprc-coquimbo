@@ -61,6 +61,10 @@ jobs:
         continue-on-error: true
       - run: python scrapers/core_coquimbo.py
         continue-on-error: true
+      # después de infoprobidad.py: cruza las sociedades declaradas con los
+      # proveedores. Baja ~200 MB (los 2 últimos meses de OC nacionales).
+      - run: python scrapers/chilecompra.py
+        continue-on-error: true
       - run: python scrapers/delincuencia_cead.py
         continue-on-error: true
       - run: python scrapers/prensa_rss.py
@@ -73,7 +77,7 @@ jobs:
         run: |
           git config user.name "OPRC Bot"
           git config user.email "bot@oprcoquimbo.cl"
-          git add data/db/oprc.sqlite data/processed/
+          git add data/db/oprc.sqlite data/processed/ data/raw/chilecompra/
           git diff --staged --quiet || git commit -m "datos: actualización automática $(date +%Y-%m-%d)"
           git push
 

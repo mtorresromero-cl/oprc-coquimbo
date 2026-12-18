@@ -1232,3 +1232,34 @@ válido", aunque había un dato más nuevo en la base. Corregido agregando
 esa variante al set (commit `2a7925f`).
 
 ---
+
+---
+
+## 2026-12-17 — Compras públicas (ChileCompra / Mercado Público)
+
+Nueva sección `/compras-publicas/` y bloque "Compras públicas" en cada `/municipios/<id>/`.
+
+- **Scraper** `scrapers/chilecompra.py`: archivos mensuales de OC de los datos abiertos de
+  ChileCompra (`transparenciachc.blob.core.windows.net/oc-da/AAAA-M.zip`, sin ticket), filtrados a
+  unidades de compra de la Región de Coquimbo. Caché versionada en `data/raw/chilecompra/`
+  (una fila por OC, ~19 MB para ene 2023–nov 2026); cada corrida baja lo que falta más los 2
+  últimos meses. `--sin-descarga` reprocesa solo la caché. Salida: `compras-publicas.json` y tabla
+  `compras_organismo_anno`. Corre en `actualizar-datos.yml` después de `infoprobidad.py`.
+- Excluye OC canceladas/eliminadas y las del listado oficial `hist_OC_erroneas.csv`.
+- **Publicidad**: ONU 8210 + palabras clave solo en códigos de servicios (80–86). La primera
+  versión clasificaba a Demarco (aseo, $6.554 MM) por "servicios insertos en la licitación" y una
+  prótesis por "inserto acetabular". Un cambio en `es_publicidad()` exige re-bajar los meses,
+  porque la clasificación se guarda al compactar.
+- **"Orden de compra para informar"** ($17.692 MM) se muestra aparte como "Informada después":
+  contratos acordados fuera de la plataforma. En los archivos por organismo de ChileCompra varios
+  figuran como trato directo (La Serena 4295-5-SE25, Panul, $6.923 MM).
+- **Cruce InfoProbidad**: RUT de sociedades declaradas (fichas completas, HTML simple) contra
+  proveedores. 3 coincidencias, todas anteriores al período actual o con otro organismo; la
+  página lo indica en cada tarjeta comparando con `periodo_inicio`.
+- Pendiente: licitaciones (`lic-da/AAAA-M.zip`, trae ofertas: un solo oferente, desiertas) y
+  Compra Ágil con cotizaciones.
+- 2026-12-18: `/compras-publicas/` tiene selector de período (2023 · 2024 · 2025 · 2026 · Todo, también
+  `?anio=AAAA` en la URL). El scraper agrega `periodos` al JSON con un bloque por año y uno total; las
+  claves de nivel superior siguen siendo el total, que usa la ficha de cada comuna. La sección de
+  autoridades con empresas proveedoras muestra siempre todo el período. Publicidad excluye ahora
+  merchandising y señalética aunque vengan con código 8210 (total bajó de $3.288 a $2.779 MM).

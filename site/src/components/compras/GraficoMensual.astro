@@ -1,0 +1,78 @@
+---
+// Barras mensuales: total en gris y la parte municipal en azul, con las
+// elecciones del período marcadas. SVG renderizado en el servidor.
+import { ELECCIONES, etiquetaMes, formatoMonto } from '../../lib/compras';
+
+interface Mes {
+	mes: string;
+	total: number;
+	parte: number;
+}
+interface Props {
+	meses: Mes[];
+	etiqueta: string;
+	unidad: 'mil MM$' | 'MM$';
+}
+const { meses, etiqueta, unidad } = Astro.props;
+
+const W = 760;
+const H = 260;
+const izq = 52;
+const der = 12;
+const arriba = 34;
+const abajo = 34;
+const divisor = unidad === 'mil MM$' ? 1e9 : 1e6;
+const maxV = Math.max(...meses.map((m) => m.total), 1);
+const ancho = (W - izq - der) / Math.max(meses.length, 1);
+const y = (v: number) => arriba + (H - arriba - abajo) * (1 - v / maxV);
+// paso del eje: 1, 2 o 5 × potencia de 10, para que queden 2 a 5 líneas
+const bruto = maxV / divisor / 4;
+const pot = 10 ** Math.floor(Math.log10(bruto || 1));
+const paso = ([1, 2, 5, 10].find((k) => k * pot >= bruto) ?? 10) * pot * divisor;
+const ticks = Array.from({ length: Math.floor(maxV / paso) + 1 }, (_, i) => i * paso);
+const unAnno = meses.length <= 12;
+const elecciones = ELECCIONES.map((e) => ({ ...e, i: meses.findIndex((m) => m.mes === e.mes) })).filter((e) => e.i >= 0);
+const MESES_CORTOS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+---
+
+<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+	<svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={etiqueta} class="w-full min-w-[640px]" font-size="11">
+		{ticks.map((t) => (
+			<g>
+				<line x1={izq} x2={W - der} y1={y(t)} y2={y(t)} stroke="#e2e8f0" />
+				<text x={izq - 6} y={y(t) + 4} text-anchor="end" fill="#64748b">
+					{(t / divisor).toLocaleString('es-CL')}
+				</text>
+			</g>
+		))}
+		<text x={izq - 6} y={arriba - 14} text-anchor="end" fill="#64748b">{unidad}</text>
+		{meses.map((m, i) => (
+			<g>
+				<rect x={izq + i * ancho + 1} y={y(m.total)} width={ancho - 2} height={y(0) - y(m.total)} fill="#cbd5e1">
+					<title>{`${etiquetaMes(m.mes)}: ${formatoMonto(m.total)} en total, ${formatoMonto(m.parte)} municipal`}</title>
+				</rect>
+				<rect x={izq + i * ancho + 1} y={y(m.parte)} width={ancho - 2} height={y(0) - y(m.parte)} fill="#2a78d6">
+					<title>{`${etiquetaMes(m.mes)}: ${formatoMonto(m.parte)} municipal`}</title>
+				</rect>
+				{unAnno ? (
+					<text x={izq + i * ancho + ancho / 2} y={H - abajo + 16} text-anchor="middle" fill="#64748b">
+						{MESES_CORTOS[Number(m.mes.slice(5)) - 1]}
+					</text>
+				) : (
+					m.mes.endsWith('-01') && (
+						<text x={izq + i * ancho} y={H - abajo + 16} fill="#64748b">{m.mes.slice(0, 4)}</text>
+					)
+				)}
+			</g>
+		))}
+		{elecciones.map((e, k) => {
+			const x = izq + e.i * ancho + ancho / 2;
+			return (
+				<g>
+					<line x1={x} x2={x} y1={arriba - 4} y2={y(0)} stroke="#aa0000" stroke-dasharray="3 3" />
+					<text x={x + 3} y={arriba - 8 + (k % 2) * 12} fill="#aa0000" font-size="10">{e.etiqueta}</text>
+				</g>
+			);
+		})}
+	</svg>
+</div>
