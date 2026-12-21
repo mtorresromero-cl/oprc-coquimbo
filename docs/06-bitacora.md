@@ -1293,3 +1293,7 @@ Nueva sección `/compras-publicas/` y bloque "Compras públicas" en cada `/munic
   exentos o con boleta de honorarios. Con IVA: total $1,51 billones y publicidad $3.288 MM
   (neto: $1,30 billones y $2.779 MM). La ficha de cada comuna, el cruce con InfoProbidad, la nota del
   blog y el carrusel siguen en neto y lo dicen.
+- 2026-12-21: la nota del blog y el carrusel pasan a **montos con IVA**, igual que la página por defecto
+  (`scripts/carrusel_publicidad.py` usa `bruto`/`pub_bruto`). Cifras: $3.288 MM en publicidad (sin IVA
+  $2.779 MM), El Día $669 MM, Paihuano $4.429 por habitante al año, Universidad de La Serena $576 MM.
+  La metodología de la nota da también el total sin IVA.
