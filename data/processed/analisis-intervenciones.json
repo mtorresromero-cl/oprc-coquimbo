@@ -1577,76 +1577,88 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "región",
-        "n": 351
-      },
-      {
-        "palabra": "recursos",
-        "n": 239
-      },
-      {
-        "palabra": "familias",
-        "n": 257
-      },
-      {
-        "palabra": "personas",
-        "n": 177
-      },
-      {
-        "palabra": "ciento",
-        "n": 141
-      },
-      {
         "palabra": "gobierno",
         "n": 288
-      },
-      {
-        "palabra": "chile",
-        "n": 213
-      },
-      {
-        "palabra": "sesión",
-        "n": 168
-      },
-      {
-        "palabra": "debe",
-        "n": 200
-      },
-      {
-        "palabra": "país",
-        "n": 282
-      },
-      {
-        "palabra": "derechos",
-        "n": 158
-      },
-      {
-        "palabra": "nacional",
-        "n": 145
-      },
-      {
-        "palabra": "ministerio",
-        "n": 145
-      },
-      {
-        "palabra": "seguridad",
-        "n": 209
       },
       {
         "palabra": "sino",
         "n": 182
       },
       {
-        "palabra": "agua",
-        "n": 150
+        "palabra": "recursos",
+        "n": 239
+      },
+      {
+        "palabra": "derechos",
+        "n": 158
+      },
+      {
+        "palabra": "seguridad",
+        "n": 209
+      },
+      {
+        "palabra": "además",
+        "n": 134
+      },
+      {
+        "palabra": "país",
+        "n": 282
       },
       {
         "palabra": "rurales",
         "n": 154
       },
       {
+        "palabra": "nacional",
+        "n": 145
+      },
+      {
+        "palabra": "comisión",
+        "n": 139
+      },
+      {
+        "palabra": "ciento",
+        "n": 141
+      },
+      {
+        "palabra": "ministerio",
+        "n": 145
+      },
+      {
         "palabra": "artículo",
         "n": 173
+      },
+      {
+        "palabra": "debe",
+        "n": 200
+      },
+      {
+        "palabra": "familias",
+        "n": 257
+      },
+      {
+        "palabra": "región",
+        "n": 351
+      },
+      {
+        "palabra": "quiero",
+        "n": 183
+      },
+      {
+        "palabra": "agua",
+        "n": 150
+      },
+      {
+        "palabra": "personas",
+        "n": 177
+      },
+      {
+        "palabra": "sesión",
+        "n": 168
+      },
+      {
+        "palabra": "chile",
+        "n": 213
       },
       {
         "palabra": "puede",
@@ -1657,24 +1669,12 @@
         "n": 134
       },
       {
-        "palabra": "además",
-        "n": 134
-      },
-      {
-        "palabra": "proyecto",
-        "n": 505
-      },
-      {
         "palabra": "coquimbo",
         "n": 359
       },
       {
-        "palabra": "quiero",
-        "n": 183
-      },
-      {
-        "palabra": "comisión",
-        "n": 139
+        "palabra": "proyecto",
+        "n": 505
       }
     ],
     "enlaces": [

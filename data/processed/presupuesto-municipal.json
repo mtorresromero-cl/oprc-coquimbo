@@ -104,8 +104,8 @@
     "tipo": "gasto",
     "categoria": "CxP BIENES Y SERVICIO DE CONSUMOS",
     "subcategoria": "215-22-00-000-000-000",
-    "monto": 2402346698.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "monto": 3327391198.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -113,8 +113,8 @@
     "tipo": "gasto",
     "categoria": "CxP GASTOS EN PERSONAL",
     "subcategoria": "215-21-00-000-000-000",
-    "monto": 2377630204.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "monto": 2461597658.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -122,8 +122,8 @@
     "tipo": "gasto",
     "categoria": "CxP TRANSFERENCIAS CORRIENTES",
     "subcategoria": "215-24-00-000-000-000",
-    "monto": 829280396.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "monto": 572202322.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -131,17 +131,17 @@
     "tipo": "gasto",
     "categoria": "CxP INICIATIVAS DE INVERSION",
     "subcategoria": "215-31-00-000-000-000",
-    "monto": 499529943.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "monto": 519922582.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
     "anno": 2026,
     "tipo": "gasto",
-    "categoria": "CxP ADQUISICION DE ACTIVOS NO FINANCIEROS",
-    "subcategoria": "215-29-00-000-000-000",
-    "monto": 216007254.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "categoria": "CxP OTROS GASTOS CORRIENTES",
+    "subcategoria": "215-26-00-000-000-000",
+    "monto": 343731517.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -156,10 +156,19 @@
     "comuna_id": "coquimbo",
     "anno": 2026,
     "tipo": "gasto",
-    "categoria": "CxP OTROS GASTOS CORRIENTES",
-    "subcategoria": "215-26-00-000-000-000",
-    "monto": 134880771.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "categoria": "CxP ADQUISICION DE ACTIVOS NO FINANCIEROS",
+    "subcategoria": "215-29-00-000-000-000",
+    "monto": 87163296.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "tipo": "gasto",
+    "categoria": "CxP TRANSFERENCIA DE CAPITAL",
+    "subcategoria": "215-33-00-000-000-000",
+    "monto": 58815000.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -167,8 +176,17 @@
     "tipo": "gasto",
     "categoria": "CxP INTEGROS AL FISCO",
     "subcategoria": "215-25-00-000-000-000",
-    "monto": 63819848.0,
-    "fuente_url": "https://drive.google.com/file/d/1w7GcMZ3wTsFGP3WkdppmQ9jsM1KI7WZ6/view?usp=sharing"
+    "monto": 15919722.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "tipo": "gasto",
+    "categoria": "CxP SERVICIO DE LA DEUDA",
+    "subcategoria": "215-34-00-000-000-000",
+    "monto": -240275464.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -176,17 +194,8 @@
     "tipo": "ingreso",
     "categoria": "CxC OTROS INGRESOS CORRIENTES",
     "subcategoria": "115-08-00-000-000-000",
-    "monto": 4371095416.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/INGRESOS+Y+GASTOS+MUNICIPAL.pdf_1794320282654/21459334-ea35-4195-956f-00178e3d9118"
-  },
-  {
-    "comuna_id": "coquimbo",
-    "anno": 2026,
-    "tipo": "ingreso",
-    "categoria": "CXCTRIBUTO SOBRE EL USO DE BIENES Y LA REALIZACION",
-    "subcategoria": "115-03-00-000-000-000",
-    "monto": 2823930868.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/INGRESOS+Y+GASTOS+MUNICIPAL.pdf_1794320282654/21459334-ea35-4195-956f-00178e3d9118"
+    "monto": 2071461772.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -201,10 +210,10 @@
     "comuna_id": "coquimbo",
     "anno": 2026,
     "tipo": "ingreso",
-    "categoria": "C xC TRANSFERENCIAS CORRIENTES",
-    "subcategoria": "115-05-00-000-000-000",
-    "monto": 128297535.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/INGRESOS+Y+GASTOS+MUNICIPAL.pdf_1794320282654/21459334-ea35-4195-956f-00178e3d9118"
+    "categoria": "CXCTRIBUTO SOBRE EL USO DE BIENES Y LA REALIZACION",
+    "subcategoria": "115-03-00-000-000-000",
+    "monto": 1222632331.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -212,8 +221,8 @@
     "tipo": "ingreso",
     "categoria": "RENTAS DE LA PROPIEDAD",
     "subcategoria": "115-06-00-000-000-000",
-    "monto": 105092855.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/INGRESOS+Y+GASTOS+MUNICIPAL.pdf_1794320282654/21459334-ea35-4195-956f-00178e3d9118"
+    "monto": 93919992.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "coquimbo",
@@ -230,8 +239,17 @@
     "tipo": "ingreso",
     "categoria": "CxC INGRESOS DE OPERACION",
     "subcategoria": "115-07-00-000-000-000",
-    "monto": 4794475.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/INGRESOS+Y+GASTOS+MUNICIPAL.pdf_1794320282654/21459334-ea35-4195-956f-00178e3d9118"
+    "monto": 6017562.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C xC TRANSFERENCIAS CORRIENTES",
+    "subcategoria": "115-05-00-000-000-000",
+    "monto": 4706011.0,
+    "fuente_url": "https://drive.google.com/file/d/19jBlzWW9_GEcO_O7BZKNmRXgT48ywV4X/view?usp=sharing"
   },
   {
     "comuna_id": "illapel",
@@ -248,8 +266,8 @@
     "tipo": "ingreso",
     "categoria": "C X C OTROS INGRESOS CORRIENTES",
     "subcategoria": "08-00-000-000-000",
-    "monto": 8105081000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/10.-+BEP+Ingresos.pdf_1794599719596/4eeb0b4f-2c79-48ad-b27f-8ff4415650d6"
+    "monto": 8842398000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/11.-+BEP+Ingresos.pdf_1797341285551/72dfc6c0-9a16-494e-8e51-db8c22a054cd"
   },
   {
     "comuna_id": "illapel",
@@ -264,19 +282,19 @@
     "comuna_id": "illapel",
     "anno": 2026,
     "tipo": "ingreso",
-    "categoria": "C X C TRANSFERENCIAS CORRIENTES",
-    "subcategoria": "05-00-000-000-000",
-    "monto": 627105000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/10.-+BEP+Ingresos.pdf_1794599719596/4eeb0b4f-2c79-48ad-b27f-8ff4415650d6"
+    "categoria": "C X C TRANSFERENCIAS PARA GASTOS DE CAPITAL",
+    "subcategoria": "13-00-000-000-000",
+    "monto": 700301000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/11.-+BEP+Ingresos.pdf_1797341285551/72dfc6c0-9a16-494e-8e51-db8c22a054cd"
   },
   {
     "comuna_id": "illapel",
     "anno": 2026,
     "tipo": "ingreso",
-    "categoria": "C X C TRANSFERENCIAS PARA GASTOS DE CAPITAL",
-    "subcategoria": "13-00-000-000-000",
-    "monto": 281542000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/10.-+BEP+Ingresos.pdf_1794599719596/4eeb0b4f-2c79-48ad-b27f-8ff4415650d6"
+    "categoria": "C X C TRANSFERENCIAS CORRIENTES",
+    "subcategoria": "05-00-000-000-000",
+    "monto": 627105000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/11.-+BEP+Ingresos.pdf_1797341285551/72dfc6c0-9a16-494e-8e51-db8c22a054cd"
   },
   {
     "comuna_id": "illapel",
@@ -284,8 +302,8 @@
     "tipo": "ingreso",
     "categoria": "C X C RENTAS DE LA PROPIEDAD",
     "subcategoria": "06-00-000-000-000",
-    "monto": 134106000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/10.-+BEP+Ingresos.pdf_1794599719596/4eeb0b4f-2c79-48ad-b27f-8ff4415650d6"
+    "monto": 235887000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/11.-+BEP+Ingresos.pdf_1797341285551/72dfc6c0-9a16-494e-8e51-db8c22a054cd"
   },
   {
     "comuna_id": "illapel",
@@ -293,8 +311,8 @@
     "tipo": "ingreso",
     "categoria": "C X C RECUPERACIÓN DE PRÉSTAMOS",
     "subcategoria": "12-00-000-000-000",
-    "monto": 77098000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/10.-+BEP+Ingresos.pdf_1794599719596/4eeb0b4f-2c79-48ad-b27f-8ff4415650d6"
+    "monto": 78189000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/11.-+BEP+Ingresos.pdf_1797341285551/72dfc6c0-9a16-494e-8e51-db8c22a054cd"
   },
   {
     "comuna_id": "la-higuera",
@@ -311,8 +329,8 @@
     "tipo": "gasto",
     "categoria": "C X P TRANSFERENCIAS CORRIENTES",
     "subcategoria": "24-00-000-000-000",
-    "monto": 2661959000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "monto": 2869660000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -320,8 +338,8 @@
     "tipo": "gasto",
     "categoria": "C X P GASTOS EN PERSONAL",
     "subcategoria": "21-00-000-000-000",
-    "monto": 1977109000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "monto": 2153071000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -329,8 +347,8 @@
     "tipo": "gasto",
     "categoria": "C X P BIENES Y SERVICIOS DE CONSUMO",
     "subcategoria": "22-00-000-000-000",
-    "monto": 1430740000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "monto": 1553436000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -338,8 +356,8 @@
     "tipo": "gasto",
     "categoria": "C X P INICIATIVAS DE INVERSIÓN",
     "subcategoria": "31-00-000-000-000",
-    "monto": 402696000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "monto": 444516000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -347,8 +365,8 @@
     "tipo": "gasto",
     "categoria": "C X P OTROS GASTOS CORRIENTES",
     "subcategoria": "26-00-000-000-000",
-    "monto": 83978000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "monto": 87169000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -357,7 +375,7 @@
     "categoria": "C X P SERVICIO DE LA DEUDA",
     "subcategoria": "34-00-000-000-000",
     "monto": 69083000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -365,8 +383,8 @@
     "tipo": "gasto",
     "categoria": "C X P ADQUISICIÓN DE ACTIVOS NO",
     "subcategoria": "29-00-000-000-000",
-    "monto": 65869000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "monto": 68560000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -375,7 +393,7 @@
     "categoria": "C X P PRESTACIONES DE SEGURIDAD",
     "subcategoria": "23-00-000-000-000",
     "monto": 53652000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Octubre+de+2026+%28Gastos%29.pdf/7b47cb2f-1e8b-4e94-acbe-ef852a571b44"
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/Balance+Ejec.+Presupuestarias+Muni+Noviembre+de+2026+%28Gastos%29.pdf/c9d642f2-bbd2-400b-b08e-46c47553bf39"
   },
   {
     "comuna_id": "la-higuera",
@@ -570,10 +588,100 @@
     "comuna_id": "los-vilos",
     "anno": 2026,
     "tipo": "ingreso",
+    "categoria": "C X C OTROS INGRESOS CORRI",
+    "subcategoria": "08-00-000-000-000",
+    "monto": 13532581000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
     "categoria": "Total ingresos percibidos (julio 2026, verificado a mano contra el BEP)",
     "subcategoria": "TOTAL",
     "monto": 13531953000.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C TRANSFERENCIAS PARA",
+    "subcategoria": "13-00-000-000-000",
+    "monto": 4264540000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C TRIBUTOS SOBRE EL USO",
+    "subcategoria": "03-00-000-000-000",
+    "monto": 3567168000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C TRANSFERENCIAS CORRI",
+    "subcategoria": "05-00-000-000-000",
+    "monto": 411618000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C RENTAS DE LA PROPIED",
+    "subcategoria": "06-00-000-000-000",
+    "monto": 283535000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C RECUPERACIÓN DE PRÉS",
+    "subcategoria": "12-00-000-000-000",
+    "monto": 58862000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C INGRESOS DE OPERACIÓ",
+    "subcategoria": "07-00-000-000-000",
+    "monto": 152000.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C VENTA DE ACTIVOS NO F",
+    "subcategoria": "10-00-000-000-000",
+    "monto": 0.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C VENTAS DE ACTIVOS FIN",
+    "subcategoria": "11-00-000-000-000",
+    "monto": 0.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C ENDEUDAMIENTO",
+    "subcategoria": "14-00-000-000-000",
+    "monto": 0.0,
+    "fuente_url": "https://www.munilosvilos.cl/webTransparente/finanzas/informegastos112026.pdf"
   },
   {
     "comuna_id": "monte-patria",
@@ -597,46 +705,19 @@
     "comuna_id": "monte-patria",
     "anno": 2026,
     "tipo": "ingreso",
-    "categoria": "C X C OTROS INGRESOS CORRIENTES",
-    "subcategoria": "115-08-00-000-000-000",
-    "monto": 2280417866.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
-  },
-  {
-    "comuna_id": "monte-patria",
-    "anno": 2026,
-    "tipo": "ingreso",
     "categoria": "DEUDORES PRESUPUESTARIOS",
     "subcategoria": "115-00-00-000-000-000",
-    "monto": 1650973348.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
+    "monto": 1515980007.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
   },
   {
     "comuna_id": "monte-patria",
     "anno": 2026,
     "tipo": "ingreso",
-    "categoria": "C X C TRIBUTOS SOBRE EL USO DE BIENES Y LA",
-    "subcategoria": "115-03-00-000-000-000",
-    "monto": 118697650.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
-  },
-  {
-    "comuna_id": "monte-patria",
-    "anno": 2026,
-    "tipo": "ingreso",
-    "categoria": "C X C TRANSFERENCIAS CORRIENTES",
-    "subcategoria": "115-05-00-000-000-000",
-    "monto": 11032530.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
-  },
-  {
-    "comuna_id": "monte-patria",
-    "anno": 2026,
-    "tipo": "ingreso",
-    "categoria": "C X C INGRESOS DE OPERACIÓN",
-    "subcategoria": "115-07-00-000-000-000",
-    "monto": 4982876.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
+    "categoria": "C X C OTROS INGRESOS CORRIENTES",
+    "subcategoria": "115-08-00-000-000-000",
+    "monto": 1219463995.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
   },
   {
     "comuna_id": "monte-patria",
@@ -644,8 +725,35 @@
     "tipo": "ingreso",
     "categoria": "C X C RENTAS DE LA PROPIEDAD",
     "subcategoria": "115-06-00-000-000-000",
-    "monto": 185115.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
+    "monto": 102867472.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
+  },
+  {
+    "comuna_id": "monte-patria",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C TRIBUTOS SOBRE EL USO DE BIENES Y LA",
+    "subcategoria": "115-03-00-000-000-000",
+    "monto": 87250524.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
+  },
+  {
+    "comuna_id": "monte-patria",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C TRANSFERENCIAS CORRIENTES",
+    "subcategoria": "115-05-00-000-000-000",
+    "monto": 31202207.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
+  },
+  {
+    "comuna_id": "monte-patria",
+    "anno": 2026,
+    "tipo": "ingreso",
+    "categoria": "C X C INGRESOS DE OPERACIÓN",
+    "subcategoria": "115-07-00-000-000-000",
+    "monto": 5167942.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
   },
   {
     "comuna_id": "monte-patria",
@@ -653,8 +761,8 @@
     "tipo": "ingreso",
     "categoria": "C X C RECUPERACIÓN DE PRÉSTAMOS",
     "subcategoria": "115-12-00-000-000-000",
-    "monto": 60870.0,
-    "fuente_url": "http://200.54.71.195:8050/digital/2026/8/Balance de Ejecucion Presupuestaria Ingresos_97150.pdf"
+    "monto": 205096.0,
+    "fuente_url": "http://200.54.71.195:8050/digital/2026/10/Balance de Ejecucion Presupuestaria Ingresos_83267.pdf"
   },
   {
     "comuna_id": "monte-patria",
@@ -689,8 +797,8 @@
     "tipo": "ingreso",
     "categoria": "C X C OTROS INGRESOS CORRIENTES",
     "subcategoria": "08-00-000-000-000",
-    "monto": 2595643000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "monto": 3598264000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "paihuano",
@@ -698,8 +806,8 @@
     "tipo": "ingreso",
     "categoria": "C X C TRIBUTOS SOBRE EL USO DE BIENES",
     "subcategoria": "03-00-000-000-000",
-    "monto": 1119210000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "monto": 1306476000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "paihuano",
@@ -707,8 +815,8 @@
     "tipo": "ingreso",
     "categoria": "C X C TRANSFERENCIAS PARA GASTOS DE",
     "subcategoria": "13-00-000-000-000",
-    "monto": 886681000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "monto": 1172582000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "paihuano",
@@ -716,8 +824,8 @@
     "tipo": "ingreso",
     "categoria": "C X C TRANSFERENCIAS CORRIENTES",
     "subcategoria": "05-00-000-000-000",
-    "monto": 87069000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "monto": 102445000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "paihuano",
@@ -725,8 +833,8 @@
     "tipo": "ingreso",
     "categoria": "C X C RENTAS DE LA PROPIEDAD",
     "subcategoria": "06-00-000-000-000",
-    "monto": 56953000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "monto": 73803000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "paihuano",
@@ -734,8 +842,8 @@
     "tipo": "ingreso",
     "categoria": "C X C RECUPERACIÓN DE PRÉSTAMOS",
     "subcategoria": "12-00-000-000-000",
-    "monto": 38278000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "monto": 56589000.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "paihuano",
@@ -744,7 +852,7 @@
     "categoria": "SALDO INICIAL DE CAJA",
     "subcategoria": "15-00-000-000-000",
     "monto": 4610000.0,
-    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+EJECUCION+PRESUPUESTARIA+MES+AGOSTO+-+INGRESOS.pdf/6a6bc224-44e4-4714-8a14-2ae89263a8d8"
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/documents/10179/62801/BALANCE+DE+COMPROBACION+Y+SALDO+AGREGADO++MES+NOVIEMBRE+2026+-+INGRESOS.pdf/e749faf6-9a24-4c00-b63e-8a06ec05db2e"
   },
   {
     "comuna_id": "punitaqui",

@@ -2,6 +2,36 @@
   {
     "comuna_id": "andacollo",
     "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 32,
+    "remuneracion_total": 34301293.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU007"
+  },
+  {
+    "comuna_id": "andacollo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 239,
+    "remuneracion_total": 180411841.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU007"
+  },
+  {
+    "comuna_id": "andacollo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 40,
+    "remuneracion_total": 79114664.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU007"
+  },
+  {
+    "comuna_id": "andacollo",
+    "anno": 2026,
     "mes": 10,
     "area": "municipal",
     "tipo_contrato": "contrata",
@@ -118,6 +148,66 @@
     "dotacion": 42,
     "remuneracion_total": 86891372.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU007"
+  },
+  {
+    "comuna_id": "canela",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 23,
+    "remuneracion_total": 30416023.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026"
+  },
+  {
+    "comuna_id": "canela",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 64,
+    "remuneracion_total": 53865310.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026"
+  },
+  {
+    "comuna_id": "canela",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 46,
+    "remuneracion_total": 83851640.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026"
+  },
+  {
+    "comuna_id": "canela",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 32,
+    "remuneracion_total": 37813709.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026"
+  },
+  {
+    "comuna_id": "canela",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 27,
+    "remuneracion_total": 40808130.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026"
+  },
+  {
+    "comuna_id": "canela",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 98,
+    "remuneracion_total": 162934370.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026"
   },
   {
     "comuna_id": "canela",
@@ -314,6 +404,16 @@
     "anno": 2026,
     "mes": 10,
     "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 268,
+    "remuneracion_total": 179380247.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU060"
+  },
+  {
+    "comuna_id": "combarbala",
+    "anno": 2026,
+    "mes": 10,
+    "area": "municipal",
     "tipo_contrato": "planta",
     "dotacion": 30,
     "remuneracion_total": 62852942.0,
@@ -438,6 +538,66 @@
     "dotacion": 49,
     "remuneracion_total": 98474238.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU060"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 241,
+    "remuneracion_total": 353740158.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU067"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 1804,
+    "remuneracion_total": 1448229851.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU067"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 318,
+    "remuneracion_total": 745263428.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU067"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 638,
+    "remuneracion_total": 1075058534.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU067"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 681,
+    "remuneracion_total": 384693439.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU067"
+  },
+  {
+    "comuna_id": "coquimbo",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 910,
+    "remuneracion_total": 2277606560.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU067"
   },
   {
     "comuna_id": "coquimbo",
@@ -613,10 +773,60 @@
     "comuna_id": "illapel",
     "anno": 2026,
     "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 77,
+    "remuneracion_total": 39084341.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU110"
+  },
+  {
+    "comuna_id": "illapel",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 420,
+    "remuneracion_total": 370590624.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU110"
+  },
+  {
+    "comuna_id": "illapel",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 59,
+    "remuneracion_total": 121113504.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU110"
+  },
+  {
+    "comuna_id": "illapel",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 62,
+    "remuneracion_total": 96995302.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU110"
+  },
+  {
+    "comuna_id": "illapel",
+    "anno": 2026,
+    "mes": 11,
     "area": "salud",
     "tipo_contrato": "honorarios",
-    "dotacion": 286,
-    "remuneracion_total": 175871641.0,
+    "dotacion": 327,
+    "remuneracion_total": 207817004.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU110"
+  },
+  {
+    "comuna_id": "illapel",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 148,
+    "remuneracion_total": 236371508.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU110"
   },
   {
@@ -792,11 +1002,61 @@
   {
     "comuna_id": "la-higuera",
     "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 31,
+    "remuneracion_total": 28745518.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU122"
+  },
+  {
+    "comuna_id": "la-higuera",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 30,
+    "remuneracion_total": 57445153.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU122"
+  },
+  {
+    "comuna_id": "la-higuera",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 46,
+    "remuneracion_total": 66185408.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU122"
+  },
+  {
+    "comuna_id": "la-higuera",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 51,
+    "remuneracion_total": 79386315.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU122"
+  },
+  {
+    "comuna_id": "la-higuera",
+    "anno": 2026,
     "mes": 10,
     "area": "municipal",
     "tipo_contrato": "contrata",
     "dotacion": 33,
     "remuneracion_total": 29941687.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU122"
+  },
+  {
+    "comuna_id": "la-higuera",
+    "anno": 2026,
+    "mes": 10,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 60,
+    "remuneracion_total": 67483149.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU122"
   },
   {
@@ -982,6 +1242,66 @@
   {
     "comuna_id": "la-serena",
     "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 246,
+    "remuneracion_total": 338185393.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "la-serena",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 951,
+    "remuneracion_total": 1052953127.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "la-serena",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 404,
+    "remuneracion_total": 669163468.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "la-serena",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 464,
+    "remuneracion_total": 914117969.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "la-serena",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 924,
+    "remuneracion_total": 560432863.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "la-serena",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 666,
+    "remuneracion_total": 1603797796.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "la-serena",
+    "anno": 2026,
     "mes": 10,
     "area": "municipal",
     "tipo_contrato": "contrata",
@@ -1158,6 +1478,66 @@
     "dotacion": 686,
     "remuneracion_total": 1629145861.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU126"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 62,
+    "remuneracion_total": 93229593.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 330,
+    "remuneracion_total": 279255917.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 94,
+    "remuneracion_total": 158381959.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 54,
+    "remuneracion_total": 66515920.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 42,
+    "remuneracion_total": 34835898.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
+  },
+  {
+    "comuna_id": "los-vilos",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 44,
+    "remuneracion_total": 88775999.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU157"
   },
   {
     "comuna_id": "los-vilos",
@@ -1342,6 +1722,26 @@
   {
     "comuna_id": "monte-patria",
     "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 216,
+    "remuneracion_total": 303310561.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU175"
+  },
+  {
+    "comuna_id": "monte-patria",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 201,
+    "remuneracion_total": 400405802.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU175"
+  },
+  {
+    "comuna_id": "monte-patria",
+    "anno": 2026,
     "mes": 10,
     "area": "municipal",
     "tipo_contrato": "contrata",
@@ -1357,6 +1757,16 @@
     "tipo_contrato": "planta",
     "dotacion": 69,
     "remuneracion_total": 212107375.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU175"
+  },
+  {
+    "comuna_id": "monte-patria",
+    "anno": 2026,
+    "mes": 10,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 79,
+    "remuneracion_total": 39555746.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU175"
   },
   {
@@ -1502,6 +1912,46 @@
   {
     "comuna_id": "ovalle",
     "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 85,
+    "remuneracion_total": 98076004.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU192"
+  },
+  {
+    "comuna_id": "ovalle",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 754,
+    "remuneracion_total": 614599744.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU192"
+  },
+  {
+    "comuna_id": "ovalle",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 107,
+    "remuneracion_total": 233403005.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU192"
+  },
+  {
+    "comuna_id": "ovalle",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 573,
+    "remuneracion_total": 1029430234.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU192"
+  },
+  {
+    "comuna_id": "ovalle",
+    "anno": 2026,
     "mes": 9,
     "area": "municipal",
     "tipo_contrato": "contrata",
@@ -1628,6 +2078,66 @@
     "dotacion": 573,
     "remuneracion_total": 1010003491.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU192"
+  },
+  {
+    "comuna_id": "paihuano",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 24,
+    "remuneracion_total": 32727083.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU195"
+  },
+  {
+    "comuna_id": "paihuano",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 34,
+    "remuneracion_total": 28353391.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU195"
+  },
+  {
+    "comuna_id": "paihuano",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 20,
+    "remuneracion_total": 44512558.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU195"
+  },
+  {
+    "comuna_id": "paihuano",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 29,
+    "remuneracion_total": 26982369.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU195"
+  },
+  {
+    "comuna_id": "paihuano",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 49,
+    "remuneracion_total": 33524846.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU195"
+  },
+  {
+    "comuna_id": "paihuano",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 28,
+    "remuneracion_total": 47327996.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU195"
   },
   {
     "comuna_id": "paihuano",
@@ -1794,9 +2304,59 @@
     "anno": 2026,
     "mes": 11,
     "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 15,
+    "remuneracion_total": 17163918.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
+  },
+  {
+    "comuna_id": "punitaqui",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 113,
+    "remuneracion_total": 111458416.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
+  },
+  {
+    "comuna_id": "punitaqui",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
     "tipo_contrato": "planta",
-    "dotacion": 28,
-    "remuneracion_total": 85513312.0,
+    "dotacion": 26,
+    "remuneracion_total": 51542787.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
+  },
+  {
+    "comuna_id": "punitaqui",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 49,
+    "remuneracion_total": 86989626.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
+  },
+  {
+    "comuna_id": "punitaqui",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 61,
+    "remuneracion_total": 43383129.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
+  },
+  {
+    "comuna_id": "punitaqui",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 82,
+    "remuneracion_total": 180013792.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
   },
   {
@@ -1968,6 +2528,66 @@
     "dotacion": 82,
     "remuneracion_total": 161535267.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU238"
+  },
+  {
+    "comuna_id": "rio-hurtado",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 23,
+    "remuneracion_total": 28877053.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU272"
+  },
+  {
+    "comuna_id": "rio-hurtado",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 81,
+    "remuneracion_total": 70447525.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU272"
+  },
+  {
+    "comuna_id": "rio-hurtado",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 83,
+    "remuneracion_total": 138404858.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU272"
+  },
+  {
+    "comuna_id": "rio-hurtado",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 20,
+    "remuneracion_total": 24181087.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU272"
+  },
+  {
+    "comuna_id": "rio-hurtado",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 36,
+    "remuneracion_total": 18009129.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU272"
+  },
+  {
+    "comuna_id": "rio-hurtado",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 48,
+    "remuneracion_total": 76518220.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU272"
   },
   {
     "comuna_id": "rio-hurtado",
@@ -2212,11 +2832,71 @@
   {
     "comuna_id": "salamanca",
     "anno": 2026,
+    "mes": 12,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 34,
+    "remuneracion_total": 69231032.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "salamanca",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 37,
+    "remuneracion_total": 32678299.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "salamanca",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 441,
+    "remuneracion_total": 338793233.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "salamanca",
+    "anno": 2026,
     "mes": 10,
     "area": "municipal",
     "tipo_contrato": "honorarios",
     "dotacion": 409,
     "remuneracion_total": 343667519.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "salamanca",
+    "anno": 2026,
+    "mes": 10,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 50,
+    "remuneracion_total": 63622896.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "salamanca",
+    "anno": 2026,
+    "mes": 10,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 89,
+    "remuneracion_total": 74353837.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "salamanca",
+    "anno": 2026,
+    "mes": 10,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 71,
+    "remuneracion_total": 118396730.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
   },
   {
@@ -2338,6 +3018,66 @@
     "dotacion": 73,
     "remuneracion_total": 114015589.0,
     "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279"
+  },
+  {
+    "comuna_id": "vicuna",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "contrata",
+    "dotacion": 54,
+    "remuneracion_total": 59067637.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU335"
+  },
+  {
+    "comuna_id": "vicuna",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "honorarios",
+    "dotacion": 484,
+    "remuneracion_total": 320873819.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU335"
+  },
+  {
+    "comuna_id": "vicuna",
+    "anno": 2026,
+    "mes": 11,
+    "area": "municipal",
+    "tipo_contrato": "planta",
+    "dotacion": 90,
+    "remuneracion_total": 169534330.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU335"
+  },
+  {
+    "comuna_id": "vicuna",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "contrata",
+    "dotacion": 47,
+    "remuneracion_total": 58056295.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU335"
+  },
+  {
+    "comuna_id": "vicuna",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "honorarios",
+    "dotacion": 45,
+    "remuneracion_total": 36751731.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU335"
+  },
+  {
+    "comuna_id": "vicuna",
+    "anno": 2026,
+    "mes": 11,
+    "area": "salud",
+    "tipo_contrato": "planta",
+    "dotacion": 130,
+    "remuneracion_total": 224754361.0,
+    "fuente_url": "https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU335"
   },
   {
     "comuna_id": "vicuna",

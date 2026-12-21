@@ -881,51 +881,43 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "nacional",
+        "palabra": "puede",
+        "n": 87
+      },
+      {
+        "palabra": "ahora",
         "n": 56
-      },
-      {
-        "palabra": "importante",
-        "n": 57
-      },
-      {
-        "palabra": "región",
-        "n": 91
-      },
-      {
-        "palabra": "ciento",
-        "n": 70
-      },
-      {
-        "palabra": "sistema",
-        "n": 75
-      },
-      {
-        "palabra": "ambiental",
-        "n": 57
       },
       {
         "palabra": "entonces",
         "n": 105
       },
       {
-        "palabra": "sino",
-        "n": 82
+        "palabra": "chile",
+        "n": 105
       },
       {
-        "palabra": "quiero",
-        "n": 108
+        "palabra": "acuerdo",
+        "n": 64
+      },
+      {
+        "palabra": "región",
+        "n": 91
       },
       {
         "palabra": "creo",
         "n": 55
       },
       {
-        "palabra": "forma",
-        "n": 58
+        "palabra": "ciento",
+        "n": 70
       },
       {
-        "palabra": "ahora",
+        "palabra": "nacional",
+        "n": 56
+      },
+      {
+        "palabra": "materia",
         "n": 56
       },
       {
@@ -933,48 +925,56 @@
         "n": 133
       },
       {
-        "palabra": "chile",
-        "n": 105
-      },
-      {
-        "palabra": "gobierno",
-        "n": 114
-      },
-      {
-        "palabra": "vamos",
-        "n": 61
-      },
-      {
-        "palabra": "puede",
-        "n": 87
-      },
-      {
-        "palabra": "país",
-        "n": 68
-      },
-      {
-        "palabra": "materia",
-        "n": 56
-      },
-      {
-        "palabra": "seguridad",
-        "n": 60
+        "palabra": "quiero",
+        "n": 108
       },
       {
         "palabra": "proyecto",
         "n": 234
       },
       {
-        "palabra": "decir",
-        "n": 72
+        "palabra": "ambiental",
+        "n": 57
       },
       {
-        "palabra": "acuerdo",
-        "n": 64
+        "palabra": "vamos",
+        "n": 61
+      },
+      {
+        "palabra": "seguridad",
+        "n": 60
       },
       {
         "palabra": "coquimbo",
         "n": 79
+      },
+      {
+        "palabra": "forma",
+        "n": 58
+      },
+      {
+        "palabra": "gobierno",
+        "n": 114
+      },
+      {
+        "palabra": "sino",
+        "n": 82
+      },
+      {
+        "palabra": "sistema",
+        "n": 75
+      },
+      {
+        "palabra": "país",
+        "n": 68
+      },
+      {
+        "palabra": "decir",
+        "n": 72
+      },
+      {
+        "palabra": "importante",
+        "n": 57
       },
       {
         "palabra": "ejecutivo",
