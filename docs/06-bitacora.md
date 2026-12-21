@@ -1297,3 +1297,4 @@ Nueva sección `/compras-publicas/` y bloque "Compras públicas" en cada `/munic
   (`scripts/carrusel_publicidad.py` usa `bruto`/`pub_bruto`). Cifras: $3.288 MM en publicidad (sin IVA
   $2.779 MM), El Día $669 MM, Paihuano $4.429 por habitante al año, Universidad de La Serena $576 MM.
   La metodología de la nota da también el total sin IVA.
+- 2026-12-21: **nota publicada** (commit `dac5f9c`): /blog/2026-12-21-avisos-estatales-coquimbo/, con montos con IVA. El carrusel para redes queda en `RRSS/2026-12-21-publicidad-estatal/` (no se versiona).
