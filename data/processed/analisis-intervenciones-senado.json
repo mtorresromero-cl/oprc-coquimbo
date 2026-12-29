@@ -881,104 +881,104 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "puede",
-        "n": 87
-      },
-      {
-        "palabra": "ahora",
-        "n": 56
-      },
-      {
-        "palabra": "entonces",
-        "n": 105
-      },
-      {
-        "palabra": "chile",
-        "n": 105
-      },
-      {
-        "palabra": "acuerdo",
-        "n": 64
-      },
-      {
-        "palabra": "región",
-        "n": 91
-      },
-      {
-        "palabra": "creo",
-        "n": 55
+        "palabra": "importante",
+        "n": 57
       },
       {
         "palabra": "ciento",
         "n": 70
       },
       {
-        "palabra": "nacional",
-        "n": 56
-      },
-      {
-        "palabra": "materia",
-        "n": 56
-      },
-      {
-        "palabra": "comisión",
-        "n": 133
-      },
-      {
-        "palabra": "quiero",
-        "n": 108
-      },
-      {
-        "palabra": "proyecto",
-        "n": 234
-      },
-      {
-        "palabra": "ambiental",
-        "n": 57
-      },
-      {
         "palabra": "vamos",
         "n": 61
-      },
-      {
-        "palabra": "seguridad",
-        "n": 60
       },
       {
         "palabra": "coquimbo",
         "n": 79
       },
       {
-        "palabra": "forma",
-        "n": 58
+        "palabra": "ejecutivo",
+        "n": 66
       },
       {
-        "palabra": "gobierno",
-        "n": 114
+        "palabra": "nacional",
+        "n": 56
       },
       {
         "palabra": "sino",
         "n": 82
       },
       {
-        "palabra": "sistema",
-        "n": 75
+        "palabra": "acuerdo",
+        "n": 64
       },
       {
-        "palabra": "país",
-        "n": 68
+        "palabra": "comisión",
+        "n": 133
+      },
+      {
+        "palabra": "materia",
+        "n": 56
+      },
+      {
+        "palabra": "región",
+        "n": 91
+      },
+      {
+        "palabra": "chile",
+        "n": 105
       },
       {
         "palabra": "decir",
         "n": 72
       },
       {
-        "palabra": "importante",
+        "palabra": "forma",
+        "n": 58
+      },
+      {
+        "palabra": "quiero",
+        "n": 108
+      },
+      {
+        "palabra": "ambiental",
         "n": 57
       },
       {
-        "palabra": "ejecutivo",
-        "n": 66
+        "palabra": "entonces",
+        "n": 105
+      },
+      {
+        "palabra": "gobierno",
+        "n": 114
+      },
+      {
+        "palabra": "creo",
+        "n": 55
+      },
+      {
+        "palabra": "proyecto",
+        "n": 234
+      },
+      {
+        "palabra": "país",
+        "n": 68
+      },
+      {
+        "palabra": "ahora",
+        "n": 56
+      },
+      {
+        "palabra": "seguridad",
+        "n": 60
+      },
+      {
+        "palabra": "puede",
+        "n": 87
+      },
+      {
+        "palabra": "sistema",
+        "n": 75
       }
     ],
     "enlaces": [

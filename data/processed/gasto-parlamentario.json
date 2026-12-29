@@ -170,9 +170,9 @@
     "mes": 9,
     "categoria": "gastos_operacionales",
     "publicado": 1,
-    "monto": 0.0,
+    "monto": 7688182.0,
     "cantidad": null,
-    "detalle": "[{\"concepto\": \"TRASPASO DESDE GASTOS OPERACIONALES A ASIGNACIÓN PERSONAL DE APOYO\", \"monto\": 0}, {\"concepto\": \"TELEFONÍA\", \"monto\": 0}, {\"concepto\": \"TRASLACIÓN\", \"monto\": 0}, {\"concepto\": \"DIFUSIÓN\", \"monto\": 0}, {\"concepto\": \"ACTIVIDADES DESTINADAS A LA INTERACCIÓN CON LA COMUNIDAD\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE INMUEBLE\", \"monto\": 0}, {\"concepto\": \"CONSUMOS BÁSICOS\", \"monto\": 0}, {\"concepto\": \"EQUIPAMIENTO OFICINA PARLAMENTARIA\", \"monto\": 0}, {\"concepto\": \"MATERIALES DE OFICINA\", \"monto\": 0}, {\"concepto\": \"CORRESPONDENCIA\", \"monto\": 0}, {\"concepto\": \"GASTOS DE MANTENCIÓN OFICINA PARLAMENTARIA (INMUEBLE)\", \"monto\": 0}, {\"concepto\": \"REPARACIONES LOCATIVAS DEL INMUEBLE\", \"monto\": 0}, {\"concepto\": \"HABILITACIÓN DE SEDES PARLAMENTARIAS (CON AUTORIZACIÓN DE CRAP)\", \"monto\": 0}, {\"concepto\": \"SEGUROS DE BIENES\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINAS VIRTUALES\", \"monto\": 0}, {\"concepto\": \"SERVICIOS WEB\", \"monto\": 0}, {\"concepto\": \"CONTRATACIÓN SERVICIO DE ALMACENAMIENTO\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"MANTENCION Y REPARACIÓN DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"SERVICIOS MENORES\", \"monto\": 0}, {\"concepto\": \"COVID-19 PERSONAL DE APOYO\", \"monto\": 0}]",
+    "detalle": "[{\"concepto\": \"TRASPASO DESDE GASTOS OPERACIONALES A ASIGNACIÓN PERSONAL DE APOYO\", \"monto\": 2384788.0}, {\"concepto\": \"TELEFONÍA\", \"monto\": 0}, {\"concepto\": \"TRASLACIÓN\", \"monto\": 2096044.0}, {\"concepto\": \"DIFUSIÓN\", \"monto\": 630800.0}, {\"concepto\": \"ACTIVIDADES DESTINADAS A LA INTERACCIÓN CON LA COMUNIDAD\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE INMUEBLE\", \"monto\": 1375000.0}, {\"concepto\": \"CONSUMOS BÁSICOS\", \"monto\": 13695.0}, {\"concepto\": \"EQUIPAMIENTO OFICINA PARLAMENTARIA\", \"monto\": 669990.0}, {\"concepto\": \"MATERIALES DE OFICINA\", \"monto\": 117865.0}, {\"concepto\": \"CORRESPONDENCIA\", \"monto\": 0}, {\"concepto\": \"GASTOS DE MANTENCIÓN OFICINA PARLAMENTARIA (INMUEBLE)\", \"monto\": 150000.0}, {\"concepto\": \"REPARACIONES LOCATIVAS DEL INMUEBLE\", \"monto\": 0}, {\"concepto\": \"HABILITACIÓN DE SEDES PARLAMENTARIAS (CON AUTORIZACIÓN DE CRAP)\", \"monto\": 0}, {\"concepto\": \"SEGUROS DE BIENES\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINAS VIRTUALES\", \"monto\": 0}, {\"concepto\": \"SERVICIOS WEB\", \"monto\": 0}, {\"concepto\": \"CONTRATACIÓN SERVICIO DE ALMACENAMIENTO\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"MANTENCION Y REPARACIÓN DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"SERVICIOS MENORES\", \"monto\": 250000.0}, {\"concepto\": \"COVID-19 PERSONAL DE APOYO\", \"monto\": 0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1250"
   },
   {
@@ -191,10 +191,10 @@
     "anno": 2026,
     "mes": 11,
     "categoria": "gastos_operacionales",
-    "publicado": 0,
-    "monto": null,
+    "publicado": 1,
+    "monto": 0.0,
     "cantidad": null,
-    "detalle": null,
+    "detalle": "[{\"concepto\": \"TRASPASO DESDE GASTOS OPERACIONALES A ASIGNACIÓN PERSONAL DE APOYO\", \"monto\": 0}, {\"concepto\": \"TELEFONÍA\", \"monto\": 0}, {\"concepto\": \"TRASLACIÓN\", \"monto\": 0}, {\"concepto\": \"DIFUSIÓN\", \"monto\": 0}, {\"concepto\": \"ACTIVIDADES DESTINADAS A LA INTERACCIÓN CON LA COMUNIDAD\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE INMUEBLE\", \"monto\": 0}, {\"concepto\": \"CONSUMOS BÁSICOS\", \"monto\": 0}, {\"concepto\": \"EQUIPAMIENTO OFICINA PARLAMENTARIA\", \"monto\": 0}, {\"concepto\": \"MATERIALES DE OFICINA\", \"monto\": 0}, {\"concepto\": \"CORRESPONDENCIA\", \"monto\": 0}, {\"concepto\": \"GASTOS DE MANTENCIÓN OFICINA PARLAMENTARIA (INMUEBLE)\", \"monto\": 0}, {\"concepto\": \"REPARACIONES LOCATIVAS DEL INMUEBLE\", \"monto\": 0}, {\"concepto\": \"HABILITACIÓN DE SEDES PARLAMENTARIAS (CON AUTORIZACIÓN DE CRAP)\", \"monto\": 0}, {\"concepto\": \"SEGUROS DE BIENES\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINAS VIRTUALES\", \"monto\": 0}, {\"concepto\": \"SERVICIOS WEB\", \"monto\": 0}, {\"concepto\": \"CONTRATACIÓN SERVICIO DE ALMACENAMIENTO\", \"monto\": 0}, {\"concepto\": \"ARRIENDO DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"MANTENCION Y REPARACIÓN DE OFICINA MÓVIL\", \"monto\": 0}, {\"concepto\": \"SERVICIOS MENORES\", \"monto\": 0}, {\"concepto\": \"COVID-19 PERSONAL DE APOYO\", \"monto\": 0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1250"
   },
   {
@@ -3040,10 +3040,10 @@
     "anno": 2026,
     "mes": 11,
     "categoria": "personal_apoyo",
-    "publicado": 0,
-    "monto": null,
-    "cantidad": null,
-    "detalle": null,
+    "publicado": 1,
+    "monto": 10337590.0,
+    "cantidad": 11,
+    "detalle": "[{\"nombre\": \"ALFARO  ORTIZ CRISTIAN ALEJANDRO\", \"cargo\": \"Profesional\", \"renta\": 1220000.0}, {\"nombre\": \"GÁMEZ ÁLVAREZ ROBERTO FERNANDO\", \"cargo\": \"Administrativo\", \"renta\": 560000.0}, {\"nombre\": \"MUÑOZ MUÑOZ DAVID RODRIGO\", \"cargo\": \"Administrativo\", \"renta\": 550000.0}, {\"nombre\": \"OLIVARES BARRIOS KARINA ISABEL\", \"cargo\": \"Asesor\", \"renta\": 1080000.0}, {\"nombre\": \"OYANADEL CONTRERAS ALFREDO ZACARIAS\", \"cargo\": \"Profesional\", \"renta\": 1098000.0}, {\"nombre\": \"RIVERA ARAYA ALEJANDRO JAVIER\", \"cargo\": \"Profesional\", \"renta\": 1100000.0}, {\"nombre\": \"RODRÍGUEZ GUTIÉRREZ FELIPE DAVID\", \"cargo\": \"Administrativo\", \"renta\": 670000.0}, {\"nombre\": \"RUIZ VALLADARES CAMILO ANDRES\", \"cargo\": \"Profesional\", \"renta\": 1220000.0}, {\"nombre\": \"VALENZUELA TELLO MARTA CAROLINA\", \"cargo\": \"Profesional\", \"renta\": 1270000.0}, {\"nombre\": \"VASQUEZ GALLARDO PABLO RAMÓN\", \"cargo\": \"Profesional\", \"renta\": 1097614.0}, {\"nombre\": \"VEGA ORTIZ JAVIER  ANDRES\", \"cargo\": \"Asesoría para la coordinación entre representantes de la sociedad civil y la gestión parlamentaria t\", \"renta\": 471976.0}]",
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1117"
   },
   {
@@ -3051,9 +3051,9 @@
     "anno": 2026,
     "mes": 12,
     "categoria": "personal_apoyo",
-    "publicado": 1,
+    "publicado": 0,
     "monto": null,
-    "cantidad": 0,
+    "cantidad": null,
     "detalle": null,
     "fuente_url": "https://www.camara.cl/diputados/detalle/personaldepoyo.aspx?prmId=1117"
   }

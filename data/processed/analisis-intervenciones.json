@@ -1577,76 +1577,8 @@
   "coocurrencia": {
     "nodos": [
       {
-        "palabra": "gobierno",
-        "n": 288
-      },
-      {
-        "palabra": "sino",
-        "n": 182
-      },
-      {
-        "palabra": "recursos",
-        "n": 239
-      },
-      {
-        "palabra": "derechos",
-        "n": 158
-      },
-      {
-        "palabra": "seguridad",
-        "n": 209
-      },
-      {
-        "palabra": "además",
+        "palabra": "importante",
         "n": 134
-      },
-      {
-        "palabra": "país",
-        "n": 282
-      },
-      {
-        "palabra": "rurales",
-        "n": 154
-      },
-      {
-        "palabra": "nacional",
-        "n": 145
-      },
-      {
-        "palabra": "comisión",
-        "n": 139
-      },
-      {
-        "palabra": "ciento",
-        "n": 141
-      },
-      {
-        "palabra": "ministerio",
-        "n": 145
-      },
-      {
-        "palabra": "artículo",
-        "n": 173
-      },
-      {
-        "palabra": "debe",
-        "n": 200
-      },
-      {
-        "palabra": "familias",
-        "n": 257
-      },
-      {
-        "palabra": "región",
-        "n": 351
-      },
-      {
-        "palabra": "quiero",
-        "n": 183
-      },
-      {
-        "palabra": "agua",
-        "n": 150
       },
       {
         "palabra": "personas",
@@ -1657,24 +1589,92 @@
         "n": 168
       },
       {
-        "palabra": "chile",
-        "n": 213
+        "palabra": "debe",
+        "n": 200
       },
       {
         "palabra": "puede",
         "n": 286
       },
       {
-        "palabra": "importante",
+        "palabra": "proyecto",
+        "n": 505
+      },
+      {
+        "palabra": "agua",
+        "n": 150
+      },
+      {
+        "palabra": "ministerio",
+        "n": 145
+      },
+      {
+        "palabra": "además",
         "n": 134
+      },
+      {
+        "palabra": "comisión",
+        "n": 139
+      },
+      {
+        "palabra": "sino",
+        "n": 182
+      },
+      {
+        "palabra": "país",
+        "n": 282
+      },
+      {
+        "palabra": "gobierno",
+        "n": 288
+      },
+      {
+        "palabra": "artículo",
+        "n": 173
+      },
+      {
+        "palabra": "familias",
+        "n": 257
+      },
+      {
+        "palabra": "seguridad",
+        "n": 209
+      },
+      {
+        "palabra": "ciento",
+        "n": 141
+      },
+      {
+        "palabra": "chile",
+        "n": 213
       },
       {
         "palabra": "coquimbo",
         "n": 359
       },
       {
-        "palabra": "proyecto",
-        "n": 505
+        "palabra": "nacional",
+        "n": 145
+      },
+      {
+        "palabra": "región",
+        "n": 351
+      },
+      {
+        "palabra": "recursos",
+        "n": 239
+      },
+      {
+        "palabra": "quiero",
+        "n": 183
+      },
+      {
+        "palabra": "derechos",
+        "n": 158
+      },
+      {
+        "palabra": "rurales",
+        "n": 154
       }
     ],
     "enlaces": [

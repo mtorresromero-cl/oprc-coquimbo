@@ -238,6 +238,20 @@
     "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1690299"
   },
   {
+    "autoridad_id": "carla-solange-acevedo-riveros-concejal",
+    "fecha_declaracion": "2024-12-06",
+    "tipo_declaracion": "Profesión: Otra",
+    "cargo_declarado": "CONCEJAL",
+    "organismo": "Municipalidad De Los Vilos",
+    "bienes_inmuebles_n": 0,
+    "vehiculos_n": 1,
+    "sociedades_n": 0,
+    "valores_monto": 0.0,
+    "pasivos_tiene": 1,
+    "pasivos_monto": 0.0,
+    "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1868575"
+  },
+  {
     "autoridad_id": "carlos-amable-castro-rubina-concejal",
     "fecha_declaracion": "2026-03-26",
     "tipo_declaracion": "Rectificación A Requerimiento De Órgano Fiscalizador",
@@ -418,6 +432,20 @@
     "pasivos_tiene": 1,
     "pasivos_monto": 80553633.0,
     "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1603896"
+  },
+  {
+    "autoridad_id": "christian-frank-gross-hidalgo-alcalde",
+    "fecha_declaracion": "2024-12-06",
+    "tipo_declaracion": "Profesión: Asistente Social",
+    "cargo_declarado": "ALCALDE",
+    "organismo": "Municipalidad De Los Vilos",
+    "bienes_inmuebles_n": 1,
+    "vehiculos_n": 0,
+    "sociedades_n": 0,
+    "valores_monto": 0.0,
+    "pasivos_tiene": 1,
+    "pasivos_monto": 96145000.0,
+    "fuente_url": "https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1822520"
   },
   {
     "autoridad_id": "claudia-patricia-avalos-roblero-concejal",
